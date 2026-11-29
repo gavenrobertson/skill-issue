@@ -9,7 +9,10 @@ const GROUPS = [
     [
       [[mod, 'Enter'], 'Compile and run'],
       [[mod, 'Shift', 'Enter'], 'Check against the tests'],
-      [['Ctrl', 'Space'], 'Autocomplete (try typing main, fori, forr, class)'],
+      [['Ctrl', 'Space'], 'Show suggestions (try typing main, fori, forr, class)'],
+      [['Tab'], 'Accept the highlighted suggestion (Enter always inserts a new line)'],
+      [[mod, 'F'], 'Find (and replace) in your code'],
+      [[mod, 'Z'], 'Undo (each tab has its own history)'],
       [[mod, '/'], 'Toggle comment'],
       [['Tab'], 'Indent (Shift+Tab to outdent)'],
       [['Esc', 'Tab'], 'Leave the editor with the keyboard'],

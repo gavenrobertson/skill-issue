@@ -16,6 +16,8 @@ class RetryableError extends Error {}
 // eslint-disable-next-line no-control-regex
 const stripAnsi = (s) => s.replace(/\x1b\[[0-9;]*[A-Za-z]/g, '');
 const joinLines = (arr) => stripAnsi((arr || []).map((l) => l.text).join('\n'));
+// Program output keeps its escape codes: the terminal panel renders colors and carriage returns.
+const joinRaw = (arr) => (arr || []).map((l) => l.text).join('\n');
 
 function flags(settings) {
   const f = [`-std=${settings.std}`, '-O1', '-Wall', '-Wextra', '-pthread', '-fdiagnostics-color=never'];
@@ -52,8 +54,8 @@ async function runGodbolt(source, stdin, settings, signal) {
   return {
     compiled: true,
     compileOutput,
-    stdout: joinLines(d.stdout),
-    stderr: joinLines(d.stderr),
+    stdout: joinRaw(d.stdout),
+    stderr: joinRaw(d.stderr),
     exitCode: d.code,
     timedOut: Boolean(d.timedOut),
     truncated: Boolean(d.truncated),

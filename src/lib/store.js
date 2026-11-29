@@ -9,6 +9,10 @@ export const DEFAULT_SETTINGS = {
   std: 'c++20',
   sanitizers: false,
   fontSize: 14,
+  autoClose: false, // auto-insert closing brackets/quotes
+  wrap: true, // wrap long lines in the editor
+  completeWhileTyping: true, // show suggestions as you type (accept with Tab)
+  terminalHeight: 38, // % of the IDE height used by the output panel
   theme: 'dark',
 };
 

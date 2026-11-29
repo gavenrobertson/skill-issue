@@ -2,6 +2,39 @@
 import { Loader2, CircleCheck, CircleX, Bug, ArrowRight, Info } from 'lucide-react';
 import { normalizeOutput } from '../lib/parse.js';
 import { explainOutput, explainExit } from '../lib/diagnostics.js';
+import { parseAnsi, hasAnsi } from '../lib/ansi.js';
+
+/** Program output rendered like a terminal (ANSI colors, \r overwrites, tabs). */
+export function TerminalText({ text, className = '', label }) {
+  if (!hasAnsi(text))
+    return (
+      <pre className={`term-text ${className}`} aria-label={label}>
+        {text}
+      </pre>
+    );
+  return (
+    <pre className={`term-text ${className}`} aria-label={label}>
+      {parseAnsi(text).map((r, i) => {
+        const s = r.style;
+        const style = {
+          color: s.inverse ? s.bg || 'var(--term-bg)' : s.fg,
+          background: s.inverse ? s.fg || 'var(--term-fg)' : s.bg,
+          fontWeight: s.bold ? 700 : undefined,
+          opacity: s.dim ? 0.7 : undefined,
+          fontStyle: s.italic ? 'italic' : undefined,
+          textDecoration: s.underline ? 'underline' : undefined,
+        };
+        return Object.values(style).some((v) => v !== undefined) ? (
+          <span key={i} style={style}>
+            {r.text}
+          </span>
+        ) : (
+          r.text
+        );
+      })}
+    </pre>
+  );
+}
 
 export function Running({ label = 'Compiling & running…' }) {
   return (
@@ -64,7 +97,7 @@ function InlineCode({ text }) {
   return text.split(/(`[^`]+`)/g).map((part, i) => (part.startsWith('`') ? <code key={i}>{part.slice(1, -1)}</code> : <span key={i}>{part.replace(/\*/g, '')}</span>));
 }
 
-export function ExecResult({ d, onJump }) {
+export function ExecResult({ d, onJump, stdin, readsInput, onAddInput }) {
   if (d.error)
     return (
       <div className="console error-text" role="alert">
@@ -82,22 +115,39 @@ export function ExecResult({ d, onJump }) {
     );
   const exitOk = d.exitCode === 0;
   const exitHint = !exitOk ? explainExit(d.exitCode, d.stderr) : null;
+  const lines = String(stdin || '')
+    .replace(/\n$/, '')
+    .split('\n');
   return (
     <div className="console">
+      <div className="term-prompt">
+        <span className="term-dollar">$</span> ./main
+        {stdin ? (
+          <span className="term-input-note">
+            {' '}
+            &lt; input{' '}
+            <span className="muted">
+              ({lines.length} line{lines.length === 1 ? '' : 's'} from the Input tab)
+            </span>
+          </span>
+        ) : null}
+      </div>
+      {!stdin && readsInput && (
+        <p className="term-notice">
+          This program reads input, but the Input tab is empty, so <code>std::cin</code> got nothing (end of file).{' '}
+          <button className="linklike" onClick={onAddInput}>
+            Add input
+          </button>
+        </p>
+      )}
       {d.compileOutput?.trim() && (
         <details className="warnings">
           <summary>⚠ Compiler warnings ({(d.compileOutput.match(/warning:/g) || []).length || 1}). Click to read, they often point at real bugs</summary>
           <CompilerMessages text={d.compileOutput} onJump={onJump} />
         </details>
       )}
-      <pre className="stdout" aria-label="Program output">
-        {d.stdout || <span className="muted">(no output)</span>}
-      </pre>
-      {d.stderr?.trim() && (
-        <pre className="stderr" aria-label="Error output">
-          {d.stderr}
-        </pre>
-      )}
+      {d.stdout ? <TerminalText text={d.stdout} className="stdout" label="Program output" /> : <pre className="stdout muted">(no output)</pre>}
+      {d.stderr?.trim() && <TerminalText text={d.stderr} className="stderr" label="Error output (stderr)" />}
       {exitHint && (
         <p className="exit-hint">
           <Bug size={15} aria-hidden="true" /> <InlineCode text={exitHint} />

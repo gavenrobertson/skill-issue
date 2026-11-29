@@ -4,7 +4,9 @@ import { cpp } from '@codemirror/lang-cpp';
 import { oneDark } from '@codemirror/theme-one-dark';
 import { EditorView, keymap } from '@codemirror/view';
 import { Prec } from '@codemirror/state';
-import { indentUnit, syntaxHighlighting, HighlightStyle } from '@codemirror/language';
+import { indentUnit, syntaxHighlighting, HighlightStyle, indentService, syntaxTree } from '@codemirror/language';
+import { autocompletion, closeBrackets, closeBracketsKeymap, acceptCompletion, moveCompletionSelection, closeCompletion, startCompletion } from '@codemirror/autocomplete';
+import { cppLanguage } from '@codemirror/lang-cpp';
 import { tags as t } from '@lezer/highlight';
 import { lintGutter, setDiagnostics } from '@codemirror/lint';
 import { cppCompletions } from '../lib/completions.js';
@@ -22,6 +24,44 @@ const lightContrastFix = syntaxHighlighting(
     { tag: [t.processingInstruction, t.meta], color: '#555' },
   ]),
 );
+
+// `public:` / `private:` / `protected:` sit at the class's own indentation, not one level in.
+const ACCESS = /^\s*(public|private|protected)\s*:/;
+const LABEL = /^\s*(case\b.*|default\s*):\s*(\/\/.*)?$/;
+const accessSpecifierIndent = indentService.of((cx, pos) => {
+  const after = cx.textAfterPos(pos);
+  if (ACCESS.test(after)) {
+    for (let node = syntaxTree(cx.state).resolveInner(pos, 1); node; node = node.parent) {
+      if (node.name === 'FieldDeclarationList') return cx.lineIndent(node.from);
+    }
+    return undefined;
+  }
+  // Statements under a `case x:` / `default:` label go one level deeper than the label.
+  if (/^\s*(case\b|default\b|\})/.test(after)) return undefined;
+  // On Enter, CodeMirror simulates a line break at `pos`; the text before it is the previous line.
+  const cur = cx.lineAt(pos, 1);
+  const before = cx.lineAt(pos, -1);
+  if (before.from !== cur.from && before.text.trim()) return LABEL.test(before.text) ? cx.lineIndent(before.from, -1) + cx.unit : undefined;
+  const doc = cx.state.doc;
+  for (let n = doc.lineAt(cur.from).number - 1; n >= 1; n--) {
+    const prev = doc.line(n);
+    if (!prev.text.trim()) continue;
+    return LABEL.test(prev.text) ? cx.lineIndent(prev.from) + cx.unit : undefined;
+  }
+  return undefined;
+});
+const reindentAccessSpecifiers = cppLanguage.data.of({ indentOnInput: /^\s*(public|private|protected)\s*:$/ });
+
+// Completion is accepted with Tab, never Enter: typing `else` + Enter must always insert a newline.
+const completionKeys = keymap.of([
+  { key: 'Tab', run: acceptCompletion },
+  { key: 'ArrowDown', run: moveCompletionSelection(true) },
+  { key: 'ArrowUp', run: moveCompletionSelection(false) },
+  { key: 'PageDown', run: moveCompletionSelection(true, 'page') },
+  { key: 'PageUp', run: moveCompletionSelection(false, 'page') },
+  { key: 'Escape', run: closeCompletion },
+  { key: 'Ctrl-Space', run: startCompletion },
+]);
 
 /** Convert parsed compiler diagnostics into CodeMirror diagnostics for the given document. */
 function toCm(doc, diags) {
@@ -50,7 +90,21 @@ function toCm(doc, diags) {
   return out;
 }
 
-export default function CodeEditor({ value, onChange, onRun, onCheck, onView, diagnostics, fontSize = 14, theme = 'dark', readOnly = false, label = 'C++ code editor' }) {
+export default function CodeEditor({
+  value,
+  onChange,
+  onRun,
+  onCheck,
+  onView,
+  diagnostics,
+  fontSize = 14,
+  theme = 'dark',
+  autoClose = false,
+  wrap = true,
+  completeWhileTyping = true,
+  readOnly = false,
+  label = 'C++ code editor',
+}) {
   // Keep the latest callbacks in a ref so the keymap extension never has to be rebuilt.
   const handlers = useRef({ onRun, onCheck });
   const viewRef = useRef(null);
@@ -70,9 +124,16 @@ export default function CodeEditor({ value, onChange, onRun, onCheck, onView, di
       cpp(),
       Prec.high(theme === 'dark' ? darkContrastFix : lightContrastFix),
       ...cppCompletions,
+      autocompletion({ defaultKeymap: false, activateOnTyping: completeWhileTyping, icons: false }),
+      Prec.high(completionKeys),
+      // Auto-closing is off by default: people type code from lessons, and auto-inserted `}`/quotes
+      // turn into duplicates once a closing brace is on another line.
+      ...(autoClose ? [closeBrackets(), keymap.of(closeBracketsKeymap)] : []),
+      accessSpecifierIndent,
+      reindentAccessSpecifiers,
       lintGutter(),
       indentUnit.of('    '),
-      EditorView.lineWrapping,
+      ...(wrap ? [EditorView.lineWrapping] : []),
       EditorView.contentAttributes.of({ 'aria-label': label }),
       Prec.highest(
         // The ref is read only when a key is pressed, never during render.
@@ -90,7 +151,7 @@ export default function CodeEditor({ value, onChange, onRun, onCheck, onView, di
         '.cm-tooltip-lint': { maxWidth: '520px', whiteSpace: 'pre-wrap' },
       }),
     ],
-    [fontSize, label, theme],
+    [fontSize, label, theme, autoClose, wrap, completeWhileTyping],
   );
 
   return (
@@ -106,7 +167,15 @@ export default function CodeEditor({ value, onChange, onRun, onCheck, onView, di
         viewRef.current = view;
         onView?.(view);
       }}
-      basicSetup={{ tabSize: 4, foldGutter: false, highlightActiveLine: true, autocompletion: true }}
+      basicSetup={{
+        tabSize: 4,
+        foldGutter: false,
+        highlightActiveLine: true,
+        autocompletion: false,
+        completionKeymap: false,
+        closeBrackets: false,
+        closeBracketsKeymap: false,
+      }}
     />
   );
 }

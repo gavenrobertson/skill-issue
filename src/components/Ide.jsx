@@ -6,6 +6,8 @@ import { useStore, setCode, setStdin, markDone, revealHint, getState } from '../
 import { runCode, checkExercise, GODBOLT_COMPILERS } from '../lib/runner.js';
 import { renderMarkdown, highlight } from '../lib/markdown.js';
 import { parseDiagnostics } from '../lib/diagnostics.js';
+import { readsInput, plainText } from '../lib/ansi.js';
+import { setSettings } from '../lib/store.js';
 
 export const SCRATCH_TEMPLATE = `#include <iostream>
 
@@ -80,7 +82,7 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
       setResult(key, { kind: 'run', running: true });
       const data = await runCode(source, input, s.settings, ac.signal);
       if (data.aborted) return;
-      setResult(key, { kind: 'run', running: false, data });
+      setResult(key, { kind: 'run', running: false, data, input });
     },
     [tab, tabs],
   );
@@ -190,6 +192,7 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
 
       <div className="ide-editor">
         <CodeEditor
+          key={tab.key /* one editor per tab: undo history never mixes code from different tabs */}
           value={code}
           onChange={(v) => setCode(tab.key, v)}
           onRun={() => doRun()}
@@ -198,6 +201,9 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
           diagnostics={diagnostics}
           fontSize={settings.fontSize}
           theme={settings.theme}
+          autoClose={settings.autoClose}
+          wrap={settings.wrap}
+          completeWhileTyping={settings.completeWhileTyping}
           label={ex ? `Code editor: ${ex.title}` : `Code editor: ${tab.label}`}
         />
         {confirm && (
@@ -256,7 +262,25 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
         </span>
       </div>
 
-      <div className="ide-bottom">
+      <div
+        className="term-resize"
+        role="separator"
+        aria-orientation="horizontal"
+        aria-label="Resize the output panel"
+        aria-valuenow={settings.terminalHeight}
+        aria-valuemin={18}
+        aria-valuemax={75}
+        tabIndex={0}
+        title="Drag (or use arrow keys) to resize the output panel"
+        onPointerDown={(e) => startTerminalResize(e)}
+        onKeyDown={(e) => {
+          if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+            e.preventDefault();
+            setSettings({ terminalHeight: clampTerm(settings.terminalHeight + (e.key === 'ArrowUp' ? 4 : -4)) });
+          }
+        }}
+      />
+      <div className="ide-bottom" style={{ height: `${settings.terminalHeight}%` }}>
         <div className="panel-tabs" role="tablist" aria-label="Results">
           <PanelTab id="output" panel={panel} setPanel={setPanel}>
             Output
@@ -284,6 +308,14 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
               Solution
             </PanelTab>
           )}
+          {panel === 'output' && result?.kind === 'run' && !result.running && (
+            <span className="panel-actions">
+              {result.data?.stdout && <CopyButton text={plainText(result.data.stdout)} label="Copy output" />}
+              <button className="panel-action" onClick={() => setResult(tab.key, undefined)} title="Clear the terminal">
+                Clear
+              </button>
+            </span>
+          )}
         </div>
         <div className="panel-body" role="tabpanel" aria-live={panel === 'output' ? 'polite' : undefined}>
           {panel === 'output' &&
@@ -294,7 +326,7 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
             ) : result.running && result.kind === 'run' ? (
               <Running />
             ) : result.kind === 'run' ? (
-              <ExecResult d={result.data} onJump={jumpTo} />
+              <ExecResult d={result.data} onJump={jumpTo} stdin={result.input} readsInput={readsInput(result.data.source)} onAddInput={() => setPanel('input')} />
             ) : (
               <p className="muted pad">See the Tests tab for check results.</p>
             ))}
@@ -307,8 +339,15 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
                 id={`stdin-${tab.key}`}
                 value={stdin}
                 spellCheck={false}
-                placeholder="Text typed here is fed to your program's std::cin when you press Run."
+                placeholder={"Text typed here is fed to your program's std::cin when you press Run.\nEach line is one line of input. Press Ctrl/⌘ + Enter to run."}
                 onChange={(e) => setStdin(tab.key, e.target.value)}
+                onKeyDown={(e) => {
+                  if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                    e.preventDefault();
+                    if (e.shiftKey) doCheck();
+                    else doRun();
+                  }
+                }}
               />
             </div>
           )}
@@ -338,6 +377,44 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
 });
 
 export default Ide;
+
+const clampTerm = (v) => Math.round(Math.min(75, Math.max(18, v)));
+
+/** Drag the bar above the output panel to give it more or less of the IDE's height. */
+function startTerminalResize(e) {
+  e.preventDefault();
+  const ide = e.currentTarget.closest('.ide');
+  const rect = ide.getBoundingClientRect();
+  const move = (ev) => setSettings({ terminalHeight: clampTerm(((rect.bottom - ev.clientY) / rect.height) * 100) });
+  const up = () => {
+    window.removeEventListener('pointermove', move);
+    window.removeEventListener('pointerup', up);
+    document.body.classList.remove('dragging-v');
+  };
+  document.body.classList.add('dragging-v');
+  window.addEventListener('pointermove', move);
+  window.addEventListener('pointerup', up);
+}
+
+function CopyButton({ text, label }) {
+  const [done, setDone] = useState(false);
+  return (
+    <button
+      className="panel-action"
+      onClick={() =>
+        navigator.clipboard?.writeText(text).then(
+          () => {
+            setDone(true);
+            setTimeout(() => setDone(false), 1500);
+          },
+          () => {},
+        )
+      }
+    >
+      {done ? 'Copied' : label}
+    </button>
+  );
+}
 
 function PanelTab({ id, panel, setPanel, children }) {
   return (

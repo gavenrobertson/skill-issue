@@ -95,6 +95,26 @@ export default function Settings() {
           <input type="range" min="11" max="22" value={s.fontSize} onChange={(e) => setSettings({ fontSize: Number(e.target.value) })} />
           <span className="muted">{s.fontSize}px</span>
         </label>
+        <label className="field check">
+          <input type="checkbox" checked={s.autoClose} onChange={(e) => setSettings({ autoClose: e.target.checked })} />
+          <span>
+            <strong>Auto-close brackets and quotes</strong>: typing <code>(</code> also inserts <code>)</code>. Off by default, so code you type from a lesson comes out exactly as
+            typed.
+          </span>
+        </label>
+        <label className="field check">
+          <input type="checkbox" checked={s.completeWhileTyping} onChange={(e) => setSettings({ completeWhileTyping: e.target.checked })} />
+          <span>
+            <strong>Suggestions while typing</strong>: keywords, <code>std::</code> names and snippets like <code>main</code> or <code>fori</code>. Accept with <kbd>Tab</kbd>;{' '}
+            <kbd>Enter</kbd> always starts a new line. <kbd>Ctrl</kbd>+<kbd>Space</kbd> opens them on demand.
+          </span>
+        </label>
+        <label className="field check">
+          <input type="checkbox" checked={s.wrap} onChange={(e) => setSettings({ wrap: e.target.checked })} />
+          <span>
+            <strong>Wrap long lines</strong> instead of scrolling sideways.
+          </span>
+        </label>
         <label className="field">
           <span>Theme</span>
           <select value={s.theme} onChange={(e) => setSettings({ theme: e.target.value })}>
