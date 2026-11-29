@@ -1,17 +1,33 @@
 // The course index is small and loaded up front; each lesson's full content is
 // parsed at build time (vite-plugin-course.js) and fetched when it is opened.
-import { modules, loaders } from 'virtual:course';
+import { tracks as rawTracks, modules, loaders } from 'virtual:course';
 
 const lessons = modules.flatMap((m) => m.lessons);
-export const course = { modules, lessons };
-export const lessonById = new Map(lessons.map((l) => [l.id, l]));
 export const moduleBySlug = new Map(modules.map((m) => [m.slug, m]));
+/** Learning paths (C++ Foundations, Systems, ...), each with its modules and lessons resolved. */
+export const tracks = rawTracks.map((t) => {
+  const mods = t.modules.map((slug) => moduleBySlug.get(slug));
+  const ls = mods.flatMap((m) => m.lessons);
+  return {
+    ...t,
+    modules: mods,
+    lessons: ls,
+    exercises: ls.reduce((n, l) => n + l.exercises.length, 0),
+    quizzes: ls.reduce((n, l) => n + l.quizzes.length, 0),
+  };
+});
+export const trackBySlug = new Map(tracks.map((t) => [t.slug, t]));
+export const course = { tracks, modules, lessons };
+export const lessonById = new Map(lessons.map((l) => [l.id, l]));
 
 export const allExercises = lessons.flatMap((l) => l.exercises.map((e, i) => ({ ...e, n: i + 1, lesson: l })));
 
+/** Previous/next lesson within the same track. */
 export function neighbors(lessonId) {
-  const i = lessons.findIndex((l) => l.id === lessonId);
-  return { prev: lessons[i - 1] || null, next: lessons[i + 1] || null };
+  const lesson = lessonById.get(lessonId);
+  const list = trackBySlug.get(lesson?.track)?.lessons || lessons;
+  const i = list.findIndex((l) => l.id === lessonId);
+  return { prev: list[i - 1] || null, next: list[i + 1] || null };
 }
 
 export const totals = {

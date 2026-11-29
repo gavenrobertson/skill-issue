@@ -1,8 +1,8 @@
 import { useEffect, useMemo } from 'react';
 import { ArrowRight, Terminal, Trophy, ListChecks, BookOpen, Flame, Dumbbell } from 'lucide-react';
-import { course, lessonById, totals, allExercises } from '../lib/content.js';
-import { useStore, moduleProgress, lessonProgress, activityByDay, streak, dayKey } from '../lib/store.js';
-import { lessonHref, exerciseHref } from '../lib/router.js';
+import { course, lessonById, totals, allExercises, tracks } from '../lib/content.js';
+import { useStore, activityByDay, streak, dayKey, trackProgress, resumeLesson } from '../lib/store.js';
+import { lessonHref, exerciseHref, trackHref } from '../lib/router.js';
 
 const WEEKS = 18;
 
@@ -16,12 +16,11 @@ export default function Home() {
   const started = Object.keys(state.visited).length > 0;
   const pct = totals.exercises + totals.quizzes ? Math.round(((doneEx + doneQuiz) / (totals.exercises + totals.quizzes)) * 100) : 0;
 
-  // Resume: the last lesson if unfinished, otherwise the first unfinished lesson after it.
+  // Resume in the track you were last working in.
   const resume = useMemo(() => {
     const last = state.last && lessonById.get(state.last);
-    const start = last ? course.lessons.indexOf(last) : 0;
-    for (let i = start; i < course.lessons.length; i++) if (!lessonProgress(course.lessons[i], state).complete) return course.lessons[i];
-    return last || course.lessons[0];
+    const track = tracks.find((t) => t.slug === last?.track) || tracks[0];
+    return resumeLesson(track, state);
   }, [state]);
   const nextEx = resume?.exercises.find((e) => !state.done[e.id]);
 
@@ -41,8 +40,8 @@ export default function Home() {
             Learn C++ by <span className="accent">writing</span> C++.
           </h1>
           <p className="lead">
-            {course.modules.length} modules, {totals.lessons} lessons, {totals.exercises} auto-graded exercises and {totals.quizzes} quizzes, from <code>int main()</code> to
-            templates, move semantics and concurrency. Every exercise is compiled with a real GCC and checked against tests.
+            {tracks.length} learning track{tracks.length === 1 ? '' : 's'}, {totals.lessons} lessons, {totals.exercises} auto-graded exercises and {totals.quizzes} quizzes: from{' '}
+            <code>int main()</code> to systems programming and beyond. Every exercise is compiled with a real GCC and checked against tests.
           </p>
           <div className="hero-actions">
             {resume && (
@@ -91,23 +90,27 @@ export default function Home() {
         </div>
       </section>
 
-      <h2 className="section-title">Modules</h2>
-      <section className="modules-grid">
-        {course.modules.map((mod) => {
-          const p = moduleProgress(mod, state);
-          const pc = p.total ? Math.round((p.done / p.total) * 100) : 0;
-          const complete = p.lessons && p.lessonsDone === p.lessons;
+      <h2 className="section-title">Choose your path</h2>
+      <section className="tracks-grid">
+        {tracks.map((t) => {
+          const p = trackProgress(t, state);
           return (
-            <a key={mod.slug} className={`module-card${complete ? ' complete' : ''}`} href={lessonHref(mod.lessons[0])}>
-              <div className="module-card-top">
-                <span className="mod-num">{String(mod.index).padStart(2, '0')}</span>
-                <span className="muted">{complete ? 'Complete ✓' : `${p.lessonsDone}/${p.lessons} lessons`}</span>
+            <a key={t.slug} className={`track-card${p.started ? ' started' : ''}`} href={trackHref(t)}>
+              <div className="track-card-top">
+                <span className="track-tagline">{t.tagline}</span>
+                {t.level && <span className="level-badge">{t.level}</span>}
               </div>
-              <h3>{mod.title}</h3>
-              <p>{mod.description}</p>
+              <h3>{t.title}</h3>
+              <p>{t.description}</p>
+              <div className="track-meta muted">
+                {t.modules.length} modules · {t.lessons.length} lessons · {t.exercises} exercises
+              </div>
               <div className="progress" aria-hidden="true">
-                <div style={{ width: `${pc}%` }} />
+                <div style={{ width: `${p.pct}%` }} />
               </div>
+              <span className="track-cta">
+                {p.done ? `${p.pct}% complete · Continue` : t.prerequisites?.length ? 'Start (after Foundations)' : 'Start here'} <ArrowRight size={15} aria-hidden="true" />
+              </span>
             </a>
           );
         })}

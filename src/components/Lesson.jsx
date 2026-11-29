@@ -2,9 +2,9 @@ import { useMemo, useState } from 'react';
 import { CircleCheck, Code2, ChevronLeft, ChevronRight, CircleX, ListTree } from 'lucide-react';
 import { renderMarkdown, renderInline } from '../lib/markdown.js';
 import { useStore, setQuiz, clearQuiz, lessonProgress } from '../lib/store.js';
-import { neighbors } from '../lib/content.js';
+import { neighbors, tracks, trackBySlug } from '../lib/content.js';
 import { splitFences } from '../lib/parse.js';
-import { lessonHref } from '../lib/router.js';
+import { lessonHref, trackHref } from '../lib/router.js';
 
 export default function Lesson({ lesson, onRunExample, onOpenExercise, activeKey }) {
   const state = useStore();
@@ -42,6 +42,11 @@ export default function Lesson({ lesson, onRunExample, onOpenExercise, activeKey
     <article className="lesson" onClick={onClick}>
       <header className="lesson-header">
         <div className="eyebrow">
+          {trackBySlug.get(lesson.track)?.title && tracks.length > 1 && (
+            <>
+              <a href={trackHref(trackBySlug.get(lesson.track))}>{trackBySlug.get(lesson.track).title}</a> ·{' '}
+            </>
+          )}
           Module {lesson.moduleIndex} · {lesson.moduleTitle} · Lesson {lesson.index}
         </div>
         <h1>{lesson.title}</h1>
@@ -86,10 +91,10 @@ export default function Lesson({ lesson, onRunExample, onOpenExercise, activeKey
             <ChevronRight size={18} />
           </a>
         ) : (
-          <a className="nav-card next" href="#/">
+          <a className="nav-card next" href={trackBySlug.get(lesson.track) ? trackHref(trackBySlug.get(lesson.track)) : '#/'}>
             <span>
-              <small>Finished!</small>
-              Back to the course overview
+              <small>End of the track!</small>
+              Back to the track overview
             </span>
             <ChevronRight size={18} />
           </a>

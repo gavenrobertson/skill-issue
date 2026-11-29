@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Shuffle, CircleCheck, Circle, CircleDot, Search, RotateCcw } from 'lucide-react';
-import { course, allExercises } from '../lib/content.js';
+import { course, allExercises, tracks, trackBySlug } from '../lib/content.js';
 import { useStore } from '../lib/store.js';
 import { exerciseHref, lessonHref, go } from '../lib/router.js';
 
@@ -13,11 +13,12 @@ const STATUSES = [
 ];
 
 /** Every exercise in the course, filterable, plus quizzes to retry. */
-export default function Practice({ filter }) {
+export default function Practice({ filter, track: trackParam }) {
   const state = useStore();
   const [diff, setDiff] = useState(DIFFS.includes(filter) ? filter : 'all');
   const [status, setStatus] = useState('todo');
   const [mod, setMod] = useState('all');
+  const [track, setTrack] = useState(trackBySlug.has(trackParam) ? trackParam : 'all');
   const [q, setQ] = useState('');
   useEffect(() => {
     document.title = 'Practice · skill::issue';
@@ -28,6 +29,7 @@ export default function Practice({ filter }) {
     const needle = q.trim().toLowerCase();
     return allExercises.filter((e) => {
       if (diff !== 'all' && e.difficulty !== diff) return false;
+      if (track !== 'all' && e.lesson.track !== track) return false;
       if (mod !== 'all' && e.lesson.moduleSlug !== mod) return false;
       const st = state.done[e.id] ? 'solved' : state.code[e.id] != null ? 'started' : 'todo';
       if (status === 'todo' && st === 'solved') return false;
@@ -36,7 +38,8 @@ export default function Practice({ filter }) {
       if (needle && !`${e.title} ${e.lesson.title} ${e.lesson.moduleTitle}`.toLowerCase().includes(needle)) return false;
       return true;
     });
-  }, [diff, mod, status, q, state]);
+  }, [diff, mod, status, q, state, track]);
+  const inTrack = (e) => track === 'all' || e.lesson.track === track;
 
   const random = () => {
     const pool = list.filter((e) => !state.done[e.id]);
@@ -48,7 +51,7 @@ export default function Practice({ filter }) {
   for (const e of list) {
     const last = groups[groups.length - 1];
     if (last?.slug === e.lesson.moduleSlug) last.items.push(e);
-    else groups.push({ slug: e.lesson.moduleSlug, title: e.lesson.moduleTitle, index: e.lesson.moduleIndex, items: [e] });
+    else groups.push({ slug: e.lesson.moduleSlug, title: e.lesson.moduleTitle, index: e.lesson.moduleIndex, track: e.lesson.track, items: [e] });
   }
 
   const wrongQuizzes = course.lessons.map((l) => ({ l, n: l.quizzes.filter((qz) => state.quiz[qz.id] && !state.quiz[qz.id].correct).length })).filter((x) => x.n);
@@ -70,8 +73,9 @@ export default function Practice({ filter }) {
       <div className="filters" role="group" aria-label="Filters">
         <div className="chips" role="radiogroup" aria-label="Difficulty">
           {['all', ...DIFFS].map((d) => {
-            const total = d === 'all' ? allExercises.length : allExercises.filter((e) => e.difficulty === d).length;
-            const done = (d === 'all' ? allExercises : allExercises.filter((e) => e.difficulty === d)).filter((e) => state.done[e.id]).length;
+            const pool = allExercises.filter((e) => inTrack(e) && (d === 'all' || e.difficulty === d));
+            const total = pool.length;
+            const done = pool.filter((e) => state.done[e.id]).length;
             return (
               <button key={d} role="radio" aria-checked={diff === d} className={`chip ${d}${diff === d ? ' on' : ''}`} onClick={() => setDiff(d)}>
                 {d === 'all' ? 'All' : d[0].toUpperCase() + d.slice(1)}{' '}
@@ -93,13 +97,37 @@ export default function Practice({ filter }) {
           <label className="sr-only" htmlFor="practice-module">
             Module
           </label>
+          {tracks.length > 1 && (
+            <>
+              <label className="sr-only" htmlFor="practice-track">
+                Track
+              </label>
+              <select
+                id="practice-track"
+                value={track}
+                onChange={(e) => {
+                  setTrack(e.target.value);
+                  setMod('all');
+                }}
+              >
+                <option value="all">All tracks</option>
+                {tracks.map((t) => (
+                  <option key={t.slug} value={t.slug}>
+                    {t.title}
+                  </option>
+                ))}
+              </select>
+            </>
+          )}
           <select id="practice-module" value={mod} onChange={(e) => setMod(e.target.value)}>
             <option value="all">All modules</option>
-            {course.modules.map((m) => (
-              <option key={m.slug} value={m.slug}>
-                {String(m.index).padStart(2, '0')} · {m.title}
-              </option>
-            ))}
+            {course.modules
+              .filter((m) => track === 'all' || m.track === track)
+              .map((m) => (
+                <option key={m.slug} value={m.slug}>
+                  {String(m.index).padStart(2, '0')} · {m.title}
+                </option>
+              ))}
           </select>
           <div className="search-field">
             <Search size={15} aria-hidden="true" />
@@ -138,6 +166,7 @@ export default function Practice({ filter }) {
         <section key={g.slug} className="ex-group">
           <h2>
             <span className="mod-num">{String(g.index).padStart(2, '0')}</span> {g.title}
+            {track === 'all' && tracks.length > 1 && <span className="muted group-track">{trackBySlug.get(g.track)?.title}</span>}
           </h2>
           <ul className="ex-list">
             {g.items.map((e) => {

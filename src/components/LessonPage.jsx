@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { BookOpen, Code2 } from 'lucide-react';
 import Lesson from './Lesson.jsx';
 import { visit } from '../lib/store.js';
-import { loadLesson, neighbors } from '../lib/content.js';
+import { loadLesson, neighbors, trackBySlug } from '../lib/content.js';
 import { lessonHref, go } from '../lib/router.js';
 
 const Ide = lazy(() => import('./Ide.jsx'));
@@ -66,7 +66,8 @@ function LessonSkeleton({ meta }) {
         <article className="lesson">
           <header className="lesson-header">
             <div className="eyebrow">
-              Module {meta.moduleIndex} · {meta.moduleTitle} · Lesson {meta.index}
+              {trackBySlug.get(meta.track) && <span className="muted">{trackBySlug.get(meta.track).title} · </span>}Module {meta.moduleIndex} · {meta.moduleTitle} · Lesson{' '}
+              {meta.index}
             </div>
             <h1>{meta.title}</h1>
             {meta.summary && <p className="lead">{meta.summary}</p>}
@@ -121,7 +122,9 @@ function LessonWorkspace({ lesson, initialExercise }) {
         },
       };
     const { next } = neighbors(lesson.id);
-    return next ? { label: `Next lesson: ${next.title}`, run: () => go(lessonHref(next)) } : { label: 'Back to the course overview', run: () => go('#/') };
+    return next
+      ? { label: `Next lesson: ${next.title}`, run: () => go(lessonHref(next)) }
+      : { label: 'Track complete: back to the overview', run: () => go(`#/track/${lesson.track}`) };
   };
 
   const resize = (pct) => setSplit(Math.min(72, Math.max(28, pct)));

@@ -122,6 +122,35 @@ describe('buildCourse', () => {
   });
 });
 
+describe('buildCourse with tracks', () => {
+  const course = buildCourse({
+    'content/02-systems/track.json': '{"title":"Systems","prerequisites":["foundations"]}',
+    'content/02-systems/01-sys-mem/module.json': '{"title":"Memory"}',
+    'content/02-systems/01-sys-mem/01-pages.md': '---\ntitle: Pages\n---\nhi',
+    'content/01-foundations/track.json': '{"title":"Foundations"}',
+    'content/01-foundations/01-basics/module.json': '{"title":"Basics"}',
+    'content/01-foundations/01-basics/01-hello.md': '---\ntitle: Hello\n---\nhi',
+    'content/03-empty/track.json': '{"title":"Nothing yet"}',
+  });
+  it('orders tracks, keeps lesson ids track-independent, and hides empty tracks', () => {
+    expect(course.errors).toEqual([]);
+    expect(course.tracks.map((t) => t.title)).toEqual(['Foundations', 'Systems']);
+    expect(course.lessons.map((l) => [l.id, l.track])).toEqual([
+      ['basics/hello', 'foundations'],
+      ['sys-mem/pages', 'systems'],
+    ]);
+    expect(course.lessons[1].path).toBe('02-systems/01-sys-mem/01-pages.md');
+    expect(course.tracks[1].prerequisites).toEqual(['foundations']);
+  });
+  it('rejects a module name used by two tracks', () => {
+    const dup = buildCourse({
+      'content/01-a/01-basics/01-x.md': '---\ntitle: X\n---\nhi',
+      'content/02-b/01-basics/01-y.md': '---\ntitle: Y\n---\nhi',
+    });
+    expect(dup.errors.join('\n')).toMatch(/unique across tracks/);
+  });
+});
+
 describe('output comparison and static checks', () => {
   it('ignores trailing whitespace and trailing blank lines only', () => {
     expect(normalizeOutput('a  \r\nb\t\n\n')).toBe('a\nb');

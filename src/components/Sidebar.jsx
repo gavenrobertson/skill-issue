@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { ChevronDown, CircleCheck, Circle, CircleDot } from 'lucide-react';
-import { course } from '../lib/content.js';
-import { useStore, lessonProgress, moduleProgress } from '../lib/store.js';
-import { lessonHref } from '../lib/router.js';
+import { lessonById, tracks, trackBySlug } from '../lib/content.js';
+import { useStore, lessonProgress, moduleProgress, trackProgress, resumeLesson } from '../lib/store.js';
+import { lessonHref, trackHref, go } from '../lib/router.js';
 
 export default function Sidebar({ currentLessonId, onNavigate }) {
   const state = useStore();
@@ -11,9 +11,41 @@ export default function Sidebar({ currentLessonId, onNavigate }) {
   const isOpenFn = (slug) => overrides[slug] ?? slug === currentModule;
   const toggle = (slug) => setOverrides((o) => ({ ...o, [slug]: !isOpenFn(slug) }));
 
+  const track = trackBySlug.get(lessonById.get(currentLessonId)?.track) || tracks[0];
+  const tp = trackProgress(track, state);
+
   return (
     <nav className="sidebar" aria-label="Course contents">
-      {course.modules.map((mod) => {
+      <div className="side-track">
+        {tracks.length > 1 ? (
+          <>
+            <label className="sr-only" htmlFor="side-track-select">
+              Track
+            </label>
+            <select
+              id="side-track-select"
+              value={track.slug}
+              onChange={(e) => {
+                const t = trackBySlug.get(e.target.value);
+                onNavigate?.();
+                go(lessonHref(resumeLesson(t, state)));
+              }}
+            >
+              {tracks.map((t) => (
+                <option key={t.slug} value={t.slug}>
+                  {t.title}
+                </option>
+              ))}
+            </select>
+          </>
+        ) : (
+          <strong>{track.title}</strong>
+        )}
+        <a href={trackHref(track)} className="side-track-link" onClick={onNavigate}>
+          Track overview · {tp.pct}%
+        </a>
+      </div>
+      {track.modules.map((mod) => {
         const p = moduleProgress(mod, state);
         const isOpen = isOpenFn(mod.slug);
         const pct = p.total ? Math.round((p.done / p.total) * 100) : 0;

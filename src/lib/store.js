@@ -140,6 +140,30 @@ export function lessonProgress(lesson, s = state) {
   return { done, total, complete };
 }
 
+/** Where to continue a track: the first unfinished lesson at or after the last one visited in it. */
+export function resumeLesson(track, s = state) {
+  const visited = track.lessons.filter((l) => s.visited[l.id]);
+  const lastId = s.last && track.lessons.some((l) => l.id === s.last) ? s.last : visited.sort((a, b) => s.visited[b.id] - s.visited[a.id])[0]?.id;
+  const start = Math.max(
+    0,
+    track.lessons.findIndex((l) => l.id === lastId),
+  );
+  for (let i = start; i < track.lessons.length; i++) if (!lessonProgress(track.lessons[i], s).complete) return track.lessons[i];
+  return track.lessons.find((l) => !lessonProgress(l, s).complete) || track.lessons[0];
+}
+
+export function trackProgress(track, s = state) {
+  let done = 0;
+  let total = 0;
+  for (const l of track.lessons) {
+    const p = lessonProgress(l, s);
+    done += p.done;
+    total += p.total;
+  }
+  const started = track.lessons.some((l) => s.visited[l.id]);
+  return { done, total, pct: total ? Math.round((done / total) * 100) : 0, started };
+}
+
 export function moduleProgress(mod, s = state) {
   let done = 0;
   let total = 0;

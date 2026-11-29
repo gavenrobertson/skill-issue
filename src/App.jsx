@@ -10,6 +10,7 @@ import ShortcutsDialog from './components/ShortcutsDialog.jsx';
 import Home from './pages/Home.jsx';
 
 const Practice = lazy(() => import('./pages/Practice.jsx'));
+const Track = lazy(() => import('./pages/Track.jsx'));
 const Playground = lazy(() => import('./pages/Playground.jsx'));
 const Settings = lazy(() => import('./pages/Settings.jsx'));
 
@@ -82,7 +83,8 @@ export default function App() {
         </p>
       </div>
     );
-  } else if (route.page === 'practice') main = <Practice key={route.filter || 'all'} filter={route.filter} />;
+  } else if (route.page === 'practice') main = <Practice key={`${route.filter}-${route.track}`} filter={route.filter} track={route.track} />;
+  else if (route.page === 'track') main = <Track key={route.track} slug={route.track} />;
   else if (route.page === 'playground') main = <Playground />;
   else if (route.page === 'settings') main = <Settings />;
   else main = <Home />;

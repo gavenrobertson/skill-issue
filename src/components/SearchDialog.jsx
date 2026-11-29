@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search } from 'lucide-react';
-import { course, loadSearchIndex } from '../lib/content.js';
+import { course, loadSearchIndex, tracks, trackBySlug } from '../lib/content.js';
 import { lessonHref, go } from '../lib/router.js';
 
 function snippet(lesson, text, terms) {
@@ -85,7 +85,10 @@ export default function SearchDialog({ onClose }) {
           {results.map(({ l, snip }, i) => (
             <li key={l.id}>
               <a href={lessonHref(l)} className={i === sel ? 'sel' : ''} onClick={onClose} onMouseEnter={() => setSel(i)}>
-                <span className="muted small">{l.moduleTitle}</span>
+                <span className="muted small">
+                  {trackBySlug.get(l.track)?.title && tracks.length > 1 ? `${trackBySlug.get(l.track).title} · ` : ''}
+                  {l.moduleTitle}
+                </span>
                 <strong>{l.title}</strong>
                 {snip && <span className="snip">{snip}</span>}
               </a>
