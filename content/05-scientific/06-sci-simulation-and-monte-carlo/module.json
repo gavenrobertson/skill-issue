@@ -1,0 +1,4 @@
+{
+  "title": "Simulation & Monte Carlo",
+  "description": "Reproducible randomness with splitmix64 and xoshiro256**, sampling uniform and normal variates yourself, Monte Carlo integration and its 1/sqrt(N) error, random walks and diffusion, agent-based models, cellular automata, the heat equation with explicit finite differences, and O(n^2) N-body gravity."
+}

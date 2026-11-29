@@ -1,0 +1,4 @@
+{
+  "title": "Floating Point Done Right",
+  "description": "How IEEE 754 numbers are really stored, machine epsilon and ULPs, rounding, catastrophic cancellation, comparing floats safely, summation error with Kahan and Neumaier, NaN/Inf/-0.0, printing floats exactly, and when to use integers or fixed point instead."
+}

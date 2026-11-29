@@ -1,0 +1,4 @@
+{
+  "title": "Linear Algebra",
+  "description": "Dense and sparse linear algebra from scratch: a row-major Matrix template, cache-friendly multiplication and tiling, Gaussian elimination with partial pivoting, LU decomposition, determinants, why not to invert, least squares and conditioning, and iterative solvers (Jacobi, Gauss-Seidel, conjugate gradient) on CSR sparse matrices."
+}

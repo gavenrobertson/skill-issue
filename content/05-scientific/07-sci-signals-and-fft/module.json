@@ -1,0 +1,4 @@
+{
+  "title": "Signals & the FFT",
+  "description": "Discrete signals, sampling and aliasing, the DFT, recursive and iterative radix-2 FFTs with bit reversal, the inverse FFT, fast convolution and exact polynomial and big-integer multiplication, windowing, moving averages and simple filters, and peak detection."
+}

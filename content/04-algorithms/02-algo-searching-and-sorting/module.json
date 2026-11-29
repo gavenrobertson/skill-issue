@@ -1,0 +1,4 @@
+{
+  "title": "Searching & Sorting",
+  "description": "Binary search done right (first and last true, on the answer, on real numbers), two pointers and sliding windows, prefix sums and difference arrays in 1D and 2D, the classic sorting algorithms implemented and analyzed, stability, comparator bugs, and selection with quickselect."
+}

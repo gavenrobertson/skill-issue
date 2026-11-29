@@ -1,0 +1,4 @@
+{
+  "title": "Parallel & Vectorized Numerics",
+  "description": "Making numeric kernels use every core and every SIMD lane without losing reproducibility: partitioned data parallelism, deterministic floating-point reductions, parallel scans and matrix multiply, std::execution policies, vectorization-friendly layouts, GCC vector extensions and SSE2 intrinsics, speedup measurement and Amdahl's law."
+}

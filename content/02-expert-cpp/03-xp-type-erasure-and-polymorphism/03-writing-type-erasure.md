@@ -180,74 +180,72 @@ void draw(const T& x, std::ostream& os) { os << x; }
 
 class Drawable {
     static constexpr std::size_t BufSize = 24;
-    alignas(std::max_align_t) std::byte buf_[BufSize];
-    void* ptr_ = nullptr;           // points into buf_ or to a heap object
-
-    struct VTable {
-        void (*draw)(const void* obj, std::ostream& os);
-        void (*copy)(const void* src, Drawable& dst);          // copy-construct into dst
-        void (*move)(void* src, Drawable& dst) noexcept;       // move-construct into dst
-        void (*destroy)(Drawable& self) noexcept;
-        bool inline_storage;
-    };
 
     template <class T>
     static constexpr bool fits = sizeof(T) <= BufSize && alignof(T) <= alignof(std::max_align_t) &&
                                  std::is_nothrow_move_constructible_v<T>;
 
-    template <class T>
-    static T* emplace(Drawable& d, auto&&... args) {
-        if constexpr (fits<T>) {
-            d.ptr_ = ::new (static_cast<void*>(d.buf_)) T(std::forward<decltype(args)>(args)...);
-        } else {
-            d.ptr_ = new T(std::forward<decltype(args)>(args)...);
-        }
-        return static_cast<T*>(d.ptr_);
+    // Creates a T in buf (if it fits) or on the heap, and returns where it lives.
+    template <class T, class... A>
+    static void* create(void* buf, A&&... args) {
+        if constexpr (fits<T>) return ::new (buf) T(std::forward<A>(args)...);
+        else return new T(std::forward<A>(args)...);
     }
+
+    struct VTable {
+        void (*draw)(const void* obj, std::ostream& os);
+        void* (*copy)(const void* src, void* dst_buf);          // returns the new object's address
+        void* (*move)(void* src, void* dst_buf) noexcept;       // ditto; destroys an inline source
+        void (*destroy)(void* obj) noexcept;
+        bool inline_storage;
+    };
 
     template <class T>
     static constexpr VTable vtable_for = {
         [](const void* obj, std::ostream& os) { draw(*static_cast<const T*>(obj), os); },
-        [](const void* src, Drawable& dst) { emplace<T>(dst, *static_cast<const T*>(src)); },
-        [](void* src, Drawable& dst) noexcept {
-            if constexpr (fits<T>) emplace<T>(dst, std::move(*static_cast<T*>(src)));
-            else dst.ptr_ = src;                                // heap: just hand over the pointer
+        [](const void* src, void* buf) { return create<T>(buf, *static_cast<const T*>(src)); },
+        [](void* src, void* buf) noexcept -> void* {
+            if constexpr (fits<T>) {
+                void* p = create<T>(buf, std::move(*static_cast<T*>(src)));
+                static_cast<T*>(src)->~T();                     // the moved-from inline object
+                return p;
+            } else {
+                return src;                                     // heap: just hand over the pointer
+            }
         },
-        [](Drawable& self) noexcept {
-            if constexpr (fits<T>) static_cast<T*>(self.ptr_)->~T();
-            else delete static_cast<T*>(self.ptr_);
+        [](void* obj) noexcept {
+            if constexpr (fits<T>) static_cast<T*>(obj)->~T();
+            else delete static_cast<T*>(obj);
         },
         fits<T>,
     };
 
-    const VTable* vt_ = nullptr;
+    alignas(std::max_align_t) std::byte buf_[BufSize];
+    void* ptr_ = nullptr;           // points into buf_ or to a heap object
+    const VTable* vt_ = nullptr;    // nullptr: empty (only after being moved from)
 
     void reset() noexcept {
-        if (vt_) vt_->destroy(*this);
+        if (vt_) vt_->destroy(ptr_);
         vt_ = nullptr;
         ptr_ = nullptr;
+    }
+    void take(Drawable& o) noexcept {   // *this is empty
+        vt_ = std::exchange(o.vt_, nullptr);
+        if (vt_) ptr_ = vt_->move(std::exchange(o.ptr_, nullptr), buf_);
     }
 
 public:
     template <class T>
         requires (!std::is_same_v<std::remove_cvref_t<T>, Drawable>)
-    Drawable(T&& value) {
-        using U = std::remove_cvref_t<T>;
-        emplace<U>(*this, std::forward<T>(value));
-        vt_ = &vtable_for<U>;
-    }
-    Drawable(const Drawable& o) : vt_(o.vt_) { vt_->copy(o.ptr_, *this); }
-    Drawable(Drawable&& o) noexcept : vt_(o.vt_) {
-        vt_->move(o.ptr_, *this);
-        if (vt_->inline_storage) o.reset();     // destroy the moved-from inline object
-        else { o.vt_ = nullptr; o.ptr_ = nullptr; }
-    }
-    Drawable& operator=(Drawable o) noexcept {      // copy-and-swap via move construction
+    Drawable(T&& value)
+        : ptr_(create<std::remove_cvref_t<T>>(buf_, std::forward<T>(value))),
+          vt_(&vtable_for<std::remove_cvref_t<T>>) {}
+
+    Drawable(const Drawable& o) : ptr_(o.vt_->copy(o.ptr_, buf_)), vt_(o.vt_) {}
+    Drawable(Drawable&& o) noexcept { take(o); }
+    Drawable& operator=(Drawable o) noexcept {   // copy (or move) into o, then take it over
         reset();
-        vt_ = o.vt_;
-        vt_->move(o.ptr_, *this);
-        if (vt_->inline_storage) o.reset();
-        else { o.vt_ = nullptr; o.ptr_ = nullptr; }
+        take(o);
         return *this;
     }
     ~Drawable() { reset(); }
@@ -255,7 +253,6 @@ public:
     friend void draw(const Drawable& d, std::ostream& os) { d.vt_->draw(d.ptr_, os); }
     bool is_inline() const { return vt_->inline_storage; }
 };
-
 
 struct Circle { double r; };
 void draw(const Circle& c, std::ostream& os) { os << "circle r=" << c.r; }
@@ -298,7 +295,11 @@ polygon 'triangle' with 3 points
   flag instead.)
 - **Moving differs by storage**: an inline object must be move-constructed into the destination's buffer
   and then destroyed in the source; a heap object is handed over by copying the pointer. The vtable's
-  `move` encodes that per type, at compile time, with `if constexpr`.
+  `move` encodes that per type, at compile time, with `if constexpr`, and returns where the object now
+  lives.
+- **The vtable functions only see `void*`s**, never a `Drawable`: the table is initialized inside the
+  class, where `Drawable` is still incomplete, so they can't touch its members (GCC is lenient about this,
+  Clang isn't).
 - **The templated constructor is constrained** so that it never competes with the copy and move
   constructors when the argument is itself a `Drawable` (a non-const `Drawable&` would otherwise match
   `T&&` better than `const Drawable&`).

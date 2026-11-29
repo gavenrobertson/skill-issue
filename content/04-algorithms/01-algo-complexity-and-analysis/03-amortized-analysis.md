@@ -49,20 +49,19 @@ int main() {
     auto doubling = [](long long c) { return c == 0 ? 1 : 2 * c; };
     auto plus1000 = [](long long c) { return c + 1000; };
     for (long long n : {1000LL, 10000LL, 100000LL, 1000000LL}) {
-        std::cout << "n=" << n << "  doubling: " << copies(n, doubling) << " copies (" << copies(n, doubling) / n
-                  << " per push)   +1000: " << copies(n, plus1000) << " copies\n";
+        std::cout << "n=" << n << "  doubling: " << copies(n, doubling) << " copies   +1000: " << copies(n, plus1000) << " copies\n";
     }
 }
 ```
 
 ```output
-n=1000  doubling: 1023 copies (1 per push)   +1000: 0 copies
-n=10000  doubling: 16383 copies (1 per push)   +1000: 45000 copies
-n=100000  doubling: 131071 copies (1 per push)   +1000: 4950000 copies
-n=1000000  doubling: 1048575 copies (1 per push)   +1000: 499500000 copies
+n=1000  doubling: 1023 copies   +1000: 0 copies
+n=10000  doubling: 16383 copies   +1000: 45000 copies
+n=100000  doubling: 131071 copies   +1000: 4950000 copies
+n=1000000  doubling: 1048575 copies   +1000: 499500000 copies
 ```
 
-Doubling stays below 1 copy per push however large `n` gets. Growing by a **fixed amount** (+1000) is
+Doubling stays below 2 copies per push however large `n` gets. Growing by a **fixed amount** (+1000) is
 quadratic: the copies are `1000 + 2000 + 3000 + … ≈ n²/2000`. That is why every real vector grows
 **multiplicatively** (libstdc++ and libc++ by 2, MSVC by 1.5). Any factor greater than 1 gives `O(1)`
 amortized; the factor only trades memory for copies.
