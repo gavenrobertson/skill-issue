@@ -1,0 +1,4 @@
+{
+  "title": "Complexity & Analysis",
+  "description": "Big-O, Θ and Ω made precise, analyzing loops and recursive code, the Master theorem, amortized analysis, space complexity, which complexities fit which input sizes, fast I/O, avoiding time-limit traps and stress-testing against a brute force."
+}

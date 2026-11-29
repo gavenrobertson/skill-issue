@@ -495,7 +495,7 @@ template <std::ranges::forward_range V>
 class chunk_view : public std::ranges::view_interface<chunk_view<V>> {
     using BaseIt = std::ranges::iterator_t<V>;
     using Diff = std::ranges::range_difference_t<V>;
-    V base_{};
+    V base_ = V();
     Diff n_ = 1;
 
 public:
@@ -523,7 +523,7 @@ public:
         friend bool operator==(const iterator& a, std::default_sentinel_t) { return a.cur_ == a.end_; }
     };
 
-    chunk_view() = default;
+    chunk_view() requires std::default_initializable<V> = default;
     chunk_view(V base, Diff n) : base_(std::move(base)), n_(n) {}
     iterator begin() { return {std::ranges::begin(base_), std::ranges::end(base_), n_}; }
     std::default_sentinel_t end() { return {}; }

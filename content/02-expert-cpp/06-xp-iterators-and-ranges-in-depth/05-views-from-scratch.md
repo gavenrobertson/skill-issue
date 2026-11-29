@@ -57,7 +57,7 @@ template <std::ranges::input_range V, std::copy_constructible F>
     requires std::ranges::view<V> && std::is_object_v<F> &&
              std::regular_invocable<const F&, std::ranges::range_reference_t<V>>
 class transform_view : public std::ranges::view_interface<transform_view<V, F>> {
-    V base_{};
+    V base_ = V();
     F fn_;
 
 public:
@@ -85,7 +85,7 @@ public:
         friend bool operator==(const iterator& a, const std::ranges::sentinel_t<V>& s) { return a.it_ == s; }
     };
 
-    transform_view() = default;
+    transform_view() requires std::default_initializable<V> && std::default_initializable<F> = default;
     transform_view(V base, F fn) : base_(std::move(base)), fn_(std::move(fn)) {}
 
     iterator begin() { return {std::ranges::begin(base_), this}; }
@@ -143,6 +143,10 @@ The important decisions:
 - **Store a view, not a range.** The class template requires `std::ranges::view<V>`, and the deduction
   guide turns any argument into one with `std::views::all_t<R>`: `ref_view` for an lvalue container,
   `owning_view` for a temporary, the view itself otherwise.
+- **Default construction is conditional.** `ref_view` has no default constructor, so
+  `transform_view() requires std::default_initializable<V> && std::default_initializable<F> = default;`
+  only exists when the members can be default-constructed (the member initializer `V base_ = V();`
+  is used only by that constructor). Views needn't be default constructible since C++20's P2325.
 - **The iterator points back to its parent** to reach `fn_`. That's why views like this are not
   borrowed ranges: their iterators depend on the view object.
 - **`end()` returns the base sentinel when the base isn't common**, so infinite ranges work.
@@ -352,7 +356,7 @@ template <std::ranges::view V>
 class take_view : public std::ranges::view_interface<take_view<V>> {
     using BaseIt = std::ranges::iterator_t<V>;
     using Diff = std::ranges::range_difference_t<V>;
-    V base_{};
+    V base_ = V();
     Diff count_ = 0;
 
 public:
@@ -377,7 +381,7 @@ public:
         friend bool operator==(const iterator& i, const sentinel& s) { return i.left_ == 0 || i.it_ == s.end; }
     };
 
-    take_view() = default;
+    take_view() requires std::default_initializable<V> = default;
     take_view(V base, Diff count) : base_(std::move(base)), count_(count) {}
     iterator begin() { return {std::ranges::begin(base_), count_}; }
     sentinel end() { return {std::ranges::end(base_)}; }
@@ -695,7 +699,7 @@ template <std::ranges::forward_range V, class Pred>
              std::indirect_unary_predicate<const Pred, std::ranges::iterator_t<V>>
 class filter_view : public std::ranges::view_interface<filter_view<V, Pred>> {
     using BaseIt = std::ranges::iterator_t<V>;
-    V base_{};
+    V base_ = V();
     Pred pred_;
     std::optional<BaseIt> cached_begin_;
 

@@ -38,7 +38,7 @@ $ nm -C app.o
 | `B` / `b` | defined in `.bss` | `int zeros;` |
 | `R` / `r` | defined in `.rodata` | read-only data |
 | `W` | weak definition | inline functions, template instantiations |
-| `V` | weak object | inline variables, static data members of templates |
+| `u` / `V` | unique global / weak object | GCC marks inline variables, `static` locals of inline functions and static data members of templates `u` (one copy per program, even across shared libraries) |
 | `U` | **undefined**: used here, defined elsewhere | `extern int ext;` that is used, a call to another TU's function |
 
 **Uppercase means global** (external linkage, visible to other objects); **lowercase means local**
@@ -76,7 +76,7 @@ Usual cause: a non-`inline` function or variable *defined* in a header included 
 
 Some definitions are *expected* to appear in many objects: every TU that uses `inline int square(int)` or
 `std::vector<int>::push_back` gets its own compiled copy. The compiler emits these as **weak** symbols
-(`W`/`V`) in "COMDAT" sections, and the linker's rule is:
+(`W`, and `u` for such variables) in "COMDAT" sections, and the linker's rule is:
 
 - several **strong** definitions of one name: error;
 - one strong and any number of weak: the strong one wins, the weak ones are discarded;
