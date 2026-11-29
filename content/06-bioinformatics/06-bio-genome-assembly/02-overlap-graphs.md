@@ -59,8 +59,8 @@ algorithm is known, and the best exact algorithms are exponential. For a handful
 search works (try extending the path with each unused successor, undo on failure); for millions of reads,
 it's hopeless. Real overlap-based assemblers instead simplify the graph (remove edges implied by others,
 building a **string graph**) until most of it is unambiguous chains, and they only work with long reads,
-where there are far fewer nodes. This **overlap–layout–consensus** (OLC) approach is used by Canu, hifiasm
-and Flye-style long-read assemblers.
+where there are far fewer nodes. This **overlap–layout–consensus** (OLC) approach, in its string-graph form,
+is what long-read assemblers such as Canu and hifiasm use.
 
 ## Computing overlaps
 

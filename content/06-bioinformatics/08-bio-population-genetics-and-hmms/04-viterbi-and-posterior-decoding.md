@@ -23,6 +23,7 @@ state with the largest `v_k(n)` and follow the pointers backwards: that's the **
 sequence alignment. Logs turn the products into sums, so Viterbi needs no log-sum-exp at all.
 
 ```cpp run
+#include <algorithm>
 #include <cmath>
 #include <cstdio>
 #include <string>

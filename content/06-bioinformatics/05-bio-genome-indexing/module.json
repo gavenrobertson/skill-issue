@@ -1,4 +1,4 @@
 {
-  "title": "Genome Indexing: Suffix Arrays, BWT & FM-Index",
+  "title": "Genome Indexing",
   "description": "Finding millions of short reads in a 3-billion-letter genome: exact matching, tries and suffix tries, suffix arrays and LCP arrays, the Burrows-Wheeler transform, and the FM-index behind BWA and Bowtie."
 }

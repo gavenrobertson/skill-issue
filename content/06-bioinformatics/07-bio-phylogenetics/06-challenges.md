@@ -738,6 +738,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <algorithm>
 #include <array>
 #include <cctype>
 #include <iostream>

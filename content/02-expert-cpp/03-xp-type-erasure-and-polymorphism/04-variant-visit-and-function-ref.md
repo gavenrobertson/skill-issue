@@ -537,8 +537,8 @@ overload for each of the 9 ordered pairs (or a generic catch-all for some of the
 ```
 
 ```hint
-All lambdas must return the same type: write `std::string("nothing happens")`, not a bare string literal,
-or every result becomes `const char*`... which can't hold the concatenated strings.
+`std::visit` requires every overload to return the **same** type. The concatenations return
+`std::string`, so write `std::string("nothing happens")` rather than a bare literal (a `const char*`).
 ```
 
 ```stdin
@@ -669,18 +669,29 @@ template <class Sig> class FunctionRef;
 
 template <class R, class... Args>
 class FunctionRef<R(Args...)> {
-    void* obj_;
-    R (*call_)(void*, Args...);
+    union Target {
+        void* obj;                // a callable object
+        R (*fn)(Args...);         // or a plain function (function pointers don't convert to void*)
+    } target_;
+    R (*call_)(Target, Args...);
+
 public:
     template <class F>
-        requires (!std::is_same_v<std::remove_cvref_t<F>, FunctionRef>) && std::is_invocable_r_v<R, F&, Args...>
+        requires (!std::is_same_v<std::remove_cvref_t<F>, FunctionRef>) &&
+                 (!std::is_function_v<std::remove_reference_t<F>>) && std::is_invocable_r_v<R, F&, Args...>
     FunctionRef(F&& f) noexcept
-        : obj_(const_cast<void*>(static_cast<const void*>(std::addressof(f)))),
-          call_([](void* o, Args... args) -> R {
-              return (*static_cast<std::remove_reference_t<F>*>(o))(std::forward<Args>(args)...);
-          }) {}
+        : call_([](Target t, Args... args) -> R {
+              return (*static_cast<std::remove_reference_t<F>*>(t.obj))(std::forward<Args>(args)...);
+          }) {
+        target_.obj = const_cast<void*>(static_cast<const void*>(std::addressof(f)));
+    }
 
-    R operator()(Args... args) const { return call_(obj_, std::forward<Args>(args)...); }
+    FunctionRef(R (*fn)(Args...)) noexcept
+        : call_([](Target t, Args... args) -> R { return t.fn(std::forward<Args>(args)...); }) {
+        target_.fn = fn;
+    }
+
+    R operator()(Args... args) const { return call_(target_, std::forward<Args>(args)...); }
 };
 
 long long subtract(long long a, long long b) { return a - b; }
@@ -726,10 +737,10 @@ lambda converted to a function pointer that casts the `void*` back to `F*` and c
 ```
 
 ```hint
-A plain function like `subtract` arrives as `F = long long (&)(long long, long long)`: a reference to a
-function. `std::remove_reference_t<F>*` is then a function pointer type, and casting a `void*` to it is
-conditionally supported (GCC accepts it). Alternatively, handle function pointers in a separate
-constructor.
+A plain function like `subtract` is the catch: `std::addressof(subtract)` is a **function pointer**, and
+function pointers don't convert to `void*`. Exclude function types from the template constructor
+(`!std::is_function_v<std::remove_reference_t<F>>`) and add a second constructor taking
+`R (*)(Args...)`, storing it in a union next to the `void*`.
 ```
 
 ```stdin

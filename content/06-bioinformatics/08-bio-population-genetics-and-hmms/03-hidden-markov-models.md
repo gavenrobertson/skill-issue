@@ -76,7 +76,9 @@ P(x, FLLLLL) = 8.543e-05   (log -9.3678)
 P(x, LLLLLL) = 9.226e-04   (log -6.9883)
 ```
 
-For five sixes in a row, "switched to the loaded die after the first roll" explains the data best of the three.
+Of these three paths, "loaded all along" explains the rolls best. The first roll, a `2`, is less likely under the
+loaded die (0.1 instead of 1/6), but starting fair would mean paying a factor of 0.05 for the switch to the loaded
+die afterwards, which costs far more.
 
 ## The forward algorithm
 

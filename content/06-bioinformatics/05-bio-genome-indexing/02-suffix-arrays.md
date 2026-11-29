@@ -207,15 +207,16 @@ at the second character.
 :::
 
 :::quiz
-In prefix doubling, suffixes `i` and `j` have equal ranks after the round with `k = 4`. What does that mean?
+In prefix doubling, suffixes `i` and `j` still have equal ranks after the round printed as `after k=4` in the
+example above. What does that mean?
 
 - [ ] Suffixes `i` and `j` are equal.
 - [x] Their first 4 characters are equal (or both suffixes are shorter and identical).
 - [ ] They differ somewhere in their first 4 characters.
 - [ ] `i` and `j` are 4 positions apart.
 
-After the round that compares pairs of 2-character ranks, ranks reflect the first 4 characters. The next
-round will compare their first 8.
+That round sorted by pairs of 2-character ranks, so the new ranks reflect the first 4 characters. The next
+round compares their first 8.
 :::
 
 ## Exercises
