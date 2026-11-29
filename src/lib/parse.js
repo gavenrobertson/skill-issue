@@ -287,43 +287,77 @@ export function parseLesson(src, moduleSlug, fileName) {
 
 /**
  * Build the course from a map of path -> raw string.
- * Paths look like ".../content/02-variables/03-literals.md" and ".../content/02-variables/module.json".
+ * Layout: content/<NN-track>/track.json, content/<NN-track>/<NN-module>/module.json, content/<NN-track>/<NN-module>/<NN-lesson>.md
+ * (A flat content/<NN-module>/... layout is still accepted and becomes a single "main" track.)
+ * Lesson ids are "<module>/<lesson>" without number prefixes, so module slugs must be unique across tracks.
  */
 export function buildCourse(files) {
+  const tracks = new Map();
   const modules = new Map();
   const errors = [];
-  const paths = Object.keys(files).sort();
-  for (const path of paths) {
-    const m = path.match(/content\/([^/]+)\/([^/]+)$/);
+  const getTrack = (folder) => {
+    const slug = folder ? stripOrder(folder) : 'main';
+    if (!tracks.has(slug)) tracks.set(slug, { slug, folder: folder || '00-main', title: slug, description: '', modules: [] });
+    return tracks.get(slug);
+  };
+  for (const path of Object.keys(files).sort()) {
+    const tm = path.match(/content\/([^/]+)\/track\.json$/);
+    if (tm) {
+      try {
+        Object.assign(getTrack(tm[1]), JSON.parse(files[path]));
+      } catch (e) {
+        errors.push(`${tm[1]}/track.json: ${e.message}`);
+      }
+      continue;
+    }
+    const m = path.match(/content\/(?:([^/]+)\/)?([^/]+)\/([^/]+)$/);
     if (!m) continue;
-    const [, folder, file] = m;
+    const [, trackFolder, folder, file] = m;
+    if (file !== 'module.json' && !file.endsWith('.md')) continue;
+    const track = getTrack(trackFolder);
     const slug = stripOrder(folder);
-    if (!modules.has(slug)) modules.set(slug, { slug, folder, title: slug, description: '', lessons: [] });
+    const where = trackFolder ? `${trackFolder}/${folder}` : folder;
+    if (!modules.has(slug)) {
+      const mod = { slug, folder, track: track.slug, title: slug, description: '', lessons: [], where };
+      modules.set(slug, mod);
+      track.modules.push(mod);
+    } else if (modules.get(slug).track !== track.slug) {
+      errors.push(`${where}: module slug "${slug}" is already used in track "${modules.get(slug).track}" (module names must be unique across tracks)`);
+      continue;
+    }
     const mod = modules.get(slug);
     if (file === 'module.json') {
       try {
         Object.assign(mod, JSON.parse(files[path]));
       } catch (e) {
-        errors.push(`${folder}/module.json: ${e.message}`);
+        errors.push(`${where}/module.json: ${e.message}`);
       }
-    } else if (file.endsWith('.md')) {
+    } else {
       const { lesson, errors: errs } = parseLesson(files[path], slug, file);
-      lesson.path = `${folder}/${file}`;
+      lesson.path = `${where}/${file}`;
       mod.lessons.push(lesson);
-      errors.push(...errs.map((e) => `${folder}/${file}: ${e}`));
+      errors.push(...errs.map((e) => `${where}/${file}: ${e}`));
     }
   }
-  const list = [...modules.values()].filter((m) => m.lessons.length).sort((a, b) => a.folder.localeCompare(b.folder));
-  list.forEach((mod, mi) => {
-    mod.index = Number(mod.folder.match(/^\d+/)?.[0]) || mi + 1;
-    mod.lessons.forEach((l, li) => {
-      l.index = li + 1;
-      l.moduleTitle = mod.title;
-      l.moduleIndex = mod.index;
+  const trackList = [...tracks.values()].sort((a, b) => a.folder.localeCompare(b.folder));
+  for (const t of trackList) {
+    t.modules = t.modules.filter((m) => m.lessons.length).sort((a, b) => a.folder.localeCompare(b.folder));
+    t.index = Number(t.folder.match(/^\d+/)?.[0]) || 0;
+    t.modules.forEach((mod, mi) => {
+      mod.index = Number(mod.folder.match(/^\d+/)?.[0]) || mi + 1;
+      mod.trackTitle = t.title;
+      mod.lessons.forEach((l, li) => {
+        l.index = li + 1;
+        l.moduleTitle = mod.title;
+        l.moduleIndex = mod.index;
+        l.track = t.slug;
+      });
     });
-  });
+  }
+  const tracksWithContent = trackList.filter((t) => t.modules.length);
+  const list = tracksWithContent.flatMap((t) => t.modules);
   const lessons = list.flatMap((mod) => mod.lessons);
-  return { modules: list, lessons, errors };
+  return { tracks: tracksWithContent, modules: list, lessons, errors };
 }
 
 /** Normalize program output for comparison: trim trailing spaces per line and trailing blank lines. */

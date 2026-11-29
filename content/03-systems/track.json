@@ -1,0 +1,7 @@
+{
+  "title": "Systems Programming",
+  "tagline": "Close to the metal",
+  "description": "How programs really run: memory and the machine, linking and ABIs, operating system interfaces, concurrency and the memory model, lock-free code, performance engineering and binary formats.",
+  "level": "Advanced",
+  "prerequisites": ["foundations"]
+}

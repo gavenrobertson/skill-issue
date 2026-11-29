@@ -5,18 +5,26 @@ editing a lesson is just editing Markdown. Nothing is stored on a server.
 
 ```
 content/
-  01-getting-started/
-    module.json            {"title": "...", "description": "..."}
-    01-how-this-works.md   one lesson per file, ordered by the number prefix
-    02-what-is-cpp.md
+  01-foundations/                 a track (learning path people choose on the home page)
+    track.json                    {"title", "tagline", "description", "level", "prerequisites": ["foundations"]}
+    01-getting-started/           a module
+      module.json                 {"title": "...", "description": "..."}
+      01-how-this-works.md        one lesson per file, ordered by the number prefix
+      02-what-is-cpp.md
+  02-systems/
+    track.json
+    01-systems-memory-model/
+      ...
 ```
 
 - The number prefixes control order only. IDs come from the names **without** the
   prefix (`getting-started/what-is-cpp`), so you can reorder files without losing progress.
+- Lesson IDs are `<module>/<lesson>`, so **module folder names must be unique across all tracks**.
+  Prefix modules in new tracks with the track's topic (e.g. `01-sys-memory-and-the-machine`, `03-bio-sequence-alignment`).
 - Exercise IDs come from the exercise title, so **don't rename exercise titles** after
   you've used the site (you'd lose that exercise's saved code and its ✓).
 
-Run `npm run verify` (or `node scripts/verify-content.mjs content/05-control-flow`) after
+Run `npm run verify` (or `node scripts/verify-content.mjs content/01-foundations/05-control-flow`) after
 editing. It compiles every example and checks every exercise solution with `g++ -std=c++20 -Wall -Wextra`.
 
 ## Lesson file

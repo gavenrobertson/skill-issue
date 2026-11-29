@@ -1,0 +1,7 @@
+{
+  "title": "C++ Foundations",
+  "tagline": "Zero to hero",
+  "description": "Start here. Everything from your first program to classes, templates, the STL, lambdas, exceptions, move semantics and concurrency.",
+  "level": "Beginner → Advanced",
+  "icon": "foundation"
+}

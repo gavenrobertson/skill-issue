@@ -10,19 +10,22 @@ const INDEX = 'virtual:course';
 const SEARCH = 'virtual:course-search';
 
 function readContent(root) {
-  const dir = path.join(root, 'content');
+  const base = path.join(root, 'content');
   const files = {};
   const abs = [];
-  for (const folder of fs.readdirSync(dir)) {
-    const fdir = path.join(dir, folder);
-    if (!fs.statSync(fdir).isDirectory()) continue;
-    for (const file of fs.readdirSync(fdir)) {
-      if (!file.endsWith('.md') && file !== 'module.json') continue;
-      const p = path.join(fdir, file);
-      files[`content/${folder}/${file}`] = fs.readFileSync(p, 'utf8');
-      abs.push(p);
+  // content/<track>/track.json, content/<track>/<module>/{module.json,*.md}
+  const walk = (dir, depth) => {
+    for (const name of fs.readdirSync(dir)) {
+      const p = path.join(dir, name);
+      if (fs.statSync(p).isDirectory()) {
+        if (depth < 2) walk(p, depth + 1);
+      } else if (name.endsWith('.md') || name === 'module.json' || name === 'track.json') {
+        files[`content/${path.relative(base, p).split(path.sep).join('/')}`] = fs.readFileSync(p, 'utf8');
+        abs.push(p);
+      }
     }
-  }
+  };
+  walk(base, 0);
   return { files, abs };
 }
 
@@ -50,8 +53,20 @@ export default function coursePlugin() {
     load(id) {
       if (id === '\0' + INDEX) {
         const course = build(this);
+        const tracks = course.tracks.map((t) => ({
+          slug: t.slug,
+          title: t.title,
+          tagline: t.tagline || '',
+          description: t.description,
+          level: t.level || '',
+          index: t.index,
+          prerequisites: t.prerequisites || [],
+          modules: t.modules.map((m) => m.slug),
+        }));
         const modules = course.modules.map((m) => ({
           slug: m.slug,
+          track: m.track,
+          trackTitle: m.trackTitle,
           title: m.title,
           description: m.description,
           index: m.index,
@@ -64,13 +79,14 @@ export default function coursePlugin() {
             index: l.index,
             moduleTitle: l.moduleTitle,
             moduleIndex: l.moduleIndex,
+            track: l.track,
             headings: l.headings,
             exercises: l.exercises.map((e) => ({ id: e.id, title: e.title, difficulty: e.difficulty })),
             quizzes: l.quizzes.map((q) => ({ id: q.id })),
           })),
         }));
         const loaders = course.lessons.map((l) => `${JSON.stringify(l.id)}: () => import(${JSON.stringify(`/content/${l.path}?lesson`)})`);
-        return `export const modules = ${JSON.stringify(modules)};\nexport const loaders = {\n${loaders.join(',\n')}\n};\n`;
+        return `export const tracks = ${JSON.stringify(tracks)};\nexport const modules = ${JSON.stringify(modules)};\nexport const loaders = {\n${loaders.join(',\n')}\n};\n`;
       }
       if (id === '\0' + SEARCH) {
         const course = build(this);

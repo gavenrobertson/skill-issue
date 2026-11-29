@@ -1,0 +1,7 @@
+{
+  "title": "Bioinformatics & Computational Biology",
+  "tagline": "Code meets the genome",
+  "description": "DNA, RNA and proteins for programmers, sequence file formats, k-mers, sequence alignment, genome indexing with suffix arrays and the FM-index, genome assembly, phylogenetics, population genetics and hidden Markov models, all in fast C++.",
+  "level": "Intermediate → Advanced",
+  "prerequisites": ["foundations"]
+}

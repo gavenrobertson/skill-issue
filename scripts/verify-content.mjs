@@ -36,7 +36,7 @@ function walk(dir) {
 
 const files = {};
 for (const p of walk(join(root, 'content'))) {
-  if (p.endsWith('.md') || p.endsWith('module.json')) files[relative(root, p)] = readFileSync(p, 'utf8');
+  if (p.endsWith('.md') || p.endsWith('module.json') || p.endsWith('track.json')) files[relative(root, p)] = readFileSync(p, 'utf8');
 }
 const course = buildCourse(files);
 

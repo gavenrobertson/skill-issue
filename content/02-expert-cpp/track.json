@@ -1,0 +1,7 @@
+{
+  "title": "Expert C++",
+  "tagline": "Master the language",
+  "description": "Value categories, template metaprogramming, type erasure, allocators and object lifetime, coroutines, idioms and library design: what separates a C++ user from a C++ expert.",
+  "level": "Advanced",
+  "prerequisites": ["foundations"]
+}

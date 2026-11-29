@@ -1,0 +1,7 @@
+{
+  "title": "Algorithms & Data Structures",
+  "tagline": "Think in algorithms",
+  "description": "Complexity, searching and sorting, recursion and backtracking, dynamic programming, graphs, trees, string algorithms and advanced data structures, the toolkit behind technical interviews and competitive programming.",
+  "level": "Intermediate → Advanced",
+  "prerequisites": ["foundations"]
+}

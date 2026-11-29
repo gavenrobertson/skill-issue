@@ -1,0 +1,7 @@
+{
+  "title": "Scientific & High-Performance Computing",
+  "tagline": "Numbers at speed",
+  "description": "Floating point done right, numerical methods, linear algebra, simulation and Monte Carlo, and making numeric code fast with cache-aware layouts, vectorization and parallelism.",
+  "level": "Advanced",
+  "prerequisites": ["foundations"]
+}
