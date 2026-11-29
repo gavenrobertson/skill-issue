@@ -1,0 +1,4 @@
+{
+  "title": "Binary Data & Formats",
+  "description": "Working with raw bytes: bit manipulation, endianness and byte swapping, portable serialization, varints and zigzag encoding, base64, checksums (CRC32, Adler-32, FNV-1a), and designing and reading a small versioned binary file format."
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Population Genetics & Hidden Markov Models",
+  "description": "Allele frequencies, Hardy-Weinberg equilibrium, genetic drift and selection in reproducible Wright-Fisher simulations, hidden Markov models with forward, Viterbi and posterior decoding, and motif finding."
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Concurrency in Depth",
+  "description": "Beyond the basics: what threads cost, data races versus race conditions, mutex types and lock strategies, condition variables done right, bounded queues, thread pools, futures and packaged tasks, std::jthread with stop tokens, and C++20 latches, barriers and semaphores."
+}

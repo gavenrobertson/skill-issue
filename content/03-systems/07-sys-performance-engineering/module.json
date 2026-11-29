@@ -1,0 +1,4 @@
+{
+  "title": "Performance Engineering",
+  "description": "Making code fast on purpose: measuring correctly, Big-O versus constant factors, caches and locality, data-oriented design, branch prediction and branchless code, avoiding allocations, what the optimizer does, and an introduction to SIMD and auto-vectorization."
+}

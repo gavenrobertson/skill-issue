@@ -1,0 +1,4 @@
+{
+  "title": "Phylogenetics",
+  "description": "Reconstructing evolutionary trees from sequences: tree data structures and traversals, Newick, comparing trees, distance corrections, UPGMA, neighbor joining, small parsimony and bootstrap support."
+}

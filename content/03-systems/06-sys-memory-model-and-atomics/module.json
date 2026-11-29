@@ -1,0 +1,4 @@
+{
+  "title": "The Memory Model & Atomics",
+  "description": "What the C++ memory model actually promises: happens-before and synchronizes-with, atomic operations and memory orders explained with litmus tests, compare-exchange loops, spinlocks, lock-free stacks and ring buffers, the ABA problem, false sharing, and atomic_ref, wait and notify."
+}
