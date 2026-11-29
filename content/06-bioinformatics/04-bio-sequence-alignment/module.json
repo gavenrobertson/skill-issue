@@ -1,0 +1,4 @@
+{
+  "title": "Sequence Alignment",
+  "description": "Hamming and edit distance, dynamic-programming alignment (Needleman-Wunsch, Smith-Waterman, fitting and overlap), substitution matrices like BLOSUM62, affine gaps with Gotoh's three matrices, traceback, linear-space and banded alignment, and how BLAST seeds and extends."
+}

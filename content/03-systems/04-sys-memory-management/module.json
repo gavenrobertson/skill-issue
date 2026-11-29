@@ -1,0 +1,4 @@
+{
+  "title": "Memory Management",
+  "description": "Taking control of memory: how malloc works, arena and pool allocators, placement new and manual object lifetime, small-buffer optimization, std::pmr memory resources, and finding leaks and use-after-free with sanitizers."
+}

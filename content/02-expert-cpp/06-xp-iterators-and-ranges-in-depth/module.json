@@ -1,0 +1,4 @@
+{
+  "title": "Iterators & Ranges in Depth",
+  "description": "The C++20 iterator concepts, custom iterators and sentinels checked with static_assert, range-compatible containers, borrowed ranges and dangling, constrained algorithms with projections, and views and pipeable adaptors written from scratch."
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Operating System Interfaces",
+  "description": "How a C++ program talks to the kernel: system calls, POSIX file descriptors and errno, RAII wrappers for OS resources, stdio buffering, the environment and exit codes, and how processes, signals, pipes, mmap and sockets work."
+}

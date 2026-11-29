@@ -1,0 +1,4 @@
+{
+  "title": "Idioms & Design Patterns",
+  "description": "The idioms and patterns experienced C++ programmers reach for, and when not to: pImpl, rule of zero/five, NVI, strong types, passkeys, builders, observers with weak_ptr, command and undo, variant state machines, visitors, dependency injection and copy-on-write."
+}

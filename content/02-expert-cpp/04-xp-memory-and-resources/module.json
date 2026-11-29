@@ -1,0 +1,4 @@
+{
+  "title": "Memory & Resources",
+  "description": "RAII mastery with scope guards and custom deleters, shared_ptr internals, the exception safety guarantees in depth, placement new and alignment done correctly, std::pmr and object pools."
+}

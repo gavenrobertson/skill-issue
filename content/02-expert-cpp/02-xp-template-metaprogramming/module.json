@@ -1,0 +1,4 @@
+{
+  "title": "Template Metaprogramming",
+  "description": "Templates as compile-time functions: type traits from scratch, SFINAE and the detection idiom, tag dispatch, variadic packs and index sequences, type lists, concepts in depth, CRTP and compile-time strings."
+}

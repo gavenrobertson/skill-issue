@@ -1,0 +1,4 @@
+{
+  "title": "Memory and the Machine",
+  "description": "What a running program looks like to the hardware: the process address space and virtual memory, how objects are laid out in bytes, caches and locality, stack frames and calling conventions, and the rules for looking at raw bytes safely."
+}

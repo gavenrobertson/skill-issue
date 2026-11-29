@@ -1,0 +1,4 @@
+{
+  "title": "Value Categories & Object Lifetime",
+  "description": "The precise rules behind lvalues, prvalues and xvalues, guaranteed copy elision, temporary lifetime extension and its traps, dangling views, object lifetime and storage, moved-from states and ref-qualified member functions."
+}

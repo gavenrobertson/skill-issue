@@ -1,0 +1,4 @@
+{
+  "title": "Coroutines",
+  "description": "C++20 coroutines from the inside: suspension points, the promise_type and coroutine_handle machinery, awaiters, a Generator<T> written from scratch, lazy pipelines, Task types with symmetric transfer, a deterministic event loop, and the lifetime traps that bite experts."
+}

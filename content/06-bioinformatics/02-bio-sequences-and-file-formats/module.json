@@ -1,0 +1,4 @@
+{
+  "title": "Sequences and File Formats",
+  "description": "Representing DNA efficiently (alphabets, IUPAC codes, 2-bit packing), robust FASTA and FASTQ parsing, Phred quality scores, trimming and filtering reads, streaming large inputs, validation and assembly statistics like N50."
+}

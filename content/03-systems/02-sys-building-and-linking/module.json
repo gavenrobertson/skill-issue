@@ -1,0 +1,4 @@
+{
+  "title": "Building and Linking",
+  "description": "From source files to a running executable: translation units and object files, symbols and the linker, name mangling, static and shared libraries, the One Definition Rule, the ABI, CMake, and the compiler flags that matter."
+}

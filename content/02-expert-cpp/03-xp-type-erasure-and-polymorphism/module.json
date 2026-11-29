@@ -1,0 +1,4 @@
+{
+  "title": "Type Erasure & Polymorphism",
+  "description": "What virtual dispatch really costs, value versus reference semantics, how std::function and std::any work inside, writing your own type-erased wrappers with small buffer optimization, std::variant as closed polymorphism, function_ref and policy-based design."
+}

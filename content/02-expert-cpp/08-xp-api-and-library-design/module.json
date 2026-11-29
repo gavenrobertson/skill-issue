@@ -1,0 +1,4 @@
+{
+  "title": "API & Library Design",
+  "description": "Designing interfaces other people can use correctly: parameter passing, const-correctness and noexcept contracts, error handling at boundaries with a hand-written Result<T, E>, header hygiene, ABI and versioning, compile-time API checks, and a tiny unit-test framework."
+}

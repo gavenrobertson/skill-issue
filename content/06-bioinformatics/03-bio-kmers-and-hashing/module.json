@@ -1,0 +1,4 @@
+{
+  "title": "k-mers and Hashing",
+  "description": "Counting k-mers, canonical k-mers, rolling 2-bit encodings, minimizers, Jaccard similarity and MinHash sketches, Bloom filters, frequent words with mismatches, and the basics of motif finding."
+}
