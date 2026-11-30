@@ -1,0 +1,4 @@
+{
+  "title": "Evals & Production",
+  "description": "Building eval sets and graders, trajectory evaluation, pass rate, exact pass@k and latency percentiles, regression tests from recorded transcripts, A/B comparisons with a significance rule, hill-climbing without overfitting, cost and latency levers, deployment architecture, and a capstone mock coding agent."
+}

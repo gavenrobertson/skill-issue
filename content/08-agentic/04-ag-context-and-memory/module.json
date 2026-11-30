@@ -1,0 +1,4 @@
+{
+  "title": "Context & Memory",
+  "description": "Keep an agent's context useful and affordable: token budgets, truncation and summarization, prompt caching and server-side context management, memory that outlives a conversation, and retrieval-augmented generation with chunking, embeddings, BM25 and hybrid ranking."
+}

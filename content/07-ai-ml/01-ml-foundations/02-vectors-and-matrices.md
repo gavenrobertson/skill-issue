@@ -302,7 +302,11 @@ Write a `dot(a, b)` function first: the norm is `std::sqrt(dot(a, a))`, and the 
 ```
 
 ```expected
-?
+12.0000
+3.7417
+8.1854
+13.0000
+0.3655
 ```
 
 ```stdin
@@ -312,7 +316,11 @@ Write a `dot(a, b)` function first: the norm is `std::sqrt(dot(a, a))`, and the 
 ```
 
 ```expected hidden
-?
+50.0000
+5.0000
+5.0000
+7.0000
+1.0000
 ```
 
 ```stdin
@@ -322,7 +330,11 @@ Write a `dot(a, b)` function first: the norm is `std::sqrt(dot(a, a))`, and the 
 ```
 
 ```expected hidden
-?
+0.0000
+1.0000
+2.8723
+4.5000
+0.0000
 ```
 :::
 
@@ -416,7 +428,8 @@ by row, you can read straight into `data` with one loop.
 ```
 
 ```expected
-?
+58.00 64.00
+139.00 154.00
 ```
 
 ```stdin
@@ -443,7 +456,7 @@ shape mismatch: (2 x 2) * (3 x 1)
 ```
 
 ```expected hidden
-?
+-1.00
 ```
 
 ```stdin
@@ -456,7 +469,9 @@ shape mismatch: (2 x 2) * (3 x 1)
 ```
 
 ```expected hidden
-?
+1.00 0.50 -1.00
+-2.00 -1.00 2.00
+3.00 1.50 -3.00
 ```
 
 ```checks
@@ -540,7 +555,10 @@ to each element.
 ```
 
 ```expected
-?
+3.000
+4.000
+2.000
+max: example 1
 ```
 
 ```stdin
@@ -554,7 +572,11 @@ to each element.
 ```
 
 ```expected hidden
-?
+6.000
+6.000
+-3.000
+6.000
+max: example 0
 ```
 
 ```stdin
@@ -565,6 +587,7 @@ to each element.
 ```
 
 ```expected hidden
-?
+-5.500
+max: example 0
 ```
 :::

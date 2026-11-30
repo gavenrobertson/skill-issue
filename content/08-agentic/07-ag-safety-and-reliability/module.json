@@ -1,0 +1,4 @@
+{
+  "title": "Safety & Reliability",
+  "description": "Threat models for agents, direct and indirect prompt injection, least privilege and allow/ask/deny permission engines, human approvals, sandboxing and egress allowlists, secrets and redaction, guardrails, rate limiting, loops and runaway cost, circuit breakers, and observability with logs, traces and per-session cost."
+}

@@ -124,7 +124,11 @@ int main() {
 ```
 
 ```output
-?
+0xe220a8397b1dcdaf
+0x6e789e6aa1b965f4
+0x06c45d188009454f
+0.741565 0.159910 0.278601 0.344191
+8 1 5 9 0 4 3 2 6 7
 ```
 
 > **Pitfall:** Don't create a new `Rng` inside a loop (`Rng(seed).uniform()` every iteration): you get the
@@ -228,7 +232,9 @@ int main() {
 ```
 
 ```output
-?
+mean 80 2, std 22.3607 0.7071
+(80, 2) -> (0.0000, 0.0000)
+(200, 5) -> (5.3666, 4.2426)
 ```
 
 The second test house is far outside the training range, and its z-scores (above 5 and 4) say so. A model
@@ -250,8 +256,9 @@ std::cout << (a.next() == b.next()) << ' ' << (a.next() == b.next());
 - [ ] `1 0`
 
 `b` is a copy of `a`'s state, so `b` produces the same sequence `s1, s2, s3, ...`. But `a` has already
-used `s1`, so the first comparison is `s2 == s1` and the second `s3 == s2`: both false (splitmix64 never
-repeats a value within 2⁶⁴ calls of the same stream... and neighbouring outputs are almost never equal).
+used `s1`, so the first comparison is `s2 == s1` and the second `s3 == s2`. Both are false: every step of
+splitmix64's scrambling is reversible, so different states always give different outputs, and a stream never
+repeats a value within its period of 2⁶⁴ calls.
 :::
 
 :::quiz
@@ -325,7 +332,10 @@ constants need the `ULL` suffix.
 ```
 
 ```expected
-?
+16294208416658607535
+7960286522194355700
+487617019471545679
+0.970882 0.106347 0.327326
 ```
 
 ```stdin
@@ -333,7 +343,9 @@ constants need the `ULL` suffix.
 ```
 
 ```expected
-?
+13679457532755275413
+2949826092126892291
+0.278601 0.344191
 ```
 
 ```stdin
@@ -341,7 +353,11 @@ constants need the `ULL` suffix.
 ```
 
 ```expected hidden
-?
+16490336266968443936
+16834447057089888969
+4048727598324417001
+7862637804313477842
+0.705571 0.824672 0.942614 0.251429
 ```
 
 ```checks
@@ -415,7 +431,8 @@ all-positive or all-negative columns).
 ```
 
 ```expected
-?
+0.2500 1.0000
+1.5000 -0.2500
 ```
 
 ```stdin
@@ -426,7 +443,7 @@ all-positive or all-negative columns).
 ```
 
 ```expected hidden
-?
+0.0000 0.5000 0.0000
 ```
 
 ```stdin
@@ -441,7 +458,9 @@ all-positive or all-negative columns).
 ```
 
 ```expected hidden
-?
+0.0000
+0.5000
+1.3333
 ```
 :::
 
@@ -534,7 +553,8 @@ Print a space **before** each index, right after the label. Then an empty set na
 ```
 
 ```expected
-?
+train: 8 1 5 9 0 4 3
+test: 2 6 7
 ```
 
 ```stdin
@@ -542,7 +562,8 @@ Print a space **before** each index, right after the label. Then an empty set na
 ```
 
 ```expected
-?
+train: 3 2 1 4 0
+test:
 ```
 
 ```stdin
@@ -550,7 +571,8 @@ Print a space **before** each index, right after the label. Then an empty set na
 ```
 
 ```expected hidden
-?
+train:
+test: 0
 ```
 
 ```stdin
@@ -558,7 +580,8 @@ Print a space **before** each index, right after the label. Then an empty set na
 ```
 
 ```expected hidden
-?
+train: 3 10 9 6 4 5 0 2 7
+test: 11 8 1
 ```
 
 ```checks
@@ -660,7 +683,10 @@ off in the last bit, giving `-0.0000`. Format the number, and if the string is `
 ```
 
 ```expected
-?
+mean: 80.0000 2.0000
+std: 22.3607 0.7071
+0.0000 0.0000
+5.3666 4.2426
 ```
 
 ```stdin
@@ -673,7 +699,10 @@ off in the last bit, giving `-0.0000`. Format the number, and if the string is `
 ```
 
 ```expected hidden
-?
+mean: 0.2000 4.0000
+std: 0.0816 0.0000
+0.0000 0.0000
+2.4495 0.0000
 ```
 
 ```stdin
@@ -684,6 +713,8 @@ off in the last bit, giving `-0.0000`. Format the number, and if the string is `
 ```
 
 ```expected hidden
-?
+mean: 0.0000
+std: 3.0000
+0.0000
 ```
 :::

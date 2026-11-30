@@ -1,0 +1,4 @@
+{
+  "title": "The Agent Loop",
+  "description": "Build the loop that turns a model into an agent, against a scripted mock model: a tool registry and dispatcher, argument validation, error results, termination and budgets, retries with backoff and jitter, parallel tool execution, ReAct traces and deterministic replay."
+}

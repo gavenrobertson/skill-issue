@@ -1,0 +1,4 @@
+{
+  "title": "LLM APIs & Tool Use",
+  "description": "The Messages API as raw JSON: requests, responses, content blocks, tools defined with JSON Schema, the tool_use / tool_result cycle, stop reasons, parallel calls, structured outputs and streaming. You build a JSON parser, a schema validator and an SSE stream parser in C++."
+}

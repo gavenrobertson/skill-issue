@@ -1,0 +1,4 @@
+{
+  "title": "Planning & Orchestration",
+  "description": "The workflow patterns (chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer), plan-and-execute, task DAGs with dependency scheduling and bounded concurrency, fan-out and fan-in of subagents, state machines for control flow, and durable execution with checkpoints, resume and idempotent side effects."
+}

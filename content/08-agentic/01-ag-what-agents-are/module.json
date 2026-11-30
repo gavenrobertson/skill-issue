@@ -1,0 +1,4 @@
+{
+  "title": "What Agents Are",
+  "description": "How LLMs actually generate text, the chat message format, the step from a single call to workflows to agents (and when not to build one), the perceive-reason-act loop, cost and latency, and the landscape of ways to build agents today."
+}

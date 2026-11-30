@@ -1,0 +1,4 @@
+{
+  "title": "Multi-Agent Systems & MCP",
+  "description": "Multi-agent architectures (lead and specialists, handoffs, blackboards, message passing), mailboxes and routing, the Model Context Protocol in depth (JSON-RPC 2.0 framing, lifecycle, capabilities, tools, resources, prompts, stdio), building an MCP server and a client-side tool aggregator, and how coding agents like Claude Code work inside."
+}
