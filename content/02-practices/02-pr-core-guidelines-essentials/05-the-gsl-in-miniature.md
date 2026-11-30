@@ -24,7 +24,7 @@ lines long. Writing them yourself is the best way to understand what they promis
 | `Expects(c)`, `Ensures(c)` | precondition and postcondition checks | I.6, I.8 |
 | `finally(f)` | run `f` at scope exit | E.19 |
 | `index` | a signed index type (`std::ptrdiff_t`) | ES.107 |
-| `at(c, i)` | bounds-checked element access | ES.103 |
+| `at(c, i)` | bounds-checked element access | SL.con.3 |
 
 ## span: say "a range of elements"
 

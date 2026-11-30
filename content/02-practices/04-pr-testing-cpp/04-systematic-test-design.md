@@ -176,7 +176,8 @@ int main() {
 ```
 
 ```output
-?
+run 2 failed on [0 2 3 2 0 0 0]
+shrunk to [0 0]
 ```
 
 The shrunk counterexample points straight at the bug: two equal values at the **end** of the input.
@@ -535,7 +536,7 @@ ok: 500 cases
 ```
 
 ```expected
-?
+case 1 failed: "ca"
 ```
 
 ```stdin
@@ -543,7 +544,7 @@ ok: 500 cases
 ```
 
 ```expected hidden
-?
+case 6 failed: "ccccccccccccccccccc"
 ```
 
 ```stdin
@@ -551,7 +552,7 @@ ok: 500 cases
 ```
 
 ```expected hidden
-?
+case 1 failed: "ccbbbbbbbbb"
 ```
 
 ```stdin
