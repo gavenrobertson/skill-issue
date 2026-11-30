@@ -1,0 +1,7 @@
+{
+  "title": "Machine Learning & AI in C++",
+  "tagline": "Build it from scratch",
+  "description": "Classical ML, gradients and automatic differentiation, neural networks, tensors and fast inference, CNNs and tokenizers, transformers and LLM inference, and reinforcement learning, all implemented from scratch in C++, the language underneath PyTorch, TensorFlow and llama.cpp.",
+  "level": "Intermediate → Advanced",
+  "prerequisites": ["foundations"]
+}
