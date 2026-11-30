@@ -1,0 +1,7 @@
+{
+  "title": "Agentic AI Engineering",
+  "tagline": "Build agents that work",
+  "description": "Everything about building AI agents: how LLM APIs and tool use really work, the agent loop, context and memory, retrieval, planning and multi-agent orchestration, MCP, safety and permissions, evals and production. You build the infrastructure yourself in C++ against scripted models, so every exercise is testable.",
+  "level": "Intermediate → Advanced",
+  "prerequisites": ["foundations"]
+}
