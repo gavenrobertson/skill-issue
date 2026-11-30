@@ -1,0 +1,4 @@
+{
+  "title": "Style & Readability",
+  "description": "Code is read far more than it is written: naming conventions across Google, LLVM and the Core Guidelines, clang-format, header and include organization, comments that earn their place, small functions, named constants, auto and brace initialization, east vs west const, and consistent error messages."
+}

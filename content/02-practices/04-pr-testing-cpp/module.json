@@ -1,0 +1,4 @@
+{
+  "title": "Testing C++",
+  "description": "Why and what to test, test structure and naming, a tiny self-registering test framework, GoogleTest, Catch2 and doctest, stubs, fakes and mocks with dependency injection, boundary values and equivalence classes, property-based testing with shrinking, golden tests, a TDD kata, and fuzzing with libFuzzer."
+}

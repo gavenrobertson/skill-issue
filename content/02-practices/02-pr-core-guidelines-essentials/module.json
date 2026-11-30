@@ -1,0 +1,4 @@
+{
+  "title": "C++ Core Guidelines Essentials",
+  "description": "What the C++ Core Guidelines are and how to read a rule, then the essentials every professional applies: express intent, precise interfaces, the parameter-passing table, rule of zero and invariants, RAII and smart pointers, safe expressions and casts, const and constexpr, an error-handling policy, and the GSL ideas (span, not_null, owner, narrow) built in miniature."
+}

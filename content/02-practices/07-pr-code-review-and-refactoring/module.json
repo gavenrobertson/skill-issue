@@ -1,0 +1,4 @@
+{
+  "title": "Code Review and Refactoring",
+  "description": "What reviewers look for, a catalog of C++ code smells, refactoring safely behind characterization tests, and modernizing legacy C and C++98-style code step by step: containers, smart pointers, std::string, constexpr, return values, Result types, named casts, algorithms and enum class."
+}

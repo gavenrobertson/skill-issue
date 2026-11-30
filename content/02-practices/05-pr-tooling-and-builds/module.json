@@ -1,0 +1,4 @@
+{
+  "title": "Tooling and Builds",
+  "description": "The tools around the compiler that working C++ engineers use every day: modern target-based CMake and presets, package managers and reproducible builds, sanitizers in practice, static analysis with clang-tidy and cppcheck, and keeping compile times under control."
+}

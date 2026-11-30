@@ -1,0 +1,4 @@
+{
+  "title": "Debugging and Profiling",
+  "description": "Finding bugs and slow code systematically: a debugging method, gdb and lldb essentials, assertions, logging and reading crash output, minimizing failing inputs with delta debugging, git bisect, and profiling with sampling profilers, Valgrind tools and flame graphs."
+}

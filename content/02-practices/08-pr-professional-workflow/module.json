@@ -1,0 +1,4 @@
+{
+  "title": "Professional Workflow",
+  "description": "How C++ gets built, shipped and maintained by teams: version control practices, CI pipelines, documentation, semantic versioning and ABI compatibility, logging, configuration and secrets, portability, performance culture, security practices, and a capstone that turns a messy program into production-quality code."
+}

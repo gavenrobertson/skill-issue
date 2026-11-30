@@ -1,0 +1,4 @@
+{
+  "title": "Writing Safe Code",
+  "description": "Practical defenses against the bugs C++ is famous for: an undefined-behavior checklist, integer safety with checked arithmetic and std::cmp_less, bounds safety with span and ranges, lifetime safety and iterator invalidation, always-initialize, [[nodiscard]], enum class and strong types, the warning flags that matter, hardened standard libraries, and where the C++ safety debate is heading."
+}
