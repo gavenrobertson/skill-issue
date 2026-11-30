@@ -68,7 +68,7 @@ directly, with full relative accuracy:
 #include <iostream>
 
 int main() {
-    for (double x : {1e-5, 1e-10, 1e-15}) {
+    for (double x : {1e-5, 1e-10, 1e-14}) {
         std::cout << std::format("x={:.0e}  exp(x)-1 {:.6e}  expm1 {:.6e}  log(1+x) {:.6e}  log1p {:.6e}\n", x,
                                  std::exp(x) - 1, std::expm1(x), std::log(1 + x), std::log1p(x));
     }
@@ -78,7 +78,7 @@ int main() {
 ```output
 x=1e-05  exp(x)-1 1.000005e-05  expm1 1.000005e-05  log(1+x) 9.999950e-06  log1p 9.999950e-06
 x=1e-10  exp(x)-1 1.000000e-10  expm1 1.000000e-10  log(1+x) 1.000000e-10  log1p 1.000000e-10
-x=1e-15  exp(x)-1 1.110223e-15  expm1 1.000000e-15  log(1+x) 1.110223e-15  log1p 1.000000e-15
+x=1e-14  exp(x)-1 9.992007e-15  expm1 1.000000e-14  log(1+x) 9.992007e-15  log1p 1.000000e-14
 ```
 
 Typical uses: compound interest `(1 + r)^n - 1 = expm1(n * log1p(r))` for small rates; the probability
