@@ -1,0 +1,7 @@
+{
+  "title": "Professional C++ Practices",
+  "tagline": "Write C++ like a pro",
+  "description": "How working engineers write C++: style and readability, the C++ Core Guidelines, writing safe code, testing, builds and tooling (CMake, sanitizers, static analysis), debugging and profiling, code review and modernizing legacy code, and professional workflow.",
+  "level": "Intermediate",
+  "prerequisites": ["foundations"]
+}
