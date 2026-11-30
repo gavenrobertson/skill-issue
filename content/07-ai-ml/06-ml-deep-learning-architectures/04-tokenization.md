@@ -17,6 +17,7 @@ The simplest tokenizer uses one token per character:
 3. Reserve a special ID for characters never seen in training: `<unk>` (unknown).
 
 ```cpp run
+#include <cstddef>
 #include <iostream>
 #include <map>
 #include <set>
@@ -168,6 +169,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <cstddef>
 #include <iostream>
 #include <map>
 #include <set>
@@ -261,6 +263,7 @@ int main() {
 
 ```cpp solution
 #include <algorithm>
+#include <cstddef>
 #include <iostream>
 #include <map>
 #include <string>
@@ -359,6 +362,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <cstddef>
 #include <iostream>
 #include <map>
 #include <string>

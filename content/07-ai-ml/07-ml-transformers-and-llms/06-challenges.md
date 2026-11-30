@@ -79,6 +79,7 @@ int main() {
 ```cpp solution
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>
@@ -288,6 +289,7 @@ int main() {
 ```cpp solution
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>
@@ -458,6 +460,7 @@ int main() {
 ```cpp solution
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>
@@ -726,6 +729,7 @@ int main() {
 ```cpp solution
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <cstdint>
 #include <iostream>
 #include <numeric>
@@ -922,6 +926,7 @@ int main() {
 ```cpp solution
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>

@@ -51,6 +51,7 @@ The gridworld is the standard RL test environment. In this track it is specified
   equal and the earlier action in the order up, right, down, left wins.
 
 ```cpp run
+#include <algorithm>
 #include <format>
 #include <iostream>
 #include <string>
@@ -266,6 +267,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <algorithm>
 #include <format>
 #include <iostream>
 #include <string>

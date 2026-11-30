@@ -618,6 +618,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <cstddef>
 #include <iostream>
 #include <map>
 #include <set>
@@ -1093,6 +1094,7 @@ int main() {
 ```cpp solution
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>

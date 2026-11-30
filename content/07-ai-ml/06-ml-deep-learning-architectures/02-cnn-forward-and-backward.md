@@ -328,6 +328,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <cstddef>
 #include <iostream>
 #include <vector>
 

@@ -64,6 +64,7 @@ from the file I/O:
 
 ```cpp run
 #include <bit>
+#include <cstddef>
 #include <cstdint>
 #include <format>
 #include <iostream>
@@ -195,6 +196,7 @@ int main() {
 
 ```cpp solution
 #include <bit>
+#include <cstddef>
 #include <cstdint>
 #include <format>
 #include <iostream>
@@ -305,6 +307,7 @@ int main() {
 
 ```cpp solution
 #include <bit>
+#include <cstddef>
 #include <cstdint>
 #include <filesystem>
 #include <format>
@@ -501,6 +504,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <cstddef>
 #include <cstdint>
 #include <iostream>
 #include <string>

@@ -61,6 +61,7 @@ and the window of output `(i, j)` starts at input `(i*S - P, j*S - P)`.
 | 224 | 7 | 3 | 2 | 112 | the first layer of ResNet |
 
 ```cpp run
+#include <cstddef>
 #include <iostream>
 #include <vector>
 

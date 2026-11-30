@@ -52,6 +52,7 @@ tensor is destroyed (PyTorch uses intrusive reference counting for the same reas
 #include <memory>
 #include <numeric>
 #include <stdexcept>
+#include <utility>
 #include <vector>
 
 class Tensor {

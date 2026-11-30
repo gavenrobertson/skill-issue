@@ -36,6 +36,7 @@ factual answers, but on longer text it tends to loop ("I think that I think that
 most likely continuation of a repetition is often more repetition.
 
 ```cpp run
+#include <cstddef>
 #include <iostream>
 #include <string>
 #include <vector>
@@ -290,6 +291,7 @@ int main() {
 ```cpp solution
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <numeric>

@@ -317,6 +317,7 @@ int main() {
 
 ```cpp solution
 #include <algorithm>
+#include <cstddef>
 #include <deque>
 #include <format>
 #include <iostream>

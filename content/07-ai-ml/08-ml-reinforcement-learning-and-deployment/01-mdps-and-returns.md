@@ -60,6 +60,7 @@ Why discount?
 an episode in one backward pass:
 
 ```cpp run
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>

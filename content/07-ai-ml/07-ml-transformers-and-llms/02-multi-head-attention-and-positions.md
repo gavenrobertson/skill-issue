@@ -79,9 +79,11 @@ key at position `n` depends only on the **relative** position `m - n`:
 
 ```cpp run
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>
+#include <utility>
 #include <vector>
 
 // x with d decimals; never prints "-0.000"
@@ -260,6 +262,7 @@ int main() {
 
 ```cpp solution
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>

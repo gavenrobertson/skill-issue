@@ -29,6 +29,7 @@ steps, just like the embedding gradients of the previous lesson are summed over 
 
 ```cpp run
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>
@@ -441,6 +442,7 @@ int main() {
 
 ```cpp solution
 #include <algorithm>
+#include <cstddef>
 #include <format>
 #include <iostream>
 #include <string>

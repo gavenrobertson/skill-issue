@@ -48,6 +48,7 @@ arm is abandoned forever. "Optimism in the face of uncertainty" gives a regret (
 always pulling the best arm) that grows only like `log T`, which is provably the best possible order.
 
 ```cpp run
+#include <cstddef>
 #include <cstdint>
 #include <format>
 #include <iostream>

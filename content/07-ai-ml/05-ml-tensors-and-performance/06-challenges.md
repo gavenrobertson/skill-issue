@@ -91,6 +91,7 @@ int main() {
 #include <iostream>
 #include <memory>
 #include <string>
+#include <utility>
 #include <vector>
 
 using Shape = std::vector<std::size_t>;
@@ -617,6 +618,7 @@ int main() {
 ```
 
 ```cpp solution
+#include <cstddef>
 #include <iostream>
 #include <vector>
 

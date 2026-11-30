@@ -165,6 +165,7 @@ chunking. Split the dimension that doesn't need a reduction whenever you can.
 
 ```cpp run
 #include <cstddef>
+#include <functional>
 #include <iostream>
 #include <thread>
 #include <vector>

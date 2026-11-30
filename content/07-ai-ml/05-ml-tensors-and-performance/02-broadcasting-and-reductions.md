@@ -50,6 +50,7 @@ So a broadcasting binary op is: compute the result shape, expand both inputs to 
 then run one loop over the result's indices.
 
 ```cpp run
+#include <algorithm>
 #include <cstddef>
 #include <iostream>
 #include <stdexcept>
