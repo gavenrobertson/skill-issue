@@ -1,0 +1,4 @@
+{
+  "title": "Reinforcement Learning and Deployment",
+  "description": "MDPs, returns and discounting, value and policy iteration on gridworlds, multi-armed bandits with epsilon-greedy and UCB1, Q-learning, then shipping models: a versioned binary weight format, a tiny graph-executing inference runtime, batching for latency and throughput, calibration and drift monitoring, and a map of the C++ ML ecosystem."
+}

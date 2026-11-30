@@ -1,0 +1,4 @@
+{
+  "title": "Tensors and Performance",
+  "description": "The machinery under every deep learning framework: a Tensor with shape, strides and shared storage, zero-copy views, broadcasting and reductions, fast and deterministic multithreaded matrix multiplication, NCHW vs NHWC, im2col, operator fusion, int8 quantization and fp16/bf16 conversion by bit manipulation."
+}

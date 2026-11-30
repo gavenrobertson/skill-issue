@@ -1,0 +1,4 @@
+{
+  "title": "Deep Learning Architectures",
+  "description": "Convolutions with padding and stride, pooling, a tiny CNN forward pass and the conv backward pass; embeddings, cosine similarity and nearest neighbors; character-level and byte-pair-encoding tokenizers with exact tie-breaking; recurrent networks, vanishing gradients, LSTM and GRU gates, and batching variable-length sequences with padding and masks."
+}

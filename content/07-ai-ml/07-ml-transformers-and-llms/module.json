@@ -1,0 +1,4 @@
+{
+  "title": "Transformers and LLMs",
+  "description": "Scaled dot-product attention step by step, causal masks, multi-head attention, sinusoidal and rotary position encodings, LayerNorm and RMSNorm, the transformer block, a tiny decoder-only forward pass, autoregressive generation with greedy, temperature, top-k and top-p sampling, the KV cache, how llama.cpp runs LLMs on CPUs, and perplexity."
+}
