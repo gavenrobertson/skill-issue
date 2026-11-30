@@ -1,0 +1,4 @@
+{
+  "title": "ML Foundations: Data, Losses and Metrics",
+  "description": "What machine learning is, datasets as vectors and matrices in C++, a reproducible PRNG for the whole track, train/validation/test splits and leakage, feature scaling, loss functions (MSE, MAE, cross-entropy) and classification metrics from the confusion matrix to an exact ROC-AUC."
+}
