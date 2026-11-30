@@ -1,0 +1,4 @@
+{
+  "title": "Neural Networks from Scratch",
+  "description": "Neurons and activation functions, the multilayer perceptron in matrix form, Xavier and He initialization with the track's PRNG, backpropagation derived and implemented by hand, numerically stable softmax and cross-entropy, the training loop with deterministic mini-batches, L2 regularization and early stopping, from XOR to a small 2D classifier."
+}

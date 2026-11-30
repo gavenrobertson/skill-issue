@@ -1,0 +1,4 @@
+{
+  "title": "Gradients and Automatic Differentiation",
+  "description": "Derivatives and the chain rule from intuition, partial derivatives and gradients, gradient checking with finite differences, gradient descent and its learning-rate pathologies, computational graphs, a reverse-mode autodiff engine built from scratch with operator overloading, and the SGD, momentum, RMSProp and Adam optimizers."
+}

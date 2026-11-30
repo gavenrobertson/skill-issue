@@ -1,0 +1,4 @@
+{
+  "title": "Classical Machine Learning Algorithms",
+  "description": "The workhorse algorithms, implemented from scratch with exact, reproducible rules: k-nearest neighbors, linear regression by normal equations and gradient descent, logistic regression, naive Bayes with log-probabilities, decision trees, k-means with k-means++, and PCA by power iteration."
+}

@@ -390,14 +390,14 @@ saved: 41.6%
 ```stdin
 3 15 1.25 0.1
 2000 100 1
-50 0
+60 0
 ```
 
 ```expected
 call 1: input=2100 read=0 write=2100
-no cache: $0.0070
-with cache: $0.0086
-saved: -22.3%
+no cache: $0.0072
+with cache: $0.0088
+saved: -21.9%
 ```
 
 ```stdin
