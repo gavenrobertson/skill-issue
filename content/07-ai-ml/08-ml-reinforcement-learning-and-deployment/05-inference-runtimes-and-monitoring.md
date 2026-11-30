@@ -232,16 +232,17 @@ A node may read the same input twice (`mul 2 x x`): count it twice, and decremen
 ```
 
 ```stdin
-5
+6
 y 1 z
 x 0
 z 2 h b
 h 2 x W
 W 0
+b 0
 ```
 
 ```expected
-error: unknown input b
+order: x W h b z y
 ```
 
 ```stdin
