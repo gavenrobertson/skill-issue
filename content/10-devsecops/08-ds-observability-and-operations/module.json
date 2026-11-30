@@ -1,0 +1,4 @@
+{
+  "title": "Observability and Operations",
+  "description": "Running services you can see into and recover: logs, metrics and traces, structured logging with redaction, Prometheus metric types and the exposition format, quantiles from histograms, SLIs, SLOs, error budgets and multi-window burn-rate alerts, distributed tracing and critical paths, GitOps drift detection, incident response and postmortems, chaos engineering, and disaster recovery objectives."
+}

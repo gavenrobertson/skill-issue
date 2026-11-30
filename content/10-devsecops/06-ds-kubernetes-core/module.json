@@ -1,0 +1,4 @@
+{
+  "title": "Kubernetes Core",
+  "description": "How Kubernetes works inside: the API server, etcd, scheduler, controllers and kubelet, declarative desired state and reconciliation loops, Pods, Deployments, ReplicaSets and Services with label selectors, ConfigMaps and Secrets, probes, resource requests, limits and QoS, scheduling with taints and affinity, rolling updates, autoscaling, Jobs, CronJobs, StatefulSets, and Helm and Kustomize."
+}

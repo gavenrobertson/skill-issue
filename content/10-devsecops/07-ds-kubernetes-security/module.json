@@ -1,0 +1,4 @@
+{
+  "title": "Kubernetes Security",
+  "description": "Defending a cluster layer by layer: the 4C's, the API request path, RBAC authorization and risky permissions, ServiceAccounts and bound tokens, Pod Security Standards and securityContext, NetworkPolicies and default deny, admission control and policy as code with OPA Gatekeeper and Kyverno, secrets encryption and rotation, and runtime threat detection over syscall streams."
+}
