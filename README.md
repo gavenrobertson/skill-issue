@@ -1,3 +1,5 @@
+<p align="center"><img src="public/logo.svg" alt="skill::issue" width="520" /></p>
+
 # skill::issue
 
 A personal, interactive C++ course that goes from zero to hero. Read a lesson, then write real C++ in the

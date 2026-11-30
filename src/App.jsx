@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { Menu, Search, Settings as SettingsIcon, Terminal, X, Sun, Moon, Dumbbell, Keyboard } from 'lucide-react';
+import { Menu, Search, Settings as SettingsIcon, X, Sun, Moon, Keyboard, Dumbbell, Terminal } from 'lucide-react';
 import { useHash, parseRoute, lessonHref, go } from './lib/router.js';
 import { lessonById, course, totals, neighbors } from './lib/content.js';
 import { useStore, setSettings } from './lib/store.js';
@@ -7,6 +7,7 @@ import Sidebar from './components/Sidebar.jsx';
 import LessonPage from './components/LessonPage.jsx';
 import SearchDialog from './components/SearchDialog.jsx';
 import ShortcutsDialog from './components/ShortcutsDialog.jsx';
+import Logo from './components/Logo.jsx';
 import Home from './pages/Home.jsx';
 
 const Practice = lazy(() => import('./pages/Practice.jsx'));
@@ -29,7 +30,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0c0f17' : '#f6f7fb');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0e0f11' : '#f5f5f2');
   }, [theme]);
 
   // Move focus to the page content on navigation, for keyboard and screen-reader users.
@@ -106,13 +107,19 @@ export default function App() {
           </button>
         )}
         <a href="#/" className="brand" aria-label="skill::issue home">
-          <span className="brand-mark" aria-hidden="true">
-            ::
-          </span>
-          <span>
-            skill<span className="accent">::</span>issue
-          </span>
+          <Logo />
         </a>
+        <nav className="main-nav" aria-label="Sections">
+          <a href="#/" className={route.page === 'home' || route.page === 'track' || route.page === 'lesson' ? 'on' : ''}>
+            Tracks
+          </a>
+          <a href="#/practice" className={route.page === 'practice' ? 'on' : ''}>
+            Practice
+          </a>
+          <a href="#/playground" className={route.page === 'playground' ? 'on' : ''}>
+            Playground
+          </a>
+        </nav>
         <div
           className="top-progress"
           role="progressbar"
@@ -124,14 +131,14 @@ export default function App() {
         >
           <div style={{ width: `${pct}%` }} />
         </div>
-        <nav className="top-nav" aria-label="Main">
+        <nav className="top-nav" aria-label="Tools">
           <button className="search-btn" onClick={() => setDialog('search')} title="Search lessons (Ctrl K)">
             <Search size={15} aria-hidden="true" /> <span>Search</span> <kbd aria-hidden="true">Ctrl K</kbd>
           </button>
-          <a href="#/practice" className={`icon-btn${route.page === 'practice' ? ' active' : ''}`} title="Practice" aria-label="Practice">
+          <a href="#/practice" className={`icon-btn show-narrow${route.page === 'practice' ? ' active' : ''}`} title="Practice" aria-label="Practice">
             <Dumbbell size={18} aria-hidden="true" />
           </a>
-          <a href="#/playground" className={`icon-btn${route.page === 'playground' ? ' active' : ''}`} title="Playground" aria-label="Playground">
+          <a href="#/playground" className={`icon-btn show-narrow${route.page === 'playground' ? ' active' : ''}`} title="Playground" aria-label="Playground">
             <Terminal size={18} aria-hidden="true" />
           </a>
           <button className="icon-btn hide-narrow" onClick={() => setDialog('shortcuts')} title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts">

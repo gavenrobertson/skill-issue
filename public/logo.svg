@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="t">
+  <title id="t">skill::issue</title>
+  <rect width="520" height="120" fill="#0E0F11"/>
+  <g transform="translate(28 24)">
+    <rect width="72" height="72" rx="13" fill="#FFD23F"/>
+    <path d="M10 48.4 21.8 24.8 33.6 48.4" fill="none" stroke="#121212" stroke-width="8.1" stroke-linejoin="miter" stroke-linecap="square"/>
+    <path d="M35.5 38.7c3-5.85 6.1-5.85 9.1 0s6.1 5.85 9.1 0 6.1-5.85 9.1 0" fill="none" stroke="#C42B2B" stroke-width="6.5" stroke-linecap="round"/>
+  </g>
+  <text x="124" y="72" font-family="'Martian Mono','JetBrains Mono',ui-monospace,monospace" font-size="40" font-weight="600" fill="#ECEBE6">skill<tspan fill="#FFD23F">::</tspan>issue</text>
+  <path d="M126 86c4.5-7 9-7 13.5 0s9 7 13.5 0 9-7 13.5 0 9 7 13.5 0 9-7 13.5 0 9 7 13.5 0 9-7 13.5 0 9 7 13.5 0" fill="none" stroke="#FF5C57" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="124" y="108" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="13" fill="#8D8C86">error: skill issue — learn C++ until it compiles</text>
+</svg>

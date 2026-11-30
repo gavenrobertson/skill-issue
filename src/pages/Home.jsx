@@ -1,30 +1,28 @@
-import { useEffect, useMemo } from 'react';
-import { ArrowRight, Terminal, Trophy, ListChecks, BookOpen, Flame, Dumbbell } from 'lucide-react';
-import { course, lessonById, totals, allExercises, tracks } from '../lib/content.js';
+import { useEffect } from 'react';
+import { ArrowRight } from 'lucide-react';
+import { lessonById, totals, allExercises, tracks } from '../lib/content.js';
 import { useStore, activityByDay, streak, dayKey, trackProgress, resumeLesson } from '../lib/store.js';
 import { lessonHref, exerciseHref, trackHref } from '../lib/router.js';
 
 const WEEKS = 18;
+const fmt = (n) => n.toLocaleString('en-US');
 
 export default function Home() {
   const state = useStore();
   useEffect(() => {
     document.title = 'skill::issue · Learn C++';
   }, []);
+
   const doneEx = allExercises.filter((e) => state.done[e.id]).length;
-  const doneQuiz = course.lessons.reduce((n, l) => n + l.quizzes.filter((q) => state.quiz[q.id]?.correct).length, 0);
+  const doneQuiz = tracks.reduce((n, t) => n + t.lessons.reduce((m, l) => m + l.quizzes.filter((q) => state.quiz[q.id]?.correct).length, 0), 0);
   const started = Object.keys(state.visited).length > 0;
-  const pct = totals.exercises + totals.quizzes ? Math.round(((doneEx + doneQuiz) / (totals.exercises + totals.quizzes)) * 100) : 0;
 
   // Resume in the track you were last working in.
-  const resume = useMemo(() => {
-    const last = state.last && lessonById.get(state.last);
-    const track = tracks.find((t) => t.slug === last?.track) || tracks[0];
-    return resumeLesson(track, state);
-  }, [state]);
+  const lastLesson = state.last && lessonById.get(state.last);
+  const resume = resumeLesson(tracks.find((t) => t.slug === lastLesson?.track) || tracks[0], state);
   const nextEx = resume?.exercises.find((e) => !state.done[e.id]);
 
-  const days = useMemo(() => activityByDay(state), [state]);
+  const days = activityByDay(state);
   const currentStreak = streak(days);
   const byDiff = ['easy', 'medium', 'hard'].map((d) => {
     const list = allExercises.filter((e) => e.difficulty === d);
@@ -34,99 +32,142 @@ export default function Home() {
   return (
     <div className="home">
       <section className="hero">
-        <div className="hero-text">
-          <p className="eyebrow">Interactive C++ · zero to hero</p>
+        <div className="hero-copy">
+          <p className="kicker">C++ · from int main() to systems, ML &amp; agents</p>
           <h1>
-            Learn C++ by <span className="accent">writing</span> C++.
+            It&rsquo;s not the compiler.
+            <br />
+            It&rsquo;s a <span className="flagged">skill issue</span>.
           </h1>
           <p className="lead">
-            {tracks.length} learning track{tracks.length === 1 ? '' : 's'}, {totals.lessons} lessons, {totals.exercises} auto-graded exercises and {totals.quizzes} quizzes: from{' '}
-            <code>int main()</code> to systems programming and beyond. Every exercise is compiled with a real GCC and checked against tests.
+            {tracks.length} tracks, {fmt(totals.lessons)} lessons and {fmt(totals.exercises)} exercises. Every exercise is compiled by a real GCC and checked against hidden tests,
+            so you fix it one error at a time.
           </p>
           <div className="hero-actions">
             {resume && (
               <a className="btn primary lg" href={nextEx && started ? exerciseHref(resume, nextEx) : lessonHref(resume)}>
-                {started ? 'Continue' : 'Start learning'} <ArrowRight size={17} aria-hidden="true" />
+                {started ? 'Continue' : 'Start with Foundations'} <ArrowRight size={17} aria-hidden="true" />
               </a>
             )}
             <a className="btn lg" href="#/practice">
-              <Dumbbell size={17} aria-hidden="true" /> Practice
+              Practice
             </a>
-            <a className="btn lg ghost" href="#/playground">
-              <Terminal size={17} aria-hidden="true" /> Playground
+            <a className="text-link" href="#/playground">
+              or open the playground
             </a>
           </div>
           {started && resume && (
-            <p className="muted resume-note">
-              Up next:{' '}
-              <a href={lessonHref(resume)}>
-                {resume.moduleTitle} → {resume.title}
-              </a>
-              {nextEx && <> · Exercise: {nextEx.title}</>}
+            <p className="resume-note">
+              Up next: <a href={lessonHref(resume)}>{resume.title}</a> <span className="muted">in {resume.moduleTitle}</span>
             </p>
           )}
         </div>
-        <div className="hero-stats">
-          <div className="stats-row">
-            <Stat icon={<Trophy size={18} />} value={`${pct}%`} label="complete" />
-            <Stat icon={<ListChecks size={18} />} value={`${doneEx}/${totals.exercises}`} label="exercises" />
-            <Stat icon={<BookOpen size={18} />} value={`${doneQuiz}/${totals.quizzes}`} label="quizzes" />
-            <Stat icon={<Flame size={18} />} value={currentStreak} label={`day streak`} />
+
+        <figure className="term" aria-label="Example: the compiler reports a skill issue">
+          <div className="term-bar" aria-hidden="true">
+            <span className="term-dots">
+              <i />
+              <i />
+              <i />
+            </span>
+            <span>~/you</span>
           </div>
-          <div className="progress big" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Course progress">
-            <div style={{ width: `${pct}%` }} />
-          </div>
-          <div className="diff-progress">
+          <pre>
+            <span className="t-dim">$</span> g++ -std=c++20 -Wall you.cpp{'\n'}
+            <span className="t-b">you.cpp:3:12:</span> <span className="t-err">error:</span> <span className="t-b">&lsquo;skill&rsquo; was not declared in this scope</span>
+            {'\n'}
+            <span className="t-dim">{'    3 |'}</span>
+            {'     return skill;\n'}
+            <span className="t-dim">{'      |'}</span>
+            {'            '}
+            <span className="t-err">^~~~~</span>
+            {'\n'}
+            <span className="t-b">you.cpp:3:12:</span> <span className="t-note">note:</span> did you mean &lsquo;<span className="t-fix">practice</span>&rsquo;?{'\n'}
+            {started ? (
+              <>
+                <span className="t-dim">$</span> ./skill-issue --status{'\n'}
+                <span className="t-ok">
+                  {fmt(doneEx)}/{fmt(totals.exercises)}
+                </span>{' '}
+                tests passing · {currentStreak}-day streak{'\n'}
+              </>
+            ) : null}
+            <span className="t-dim">$</span> <span className="cursor" aria-hidden="true" />
+          </pre>
+        </figure>
+      </section>
+
+      {started && (
+        <section className="progress-strip" aria-label="Your progress">
+          <div className="ps-numbers">
+            <div>
+              <span className="ps-value">
+                {fmt(doneEx)}
+                <small>/{fmt(totals.exercises)}</small>
+              </span>
+              <span className="ps-label">exercises</span>
+            </div>
+            <div>
+              <span className="ps-value">
+                {fmt(doneQuiz)}
+                <small>/{fmt(totals.quizzes)}</small>
+              </span>
+              <span className="ps-label">quizzes</span>
+            </div>
+            <div>
+              <span className="ps-value">{currentStreak}</span>
+              <span className="ps-label">day streak</span>
+            </div>
             {byDiff.map(({ d, total, done }) => (
-              <a key={d} href={`#/practice/${d}`} className={`diff-stat ${d}`}>
-                <span className={`diff-badge ${d}`}>{d}</span>
-                <span className="tabular">
-                  {done}/{total}
+              <a key={d} href={`#/practice/${d}`} className="ps-diff">
+                <span className="ps-value">
+                  {fmt(done)}
+                  <small>/{fmt(total)}</small>
                 </span>
+                <span className={`ps-label diff-${d}`}>{d}</span>
               </a>
             ))}
           </div>
           <Heatmap days={days} />
+        </section>
+      )}
+
+      <section className="tracks-section" aria-labelledby="tracks-title">
+        <div className="section-head">
+          <h2 id="tracks-title">Tracks</h2>
+          <p className="muted">Start with Foundations. Everything else assumes it.</p>
         </div>
+        <ol className="track-list">
+          {tracks.map((t, i) => {
+            const p = trackProgress(t, state);
+            return (
+              <li key={t.slug}>
+                <a className={`track-row${p.started ? ' started' : ''}`} href={trackHref(t)}>
+                  <span className="tr-index">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="tr-main">
+                    <span className="tr-title">{t.title}</span>
+                    <span className="tr-desc">{t.description}</span>
+                  </span>
+                  <span className="tr-meta">
+                    <span>{t.level}</span>
+                    <span>
+                      {t.modules.length} modules · {t.lessons.length} lessons
+                    </span>
+                    <span>{fmt(t.exercises)} exercises</span>
+                  </span>
+                  <span className="tr-progress" aria-label={`${p.pct}% complete`}>
+                    <span className="meter" aria-hidden="true">
+                      <i style={{ width: `${p.pct}%` }} />
+                    </span>
+                    <span className="tr-pct">{p.pct}%</span>
+                  </span>
+                  <ArrowRight className="tr-arrow" size={18} aria-hidden="true" />
+                </a>
+              </li>
+            );
+          })}
+        </ol>
       </section>
-
-      <h2 className="section-title">Choose your path</h2>
-      <section className="tracks-grid">
-        {tracks.map((t) => {
-          const p = trackProgress(t, state);
-          return (
-            <a key={t.slug} className={`track-card${p.started ? ' started' : ''}`} href={trackHref(t)}>
-              <div className="track-card-top">
-                <span className="track-tagline">{t.tagline}</span>
-                {t.level && <span className="level-badge">{t.level}</span>}
-              </div>
-              <h3>{t.title}</h3>
-              <p>{t.description}</p>
-              <div className="track-meta muted">
-                {t.modules.length} modules · {t.lessons.length} lessons · {t.exercises} exercises
-              </div>
-              <div className="progress" aria-hidden="true">
-                <div style={{ width: `${p.pct}%` }} />
-              </div>
-              <span className="track-cta">
-                {p.done ? `${p.pct}% complete · Continue` : t.prerequisites?.length ? 'Start (after Foundations)' : 'Start here'} <ArrowRight size={15} aria-hidden="true" />
-              </span>
-            </a>
-          );
-        })}
-      </section>
-    </div>
-  );
-}
-
-function Stat({ icon, value, label }) {
-  return (
-    <div className="stat">
-      <span className="stat-icon" aria-hidden="true">
-        {icon}
-      </span>
-      <span className="stat-value">{value}</span>
-      <span className="stat-label">{label}</span>
     </div>
   );
 }
