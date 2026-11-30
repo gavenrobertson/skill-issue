@@ -1,0 +1,4 @@
+{
+  "title": "Secure C++ & Hardening",
+  "description": "The memory-safety bug classes behind most C++ CVEs, compiler and linker hardening from the OpenSSF guide, sanitizers and fuzzing in CI, parsing untrusted input safely, constant-time comparison, secrets in memory, and least privilege at the process level."
+}

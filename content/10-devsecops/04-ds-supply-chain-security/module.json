@@ -1,0 +1,4 @@
+{
+  "title": "Software Supply Chain Security",
+  "description": "SBOMs in SPDX and CycloneDX, package URLs, lockfiles and pinning, semantic versions and OSV-style advisory matching, SHA-256 implemented from scratch, artifact verification, signing with Sigstore and transparency logs with Merkle inclusion proofs, SLSA levels and provenance, reproducible builds, and typosquatting and dependency confusion."
+}

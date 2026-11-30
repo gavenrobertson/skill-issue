@@ -1,0 +1,4 @@
+{
+  "title": "CI/CD Pipelines",
+  "description": "Pipeline design with stages, DAGs, gates, caches, matrices and artifacts; the anatomy of GitHub Actions and GitLab CI configs; SAST, DAST, SCA and secret scanning with entropy; securing the pipeline itself with pinned actions, OIDC, least-privilege tokens and injection-safe workflows; branch protection; and blue/green, canary and feature-flag deployments with automated rollback."
+}
