@@ -106,6 +106,7 @@ comparison is reliable.
 #include <format>
 #include <iostream>
 #include <map>
+#include <utility>
 #include <vector>
 
 double gini(const std::map<int, int>& counts, int n) {

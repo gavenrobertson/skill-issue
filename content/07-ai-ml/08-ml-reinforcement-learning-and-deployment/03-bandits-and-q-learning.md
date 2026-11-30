@@ -501,15 +501,15 @@ last episode steps: 6
 ```
 
 ```stdin
-.S..P.G
+G..S..P
 0.9 0.5 0.1 -0.1 1 -1
 100 30 3
 ```
 
 ```expected hidden
-policy: v^^^P^G
-start value: -0.9999
-last episode steps: 30
+policy: G<<<<^P
+start value: 0.6200
+last episode steps: 3
 ```
 
 ```checks

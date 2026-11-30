@@ -817,7 +817,7 @@ Backpropagation for a single output: with `dout = 2 (ŷ - y) / n`, the hidden un
 ```
 
 ```stdin
-16 8 6 11 0.1 3000 50 0.0001
+16 8 6 11 0.05 3000 50 0.0001
 -1.43 -0.87
 1.17 0.79
 2.48 0.60
@@ -850,17 +850,17 @@ Backpropagation for a single output: with `dout = 2 (ŷ - y) / n`, the hidden un
 ```
 
 ```expected
-stopped after epoch 1359
-best epoch 1309
-train mse 0.0476 val mse 0.0373
-f(0) = -0.0124
-f(1.5) = 1.0060
-f(-1.5) = -0.9257
-f(2.9) = 0.4814
+stopped after epoch 2662
+best epoch 2612
+train mse 0.0284 val mse 0.0523
+f(0) = -0.0281
+f(1.5) = 0.8576
+f(-1.5) = -0.8115
+f(2.9) = 0.2718
 ```
 
 ```stdin
-16 8 6 11 0.1 300 20 0.001
+16 8 6 11 0.05 300 20 0.001
 -1.43 -0.87
 1.17 0.79
 2.48 0.60
@@ -891,11 +891,11 @@ f(2.9) = 0.4814
 ```
 
 ```expected hidden
-stopped after epoch 170
-best epoch 150
-train mse 0.0379 val mse 0.0653
-f(0) = -0.0136
-f(1.5) = 0.7775
+stopped after epoch 253
+best epoch 233
+train mse 0.0388 val mse 0.0680
+f(0) = -0.0098
+f(1.5) = 0.7646
 ```
 
 ```stdin

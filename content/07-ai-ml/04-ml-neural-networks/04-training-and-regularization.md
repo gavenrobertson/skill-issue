@@ -206,6 +206,10 @@ universally. The rules used in this track:
 - training stops at the end of the epoch where the counter reaches `patience` (or after the maximum number of epochs);
 - the result is the model from the best epoch.
 
+Libraries usually add a `min_delta`: an epoch only counts as an improvement if it beats the best loss by more than that margin. It
+ignores improvements too small to matter, and it also keeps the decision from hinging on rounding noise when the validation loss is
+flat (the challenges use it).
+
 :::quiz
 A training set has 1000 examples and the batch size is 64. How many parameter updates happen in 5 epochs?
 

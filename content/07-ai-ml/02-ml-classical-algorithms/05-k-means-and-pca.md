@@ -64,6 +64,7 @@ running sums are exact and the choice is perfectly reproducible.
 Here is k-means++ seeding followed by Lloyd's algorithm with the stopping rule above:
 
 ```cpp run
+#include <algorithm>
 #include <cstdint>
 #include <format>
 #include <iostream>
