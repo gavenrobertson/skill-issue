@@ -1,0 +1,4 @@
+{
+  "title": "The Numerical C++ Toolkit",
+  "description": "Designing numeric code in modern C++: generic algorithms constrained with std::floating_point, constexpr math and compile-time tables, units and dimensional analysis with strong types, std::complex, std::valarray and <numbers>, the <cmath> functions that matter (hypot, fma, expm1, log1p), handling domain errors and NaNs, and testing numeric code with tolerances and property tests."
+}

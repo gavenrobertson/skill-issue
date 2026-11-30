@@ -1,0 +1,4 @@
+{
+  "title": "Numerical Methods",
+  "description": "The classic toolbox for continuous problems: root finding with bisection, Newton and the secant method, numerical differentiation and the step-size trade-off, quadrature from the trapezoid rule to adaptive Simpson and Gauss-Legendre, interpolation and the Runge phenomenon, and how to decide when an iteration has converged."
+}

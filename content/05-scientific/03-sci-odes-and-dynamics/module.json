@@ -1,0 +1,4 @@
+{
+  "title": "ODEs and Dynamical Systems",
+  "description": "Simulating things that change: modeling with ordinary differential equations, Euler's method, Heun, midpoint and RK4, step size, stability and stiffness with implicit Euler, systems of ODEs with std::array state, projectiles with drag, predator-prey and epidemic models, and symplectic integrators that conserve energy."
+}

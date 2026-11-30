@@ -385,11 +385,11 @@ max nan fmax 4 strict nan
 ```
 
 ```stdin
--inf -0 0 -5
+-inf -7 -0.5 -5
 ```
 
 ```expected hidden
-max -0 fmax -0 strict -0
+max -0.5 fmax -0.5 strict -0.5
 ```
 
 ```stdin

@@ -1,0 +1,4 @@
+{
+  "title": "Recursion & Backtracking",
+  "description": "Recursive thinking and recursion trees, fast exponentiation, generating subsets, permutations and combinations (with duplicates), backtracking with pruning for N-Queens and Sudoku, bitmask enumeration, meet in the middle, and divide and conquer from closest pair to Karatsuba."
+}

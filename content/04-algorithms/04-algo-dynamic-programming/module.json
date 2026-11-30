@@ -1,0 +1,4 @@
+{
+  "title": "Dynamic Programming",
+  "description": "From recursion to memoization to tabulation, designing states and transitions, the classic 1D and 2D problems (coins, grid paths, LIS, LCS, edit distance, knapsack, interval DP), DP over subsets and over trees, reconstructing optimal solutions, saving memory, and an introduction to digit DP."
+}
