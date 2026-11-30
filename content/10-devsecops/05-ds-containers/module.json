@@ -1,0 +1,4 @@
+{
+  "title": "Containers for C++ Services",
+  "description": "What a container really is (namespaces, cgroups, overlay filesystems, OCI images and runtimes), Dockerfiles for C++ with multi-stage builds, static linking and distroless images, layer caching, image scanning and minimal attack surface, and writing a C++ service that behaves well as PID 1: signals, graceful shutdown, stdout logging, environment config and health endpoints."
+}

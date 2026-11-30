@@ -1,0 +1,7 @@
+{
+  "title": "DevSecOps & Kubernetes",
+  "tagline": "Ship C++ that survives production",
+  "description": "Security and operations for people who ship C++: threat modeling, hardened builds, CI/CD pipelines, the software supply chain, containers, Kubernetes, runtime hardening and observability. You implement the core machinery yourself in C++ (policy engines, scanners, schedulers, reconcilers, verifiers) against simulated pipelines, registries and clusters, so every exercise is testable.",
+  "level": "Intermediate → Advanced",
+  "prerequisites": ["foundations"]
+}

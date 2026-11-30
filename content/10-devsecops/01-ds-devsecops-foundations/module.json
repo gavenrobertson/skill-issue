@@ -1,0 +1,4 @@
+{
+  "title": "DevSecOps Foundations",
+  "description": "What DevSecOps actually changes: shifting security left, shared responsibility, threat modeling with STRIDE, trust boundaries and attack trees, CVEs, CWEs and the CVSS v3.1 base score, the secure SDLC, and expressing security policy as code."
+}
