@@ -97,7 +97,16 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
     aborts.current[key] = ac;
     setPanel('tests');
     setResult(key, { kind: 'check', running: true, progress: { tests: ex.tests.map(() => null), checkFailures: [] } });
-    const data = await checkExercise(ex, source, s.settings, (progress) => setResult(key, { kind: 'check', running: true, progress }), ac.signal);
+    let full = ex;
+    if (ex.loadTests) {
+      try {
+        full = { ...ex, tests: await ex.loadTests() };
+      } catch {
+        setResult(key, { kind: 'check', running: false, data: { error: "Couldn't download this exercise's tests. Check your connection and try again." } });
+        return;
+      }
+    }
+    const data = await checkExercise(full, source, s.settings, (progress) => setResult(key, { kind: 'check', running: true, progress }), ac.signal);
     if (data.aborted) return;
     if (data.passed) markDone(ex.id);
     setResult(key, { kind: 'check', running: false, data: { ...data, source } });

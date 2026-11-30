@@ -7,6 +7,7 @@ import path from 'node:path';
 import { buildCourse, parseLesson, stripOrder } from './src/lib/parse.js';
 
 const INDEX = 'virtual:course';
+const isLarge = (t) => t.stdin.length + t.expected.length > 2000;
 const SEARCH = 'virtual:course-search';
 
 function readContent(root) {
@@ -93,14 +94,26 @@ export default function coursePlugin() {
         const index = Object.fromEntries(course.lessons.map((l) => [l.id, l.searchText]));
         return `export default ${JSON.stringify(index)};`;
       }
-      if (id.endsWith('.md?lesson')) {
-        const file = id.slice(0, -'?lesson'.length);
+      if (id.endsWith('.md?lesson') || id.endsWith('.md?tests')) {
+        const isTests = id.endsWith('?tests');
+        const file = id.replace(/\?(lesson|tests)$/, '');
         this.addWatchFile(file);
         const src = fs.readFileSync(file, 'utf8');
         const moduleSlug = stripOrder(path.basename(path.dirname(file)));
         const { lesson } = parseLesson(src, moduleSlug, path.basename(file));
+        // Large test inputs (algorithm max-size tests) live in their own chunk, fetched on first Check.
+        if (isTests) {
+          const all = Object.fromEntries(lesson.exercises.filter((e) => e.tests.some(isLarge)).map((e) => [e.id, e.tests]));
+          return `export default ${JSON.stringify(all)};`;
+        }
         delete lesson.searchText;
-        return `export default ${JSON.stringify(lesson)};`;
+        let stubbed = false;
+        for (const b of lesson.blocks) {
+          if (b.kind !== 'exercise') continue;
+          b.tests = b.tests.map((t) => (isLarge(t) ? ((stubbed = true), { hidden: t.hidden, stub: true }) : t));
+        }
+        const rel = '/' + path.relative(root, file).split(path.sep).join('/');
+        return `export default ${JSON.stringify(lesson)};\nexport const loadTests = ${stubbed ? `() => import(${JSON.stringify(rel + '?tests')}).then((m) => m.default)` : 'null'};`;
       }
     },
     handleHotUpdate({ file, server }) {

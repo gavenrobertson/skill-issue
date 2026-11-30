@@ -1,0 +1,4 @@
+{
+  "title": "Greedy Algorithms, Math & Number Theory",
+  "description": "Greedy algorithms and how to prove them with exchange arguments (interval scheduling, Huffman coding, knapsack, deadlines), then the number theory toolkit: gcd and extended Euclid, modular arithmetic and inverses, fast exponentiation, sieves, factorization, Euler's totient, binomial coefficients mod p, matrix exponentiation and bit tricks."
+}

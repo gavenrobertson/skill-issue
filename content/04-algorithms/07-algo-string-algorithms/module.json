@@ -1,0 +1,4 @@
+{
+  "title": "String Algorithms",
+  "description": "Linear-time and near-linear string processing: polynomial hashing and collisions, the prefix function (KMP) and Z-function, Manacher's palindromes, minimal rotations and Lyndon words, tries and Aho-Corasick, suffix arrays, LCP and counting distinct substrings."
+}

@@ -262,11 +262,20 @@ export function parseLesson(src, moduleSlug, fileName) {
   }
   // Search text: the prose, plus each identifier that appears in code once (people search for `push_back`).
   const codeWords = new Set();
-  const prose = body.replace(/```[^\n]*\n([\s\S]*?)```/g, (_, code) => {
-    for (const w of code.match(/[A-Za-z_][\w]*(?:::[A-Za-z_]\w*)*/g) || []) if (w.length > 2) codeWords.add(w);
+  const prose = body.replace(/```([^\n]*)\n([\s\S]*?)```/g, (_, info, code) => {
+    // Only C++ code is worth indexing; test data (stdin/expected) is noise.
+    if (/^cpp\b/.test(info.trim())) for (const w of code.match(/[A-Za-z_][\w]*(?:::[A-Za-z_]\w*)*/g) || []) if (w.length > 2 && w.length < 40) codeWords.add(w);
     return ' ';
   });
-  const text = `${prose.replace(/^:::.*$/gm, ' ').replace(/[#>*`|]/g, ' ')} ${[...codeWords].join(' ')}`.replace(/\s+/g, ' ');
+  // Index each word once (search matches words, it doesn't need prose order), so the index stays small.
+  const words = new Set(
+    `${prose.replace(/^:::.*$/gm, ' ').replace(/[#>*`|]/g, ' ')} ${[...codeWords].join(' ')}`
+      .toLowerCase()
+      .split(/[^a-z0-9_:+#.-]+/)
+      .map((w) => w.replace(/^[.:-]+|[.:-]+$/g, ''))
+      .filter((w) => w.length > 1),
+  );
+  const text = [...words].join(' ');
   return {
     lesson: {
       id,

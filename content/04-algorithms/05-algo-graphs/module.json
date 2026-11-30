@@ -1,0 +1,4 @@
+{
+  "title": "Graph Algorithms",
+  "description": "Graphs from the ground up: adjacency lists and matrices, BFS (grids, multi-source, 0-1 BFS), DFS, cycles and components, topological sort, Dijkstra, Bellman-Ford and negative cycles, Floyd-Warshall, minimum spanning trees with DSU, bipartite graphs, strongly connected components, bridges and articulation points."
+}

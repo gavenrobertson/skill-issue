@@ -4,17 +4,8 @@ import { course, loadSearchIndex, tracks, trackBySlug } from '../lib/content.js'
 import { lessonHref, go } from '../lib/router.js';
 
 function snippet(lesson, text, terms) {
-  const i = text.indexOf(terms[0]);
-  if (i < 0 || !terms[0]) return lesson.summary;
-  const start = Math.max(0, i - 50);
-  return (
-    (start ? '…' : '') +
-    text
-      .slice(start, i + 90)
-      .replace(/\s+/g, ' ')
-      .trim() +
-    '…'
-  );
+  const heading = (lesson.headings || []).find((h) => terms.some((t) => h.text.toLowerCase().includes(t)));
+  return heading ? `§ ${heading.text.replace(/`/g, '')}${lesson.summary ? ` · ${lesson.summary}` : ''}` : lesson.summary;
 }
 
 export default function SearchDialog({ onClose }) {

@@ -1,0 +1,4 @@
+{
+  "title": "Trees & Advanced Data Structures",
+  "description": "Rooted and binary trees and their traversals, binary search trees and why balanced trees matter, heaps and union-find from scratch, Fenwick trees, segment trees with lazy propagation, sparse tables, lowest common ancestors with binary lifting, and tries."
+}

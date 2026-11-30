@@ -41,7 +41,16 @@ const cache = new Map();
 export function loadLesson(id) {
   if (!loaders[id]) return Promise.reject(new Error(`Unknown lesson ${id}`));
   if (!cache.has(id)) {
-    const p = loaders[id]().then((m) => ({ ...m.default, ...lessonById.get(id), exercises: m.default.exercises, quizzes: m.default.quizzes }));
+    const p = loaders[id]().then((m) => {
+      const lesson = { ...m.default, ...lessonById.get(id), exercises: m.default.exercises, quizzes: m.default.quizzes };
+      // Exercises whose big tests were split out get a loader for the full test list.
+      let all = null;
+      for (const ex of lesson.exercises) {
+        if (!ex.tests.some((t) => t.stub)) continue;
+        ex.loadTests = () => (all ??= m.loadTests()).then((t) => t[ex.id]);
+      }
+      return lesson;
+    });
     p.catch(() => cache.delete(id));
     cache.set(id, p);
   }
