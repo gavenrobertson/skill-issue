@@ -1,0 +1,4 @@
+{
+  "title": "Collections, Iterators and Closures",
+  "description": "Vec, VecDeque, HashMap, BTreeMap, HashSet, BTreeSet and BinaryHeap next to their STL counterparts with their complexity and ordering guarantees, the entry API versus operator[] and try_emplace, String, &str and char as UTF-8 versus std::string bytes, the Iterator trait and lazy adapters versus C++20 ranges and <algorithm>, collect and FromIterator, iter, iter_mut and into_iter, closures and Fn, FnMut and FnOnce versus lambdas and capture lists, writing your own iterators, and what iterators cost."
+}

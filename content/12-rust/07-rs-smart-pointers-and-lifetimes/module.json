@@ -1,0 +1,4 @@
+{
+  "title": "Smart Pointers and Lifetimes",
+  "description": "Lifetimes in depth (annotations, elision, structs that hold references, 'static, a little variance) and the C++ dangling-reference bugs they rule out, Box versus unique_ptr for recursive types, Rc and Weak versus shared_ptr and weak_ptr, Arc for threads, Cell and RefCell and interior mutability versus mutable and const_cast, Rc<RefCell<T>> graphs versus index-based arenas, Cow, drop order and RAII guards, and why a doubly linked list is hard in Rust (and how to build a safe one)."
+}

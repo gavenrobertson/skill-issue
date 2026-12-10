@@ -1,0 +1,4 @@
+{
+  "title": "Error Handling",
+  "description": "Result versus exceptions versus std::expected, the ? operator, panic! versus abort and std::terminate and when each is right, unwrap and expect, custom error enums with Display, std::error::Error and From conversions, Box<dyn Error>, parsing untrusted input robustly, and how all of this compares with C++ error codes and exception-safety guarantees."
+}

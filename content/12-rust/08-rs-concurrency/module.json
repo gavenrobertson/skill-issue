@@ -1,0 +1,4 @@
+{
+  "title": "Concurrency",
+  "description": "Fearless concurrency next to C++: thread::spawn and join versus std::thread and jthread, move closures, Send and Sync and why a data race is a compile error, Arc<Mutex<T>>, RwLock and poisoning, atomics and memory ordering, OnceLock and LazyLock, channels, Condvar and Barrier, scoped threads, deadlocks and lock ordering, and an honest look at async/await with a tiny executor."
+}

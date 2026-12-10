@@ -1,0 +1,7 @@
+{
+  "title": "C++ Technical Interviews",
+  "tagline": "Pass the loop",
+  "description": "How coding interviews actually work and how to pass them in C++: the formats and how they are scored, a repeatable problem-solving framework, recognizing which pattern a problem needs, the follow-up questions interviewers ask, and interview-grade C++ that avoids the classic pitfalls. Every lesson is drilled with interview-style problems, and every module ends with a timed mock round.",
+  "level": "Intermediate → Advanced",
+  "prerequisites": ["foundations"]
+}

@@ -1,0 +1,4 @@
+{
+  "title": "DP, Greedy and Search Patterns",
+  "description": "The patterns behind most medium and hard coding rounds: recognizing a DP from the wording, the standard shapes (1D, grid, knapsack, LIS, LCS and edit distance, interval, bitmask) and the memoization to tabulation to O(1)-space progression interviewers expect, greedy choices with exchange-argument proofs, interval problems, heaps and top-k, k-way merges, and binary search on the answer."
+}

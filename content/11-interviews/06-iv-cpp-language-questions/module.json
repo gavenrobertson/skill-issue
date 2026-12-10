@@ -1,0 +1,4 @@
+{
+  "title": "The C++ Knowledge Round",
+  "description": "The questions C++ interviewers actually ask, with precise answers and code that proves them: virtual dispatch and vtables, slicing, initialization rules, RAII and the rule of 0/3/5, value categories, move semantics and perfect forwarding, noexcept and why vector cares, smart pointer costs, const, ODR, templates, SFINAE and concepts, undefined behavior, the memory model and STL guarantees. You also write from memory the classes interviewers ask for: unique_ptr, shared_ptr with weak_ptr, vector, an SSO string, optional, any and a thread-safe queue."
+}

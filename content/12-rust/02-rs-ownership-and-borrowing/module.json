@@ -1,0 +1,4 @@
+{
+  "title": "Ownership and Borrowing",
+  "description": "The idea that makes Rust Rust: ownership as compiler-checked RAII, moves by default instead of copies, Copy and Clone versus copy constructors, Drop and drop order versus destructors, shared and mutable references and the borrow rules, every common borrow-checker error and the C++ bug it prevents, non-lexical lifetimes, slices, String versus &str versus std::string and string_view, and a first look at lifetime annotations."
+}

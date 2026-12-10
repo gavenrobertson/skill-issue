@@ -1,0 +1,4 @@
+{
+  "title": "Modules, Macros and Tooling",
+  "description": "How Rust code is organized and built, next to C++: modules, paths and visibility versus headers, namespaces and translation units, crates and Cargo versus CMake, vcpkg and Conan, editions, built-in testing versus GoogleTest, rustfmt and clippy versus clang-format and clang-tidy, attributes and conditional compilation versus #ifdef, and declarative macros versus the preprocessor and variadic templates."
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Traits and Generics",
+  "description": "Traits versus C++20 concepts and abstract base classes, default methods, associated types and consts, generics and monomorphization versus templates and why Rust checks generic code at its definition, trait bounds and where clauses versus requires clauses, static versus dynamic dispatch with impl Trait and dyn Trait, vtables and fat pointers, operator overloading through std::ops, the standard traits and derive versus defaulted operators, the orphan rule versus ADL, blanket impls, and PhantomData with typestate."
+}

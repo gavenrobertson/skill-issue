@@ -1,0 +1,4 @@
+{
+  "title": "Unsafe, FFI and Choosing",
+  "description": "The edges of safe Rust and the big picture: the five unsafe superpowers, raw pointers and undefined behavior, safe abstractions over unsafe code, repr(C) and extern \"C\" interop with C and C++, zero-cost abstractions, the same project written in both languages, and how to choose between Rust and C++ and migrate incrementally. Ends with a capstone of C++ programs to port to idiomatic Rust."
+}

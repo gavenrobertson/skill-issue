@@ -1,0 +1,4 @@
+{
+  "title": "Structs, Enums and Patterns",
+  "description": "Structs, tuple structs and impl blocks, methods taking self, &self and &mut self versus this and const member functions, associated functions as constructors, enums as algebraic data types versus enum class and std::variant, Option versus std::optional and nullptr, exhaustive match versus switch and std::visit, every kind of pattern, if let, let else and while let, and a state machine modeled in both languages."
+}

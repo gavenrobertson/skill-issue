@@ -1,0 +1,4 @@
+{
+  "title": "Getting Started with Rust",
+  "description": "Why Rust exists and what it promises a C++ programmer, rustc and cargo versus g++ and CMake, variables, mutability and shadowing, integer and floating-point types with defined overflow behavior, tuples and arrays, functions, expressions versus statements, control flow with if, loop, while and for, formatting with println! and format!, and reading and parsing standard input with real error handling."
+}
