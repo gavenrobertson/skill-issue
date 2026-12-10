@@ -3,6 +3,12 @@
 
 const FENCE_OPEN = /^(`{3,})\s*([^\s`]*)\s*(.*)$/;
 
+/** Languages that can be compiled and run. Exercise and example fences use these as their info string. */
+export const CODE_LANGS = ['cpp', 'rust'];
+const isCodeLang = (l) => CODE_LANGS.includes(l);
+export const LANG_LABEL = { cpp: 'C++', rust: 'Rust' };
+export const LANG_FILE = { cpp: 'main.cpp', rust: 'main.rs' };
+
 export function slugify(s) {
   return String(s)
     .toLowerCase()
@@ -95,7 +101,7 @@ export function splitContainers(body) {
       else if (/^`+$/.test(line.trim()) && line.trim().length >= inFence.length) inFence = null;
     }
     if (!inFence && !fence) {
-      const open = line.match(/^:::(exercise|quiz)\b\s*(.*)$/);
+      const open = line.match(/^:::(exercise|quiz|compare)\b\s*(.*)$/);
       if (open && !container) {
         flushProse();
         container = { kind: open[1], title: open[2].trim(), lines: [] };
@@ -155,12 +161,14 @@ export function parseExercise(seg, lessonId, errors) {
       prompt.push(p.text);
       continue;
     }
-    const key = `${p.lang} ${p.meta}`.trim();
-    if (p.lang === 'cpp' && /^starter\b/.test(p.meta)) {
+    if (isCodeLang(p.lang) && /^starter\b/.test(p.meta)) {
       ex.starter = p.code;
+      ex.starterLang = p.lang;
       ex.starterBroken = /\bbroken\b/.test(p.meta);
-    } else if (key === 'cpp solution') ex.solution = p.code;
-    else if (p.lang === 'hint') ex.hints.push(p.code);
+    } else if (isCodeLang(p.lang) && p.meta === 'solution') {
+      ex.solution = p.code;
+      ex.lang = p.lang;
+    } else if (p.lang === 'hint') ex.hints.push(p.code);
     else if (p.lang === 'stdin') pendingStdin = p.code;
     else if (p.lang === 'expected') {
       ex.tests.push({ stdin: pendingStdin ?? '', expected: p.code, hidden: /\bhidden\b/.test(p.meta) });
@@ -174,8 +182,11 @@ export function parseExercise(seg, lessonId, errors) {
   }
   ex.prompt = prompt.join('\n').trim();
   if (pendingStdin !== null) errors.push(`${ex.id}: stdin block without a following expected block`);
-  if (!ex.solution) errors.push(`${ex.id}: missing cpp solution`);
-  if (!ex.starter) errors.push(`${ex.id}: missing cpp starter`);
+  if (!ex.solution) errors.push(`${ex.id}: missing solution (\`\`\`cpp solution or \`\`\`rust solution)`);
+  if (!ex.starter) errors.push(`${ex.id}: missing starter`);
+  if (ex.starterLang && ex.lang && ex.starterLang !== ex.lang) errors.push(`${ex.id}: starter is ${ex.starterLang} but solution is ${ex.lang}`);
+  ex.lang = ex.lang || ex.starterLang || 'cpp';
+  delete ex.starterLang;
   if (!ex.tests.length) errors.push(`${ex.id}: no tests`);
   if (seg.unterminated) errors.push(`${ex.id}: missing closing :::`);
   return ex;
@@ -230,27 +241,39 @@ export function parseLesson(src, moduleSlug, fileName) {
   let quizIndex = 0;
   const examples = [];
   const headings = [];
+  const scanProse = (md) => {
+    const parts = splitFences(md);
+    for (const p of parts) {
+      if (p.type !== 'text') continue;
+      for (const m of p.text.matchAll(/^##\s+(.+?)\s*#*\s*$/gm)) headings.push({ text: m[1], id: headingId(m[1]) });
+    }
+    parts.forEach((p, i) => {
+      if (p.type === 'fence' && isCodeLang(p.lang) && /\b(run|compile-error)\b/.test(p.meta)) {
+        // An ```output fence right after a runnable example (only blank text between) is its expected output.
+        let next = parts[i + 1];
+        if (next?.type === 'text' && !next.text.trim()) next = parts[i + 2];
+        examples.push({
+          code: p.code,
+          lang: p.lang,
+          mode: /\bcompile-error\b/.test(p.meta) ? 'compile-error' : /\bpanics\b/.test(p.meta) ? 'panics' : 'run',
+          warns: /\bwarns\b/.test(p.meta),
+          output: next?.type === 'fence' && next.lang === 'output' ? next.code : null,
+        });
+      }
+    });
+  };
   for (const seg of segs) {
     if (seg.kind === 'prose') {
       blocks.push({ kind: 'prose', md: seg.md });
-      const parts = splitFences(seg.md);
-      for (const p of parts) {
-        if (p.type !== 'text') continue;
-        for (const m of p.text.matchAll(/^##\s+(.+?)\s*#*\s*$/gm)) headings.push({ text: m[1], id: headingId(m[1]) });
-      }
-      parts.forEach((p, i) => {
-        if (p.type === 'fence' && p.lang === 'cpp' && /\b(run|compile-error)\b/.test(p.meta)) {
-          // An ```output fence right after a runnable example (only blank text between) is its expected output.
-          let next = parts[i + 1];
-          if (next?.type === 'text' && !next.text.trim()) next = parts[i + 2];
-          examples.push({
-            code: p.code,
-            mode: /\bcompile-error\b/.test(p.meta) ? 'compile-error' : 'run',
-            warns: /\bwarns\b/.test(p.meta),
-            output: next?.type === 'fence' && next.lang === 'output' ? next.code : null,
-          });
-        }
-      });
+      scanProse(seg.md);
+    } else if (seg.kind === 'compare') {
+      // Side by side: everything before the first ```rust fence is the left (C++) column, the rest is the right (Rust) column.
+      const lines = seg.md.split(/\r?\n/);
+      const cut = lines.findIndex((l) => /^`{3,}\s*rust\b/.test(l));
+      if (cut < 0) errors.push(`${id}: :::compare needs a \`\`\`rust fence for its right column`);
+      if (seg.unterminated) errors.push(`${id}: :::compare is missing its closing :::`);
+      blocks.push({ kind: 'compare', title: seg.title, left: lines.slice(0, cut < 0 ? lines.length : cut).join('\n'), right: cut < 0 ? '' : lines.slice(cut).join('\n') });
+      scanProse(seg.md);
     } else if (seg.kind === 'exercise') blocks.push(parseExercise(seg, id, errors));
     else blocks.push(parseQuiz(seg, id, quizIndex++, errors));
   }
@@ -263,8 +286,8 @@ export function parseLesson(src, moduleSlug, fileName) {
   // Search text: the prose, plus each identifier that appears in code once (people search for `push_back`).
   const codeWords = new Set();
   const prose = body.replace(/```([^\n]*)\n([\s\S]*?)```/g, (_, info, code) => {
-    // Only C++ code is worth indexing; test data (stdin/expected) is noise.
-    if (/^cpp\b/.test(info.trim())) for (const w of code.match(/[A-Za-z_][\w]*(?:::[A-Za-z_]\w*)*/g) || []) if (w.length > 2 && w.length < 40) codeWords.add(w);
+    // Only program code is worth indexing; test data (stdin/expected) is noise.
+    if (/^(cpp|rust)\b/.test(info.trim())) for (const w of code.match(/[A-Za-z_][\w]*(?:::[A-Za-z_]\w*)*/g) || []) if (w.length > 2 && w.length < 40) codeWords.add(w);
     return ' ';
   });
   // Index each word once (search matches words, it doesn't need prose order), so the index stays small.

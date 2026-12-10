@@ -33,8 +33,9 @@ export default function Lesson({ lesson, onRunExample, onOpenExercise, activeKey
     }
     const btn = e.target.closest('[data-run]');
     if (!btn) return;
-    const code = btn.closest('.codeblock')?.querySelector('pre code')?.textContent;
-    if (code != null) onRunExample(code);
+    const block = btn.closest('.codeblock');
+    const code = block?.querySelector('pre code')?.textContent;
+    if (code != null) onRunExample(code, block.dataset.lang || 'cpp');
   };
 
   let exNum = 0;
@@ -65,6 +66,7 @@ export default function Lesson({ lesson, onRunExample, onOpenExercise, activeKey
 
       {lesson.blocks.map((b, i) => {
         if (b.kind === 'prose') return <Prose key={i} md={b.md} />;
+        if (b.kind === 'compare') return <Compare key={i} block={b} />;
         if (b.kind === 'quiz') return <Quiz key={b.id} quiz={b} />;
         exNum++;
         return <ExerciseCard key={b.id} ex={b} n={exNum} done={Boolean(state.done[b.id])} active={activeKey === b.id} onOpen={() => onOpenExercise(b.id)} />;
@@ -101,6 +103,25 @@ export default function Lesson({ lesson, onRunExample, onOpenExercise, activeKey
         )}
       </nav>
     </article>
+  );
+}
+
+/** C++ and Rust side by side (stacked on narrow screens). */
+function Compare({ block }) {
+  return (
+    <figure className="compare">
+      {block.title && <figcaption>{block.title}</figcaption>}
+      <div className="compare-cols">
+        <div className="compare-col cpp">
+          <div className="compare-head">C++</div>
+          <Prose md={block.left} />
+        </div>
+        <div className="compare-col rust">
+          <div className="compare-head">Rust</div>
+          <Prose md={block.right} />
+        </div>
+      </div>
+    </figure>
   );
 }
 

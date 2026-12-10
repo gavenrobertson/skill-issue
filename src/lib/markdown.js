@@ -1,12 +1,14 @@
-// Markdown -> HTML for lessons, with C++ highlighting and special code fences.
+// Markdown -> HTML for lessons, with C++/Rust highlighting and special code fences.
 import { Marked, Renderer } from 'marked';
 import hljs from 'highlight.js/lib/core';
 import cpp from 'highlight.js/lib/languages/cpp';
 import bash from 'highlight.js/lib/languages/bash';
+import rust from 'highlight.js/lib/languages/rust';
 import { headingId } from './parse.js';
 
 hljs.registerLanguage('cpp', cpp);
 hljs.registerLanguage('bash', bash);
+hljs.registerLanguage('rust', rust);
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -33,15 +35,18 @@ const marked = new Marked({
       if (language === 'output') {
         return `<div class="codeblock output"><div class="codeblock-bar"><span class="label">Output</span></div><pre tabindex="0"><code>${esc(text)}</code></pre></div>`;
       }
-      if (language === 'cpp' || language === 'c++') {
+      if (language === 'cpp' || language === 'c++' || language === 'rust' || language === 'rs') {
+        const lng = language === 'rust' || language === 'rs' ? 'rust' : 'cpp';
+        const name = lng === 'rust' ? 'Rust' : 'C++';
         const runnable = /\brun\b/.test(meta);
         const broken = /\bcompile-error\b/.test(meta);
+        const panics = /\bpanics\b/.test(meta);
         const bar = runnable
-          ? `<div class="codeblock-bar"><span class="label">C++ program</span><span class="bar-actions">${COPY}<button class="run-example" data-run>▶ Run</button></span></div>`
+          ? `<div class="codeblock-bar"><span class="label">${name} program${panics ? ' · panics' : ''}</span><span class="bar-actions">${COPY}<button class="run-example" data-run>▶ Run</button></span></div>`
           : broken
-            ? `<div class="codeblock-bar error"><span class="label">✗ Does not compile</span><span class="bar-actions"><button class="run-example ghost" data-run>See the error</button></span></div>`
+            ? `<div class="codeblock-bar error"><span class="label">✗ ${name}: does not compile</span><span class="bar-actions"><button class="run-example ghost" data-run>See the error</button></span></div>`
             : '';
-        return `<div class="codeblock${runnable ? ' runnable' : ''}${broken ? ' broken' : ''}">${bar}<pre tabindex="0"><code class="hljs language-cpp">${highlight(text)}</code></pre>${bar ? '' : COPY.replace('copy-code', 'copy-code floating')}</div>`;
+        return `<div class="codeblock${runnable ? ' runnable' : ''}${broken ? ' broken' : ''}" data-lang="${lng}">${bar}<pre tabindex="0"><code class="hljs language-${lng}">${highlight(text, lng)}</code></pre>${bar ? '' : COPY.replace('copy-code', 'copy-code floating')}</div>`;
       }
       const shell = /^(sh|bash|shell|console)$/.test(language) || (!language && /^(g\+\+|clang|\.\/)/m.test(text));
       return `<div class="codeblock plain"><pre tabindex="0"><code class="hljs">${shell ? highlight(text, 'bash') : esc(text)}</code></pre></div>`;
@@ -52,7 +57,7 @@ const marked = new Marked({
       return `<a href="${esc(href)}"${title ? ` title="${esc(title)}"` : ''}${external ? ' target="_blank" rel="noreferrer"' : ''}>${text}</a>`;
     },
     table(token) {
-      return `<div class="table-wrap">${Renderer.prototype.table.call(this, token)}</div>`;
+      return `<div class="table-wrap" tabindex="0">${Renderer.prototype.table.call(this, token)}</div>`;
     },
   },
 });

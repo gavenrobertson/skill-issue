@@ -3,7 +3,7 @@ import { Play, CheckCheck, Lightbulb, KeyRound, RotateCcw, CircleCheck, Copy, Sq
 import CodeEditor from './CodeEditor.jsx';
 import { Running, ExecResult, TestsPanel } from './IdePanels.jsx';
 import { useStore, setCode, setStdin, markDone, revealHint, getState } from '../lib/store.js';
-import { runCode, checkExercise, GODBOLT_COMPILERS } from '../lib/runner.js';
+import { runCode, checkExercise, GODBOLT_COMPILERS, RUST_COMPILER } from '../lib/runner.js';
 import { renderMarkdown, highlight } from '../lib/markdown.js';
 import { parseDiagnostics } from '../lib/diagnostics.js';
 import { readsInput, plainText } from '../lib/ansi.js';
@@ -16,8 +16,17 @@ int main() {
 }
 `;
 
+export const RUST_SCRATCH_TEMPLATE = `fn main() {
+    println!("Hello from the scratchpad!");
+}
+`;
+
+/** A tab's language: explicit, else its exercise's, else C++. */
+const tabLang = (tab) => tab.lang || tab.exercise?.lang || 'cpp';
+
 function defaultCode(tab) {
-  return tab.exercise ? tab.exercise.starter : tab.template || SCRATCH_TEMPLATE;
+  if (tab.exercise) return tab.exercise.starter;
+  return tab.template || (tabLang(tab) === 'rust' ? RUST_SCRATCH_TEMPLATE : SCRATCH_TEMPLATE);
 }
 
 const DIFF_LABEL = { easy: 'Easy', medium: 'Medium', hard: 'Hard' };
@@ -33,6 +42,7 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
   const { settings } = state;
   const tab = tabs.find((t) => t.key === activeKey) || tabs[0];
   const ex = tab.exercise;
+  const lang = tabLang(tab);
   const code = state.code[tab.key] ?? defaultCode(tab);
   const stdin = state.stdin[tab.key] ?? (ex?.tests[0]?.stdin || '');
 
@@ -70,9 +80,10 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
   };
 
   const doRun = useCallback(
-    async (key = tab.key, source, input) => {
+    async (key = tab.key, source, input, langOverride) => {
       const s = getState();
       const t = tabs.find((x) => x.key === key) || tab;
+      const runLang = langOverride || tabLang(t);
       source ??= s.code[key] ?? defaultCode(t);
       input ??= s.stdin[key] ?? (t.exercise?.tests[0]?.stdin || '');
       aborts.current[key]?.abort();
@@ -80,7 +91,7 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
       aborts.current[key] = ac;
       setPanel('output');
       setResult(key, { kind: 'run', running: true });
-      const data = await runCode(source, input, s.settings, ac.signal);
+      const data = await runCode(source, input, s.settings, ac.signal, runLang);
       if (data.aborted) return;
       setResult(key, { kind: 'run', running: false, data, input });
     },
@@ -118,11 +129,11 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
   };
 
   useImperativeHandle(ref, () => ({
-    loadAndRun(key, source) {
+    loadAndRun(key, source, sourceLang) {
       setCode(key, source);
       setStdin(key, '');
       onSelect(key);
-      doRun(key, source, '');
+      doRun(key, source, '', sourceLang);
     },
   }));
 
@@ -159,8 +170,13 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
   };
 
   const next = ex && getNext ? getNext(tab.key) : null;
+  const service = settings.backend === 'wandbox' ? 'Wandbox' : 'Compiler Explorer';
   const compilerLabel =
-    settings.backend === 'wandbox' ? 'GCC 13.2 · Wandbox' : `${GODBOLT_COMPILERS.find((c) => c.id === settings.compiler)?.label || settings.compiler} · Compiler Explorer`;
+    lang === 'rust'
+      ? `${RUST_COMPILER.label} · ${service} · edition 2024`
+      : settings.backend === 'wandbox'
+        ? `GCC 13.2 · Wandbox · ${settings.std}${settings.sanitizers ? ' · sanitizers' : ''}`
+        : `${GODBOLT_COMPILERS.find((c) => c.id === settings.compiler)?.label || settings.compiler} · Compiler Explorer · ${settings.std}${settings.sanitizers ? ' · sanitizers' : ''}`;
 
   return (
     <div className="ide">
@@ -213,6 +229,7 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
           autoClose={settings.autoClose}
           wrap={settings.wrap}
           completeWhileTyping={settings.completeWhileTyping}
+          lang={lang}
           label={ex ? `Code editor: ${ex.title}` : `Code editor: ${tab.label}`}
         />
         {confirm && (
@@ -265,9 +282,8 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
         <button className="btn ghost icon" onClick={reset} title={ex ? 'Reset to starter code' : 'Reset this tab'} aria-label={ex ? 'Reset to starter code' : 'Reset this tab'}>
           <RotateCcw size={15} aria-hidden="true" />
         </button>
-        <span className="compiler-label" title="Change in Settings">
-          {compilerLabel} · {settings.std}
-          {settings.sanitizers ? ' · sanitizers' : ''}
+        <span className="compiler-label" title={lang === 'rust' ? 'Rust always uses this toolchain' : 'Change in Settings'}>
+          <span className={`lang-chip ${lang}`}>{lang === 'rust' ? 'Rust' : 'C++'}</span> {compilerLabel}
         </span>
       </div>
 
@@ -348,7 +364,7 @@ const Ide = forwardRef(function Ide({ tabs, activeKey, onSelect, getNext, showPr
                 id={`stdin-${tab.key}`}
                 value={stdin}
                 spellCheck={false}
-                placeholder={"Text typed here is fed to your program's std::cin when you press Run.\nEach line is one line of input. Press Ctrl/⌘ + Enter to run."}
+                placeholder={`Text typed here is fed to your program's ${lang === 'rust' ? 'stdin (std::io::stdin())' : 'std::cin'} when you press Run.\nEach line is one line of input. Press Ctrl/⌘ + Enter to run.`}
                 onChange={(e) => setStdin(tab.key, e.target.value)}
                 onKeyDown={(e) => {
                   if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
@@ -457,7 +473,7 @@ function SolutionPanel({ ex, onLoad }) {
         </div>
       </div>
       <pre className="hljs">
-        <code dangerouslySetInnerHTML={{ __html: highlight(ex.solution) }} />
+        <code dangerouslySetInnerHTML={{ __html: highlight(ex.solution, ex.lang || 'cpp') }} />
       </pre>
     </div>
   );

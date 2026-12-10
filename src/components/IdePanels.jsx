@@ -70,15 +70,17 @@ export function CompilerMessages({ text, onJump, failed }) {
       )}
       <pre className={failed ? 'compile-output' : 'warning-output'}>
         {lines.map((l, i) => {
-          const m = l.match(/^(main\.cpp:(\d+):(\d+):)(.*)$/);
+          // GCC/Clang start the line with "main.cpp:L:C:"; rustc points with "  --> main.rs:L:C".
+          const m = l.match(/^(\s*(?:-->\s+)?)(main\.(?:cpp|rs):(\d+):(\d+):?)(.*)$/);
           return (
             <span key={i}>
               {m ? (
                 <>
-                  <button className="loc" onClick={() => onJump?.(Number(m[2]), Number(m[3]))} title="Jump to this line">
-                    {m[1]}
+                  {m[1]}
+                  <button className="loc" onClick={() => onJump?.(Number(m[3]), Number(m[4]))} title="Jump to this line">
+                    {m[2]}
                   </button>
-                  {m[4]}
+                  {m[5]}
                 </>
               ) : (
                 l
@@ -134,7 +136,7 @@ export function ExecResult({ d, onJump, stdin, readsInput, onAddInput }) {
       </div>
       {!stdin && readsInput && (
         <p className="term-notice">
-          This program reads input, but the Input tab is empty, so <code>std::cin</code> got nothing (end of file).{' '}
+          This program reads input, but the Input tab is empty, so the program got nothing on stdin (end of file).{' '}
           <button className="linklike" onClick={onAddInput}>
             Add input
           </button>

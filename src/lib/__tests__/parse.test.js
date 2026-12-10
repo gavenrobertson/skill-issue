@@ -101,7 +101,7 @@ describe('parseLesson', () => {
 
   it('reports structural problems', () => {
     const bad = parseLesson('---\ntitle: X\n---\n:::exercise Broken\nno code\n:::', 'm', 'x.md');
-    expect(bad.errors.join('\n')).toMatch(/missing cpp solution/);
+    expect(bad.errors.join('\n')).toMatch(/missing solution/);
     expect(bad.errors.join('\n')).toMatch(/no tests/);
   });
 });

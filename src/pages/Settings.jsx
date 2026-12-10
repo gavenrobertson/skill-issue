@@ -83,6 +83,9 @@ export default function Settings() {
             runtime. Slower, but great for learning.
           </span>
         </label>
+        <p className="muted small">
+          Rust always uses rustc 1.97 (edition 2024, overflow checks on) on the service you choose above. The compiler, standard and sanitizer settings apply to C++ only.
+        </p>
         <button className="btn" onClick={testCompiler} disabled={testing}>
           {testing ? 'Testing…' : 'Test connection'}
         </button>

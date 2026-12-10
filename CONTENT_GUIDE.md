@@ -143,6 +143,51 @@ Rules:
   learner actually practiced the lesson's syntax (e.g. `must \bswitch\s*\(` in the switch lesson).
 - Be exact about the output format in the prompt, so learners don't fail on spacing.
 
+## Rust and side-by-side comparisons
+
+Rust is a first-class language. Everywhere a `cpp` fence works, a `rust` fence works the same way:
+
+- ` ```rust run ` (with an ` ```output ` fence after it), ` ```rust compile-error `, ` ```rust run warns `
+- ` ```rust run panics `: the example must exit non-zero (a panic exits with 101). Its ` ```output ` fence is the stdout printed before the panic.
+- In an exercise, ` ```rust starter ` and ` ```rust solution `. The exercise language comes from the solution fence; the starter must use the same one. Tests, hints and checks are unchanged.
+
+Rust code is compiled with rustc 1.97 using `--edition 2024 -C opt-level=1 -C overflow-checks=on`, the same flags in the browser (Compiler Explorer) and in `npm run verify`. Only the standard library is available: no crates. A program must read all input from stdin. `HashMap`/`HashSet` iteration order is randomized on every run, so never print it; sort first or use `BTreeMap`.
+
+To show C++ and Rust side by side, wrap the two in a `:::compare` container. Everything before the first ` ```rust ` fence is the left (C++) column; everything from it on is the right (Rust) column. Runnable fences inside are verified like any other example. Columns stack on narrow screens.
+
+````md
+:::compare Moving a string
+```cpp run
+#include <iostream>
+#include <string>
+#include <utility>
+int main() {
+    std::string a = "hi";
+    std::string b = std::move(a); // a is valid but unspecified
+    std::cout << b << '\n';
+}
+```
+
+```output
+hi
+```
+
+```rust run
+fn main() {
+    let a = String::from("hi");
+    let b = a; // a is moved; using it is a compile error
+    println!("{b}");
+}
+```
+
+```output
+hi
+```
+:::
+````
+
+Keep a comparison focused: the same program in both languages, about the same length, with the difference you're teaching visible in the code. Explain the difference in the prose right after the block.
+
 ## Quizzes
 
 ````md

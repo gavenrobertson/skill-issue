@@ -32,3 +32,43 @@ const SNIPPETS = [
 const list = [...SNIPPETS, ...KEYWORDS.map((label) => ({ label, type: 'keyword' })), ...STD.map((label) => ({ label, type: 'variable', detail: 'std' }))];
 
 export const cppCompletions = [cppLanguage.data.of({ autocomplete: completeFromList(list) }), cppLanguage.data.of({ autocomplete: completeAnyWord })];
+
+// Rust: keywords, common std names and macros, and snippets.
+const RUST_KEYWORDS = `as async await break const continue crate dyn else enum extern false fn for if impl in let loop match mod move mut pub ref
+return self Self static struct super trait true type unsafe use where while`.split(/\s+/);
+
+const RUST_STD = `String Vec VecDeque HashMap HashSet BTreeMap BTreeSet BinaryHeap Option Some None Result Ok Err Box Rc Arc Weak RefCell Cell
+Mutex RwLock Cow Iterator IntoIterator FromIterator Clone Copy Debug Display Default PartialEq Eq PartialOrd Ord Hash From Into AsRef
+Deref Drop Fn FnMut FnOnce Send Sync Sized usize isize u8 u16 u32 u64 u128 i8 i16 i32 i64 i128 f32 f64 bool char str
+iter iter_mut into_iter map filter filter_map enumerate zip chain rev skip take step_by fold sum count collect windows chunks
+len push pop insert remove contains get get_mut entry or_insert or_default unwrap expect unwrap_or unwrap_or_else ok_or
+is_some is_none is_ok is_err as_ref as_mut clone to_string to_owned parse trim split split_whitespace lines chars bytes
+read_to_string read_line stdin sort sort_by sort_by_key sort_unstable dedup retain extend with_capacity spawn join lock`.split(/\s+/);
+
+const RUST_SNIPPETS = [
+  snippetCompletion('fn main() {\n    ${}\n}', { label: 'main', detail: 'program skeleton', type: 'keyword' }),
+  snippetCompletion('use std::io::Read;\n\nfn main() {\n    let mut input = String::new();\n    std::io::stdin().read_to_string(&mut input).unwrap();\n    ${}\n}', {
+    label: 'mainin',
+    detail: 'main reading all stdin',
+    type: 'keyword',
+  }),
+  snippetCompletion('for ${i} in 0..${n} {\n    ${}\n}', { label: 'fori', detail: 'counting for loop', type: 'keyword' }),
+  snippetCompletion('for ${x} in &${items} {\n    ${}\n}', { label: 'forr', detail: 'loop over a collection', type: 'keyword' }),
+  snippetCompletion('match ${value} {\n    ${pattern} => ${},\n    _ => {}\n}', { label: 'match', detail: 'match expression', type: 'keyword' }),
+  snippetCompletion('fn ${name}(${}) -> ${T} {\n    \n}', { label: 'fn', detail: 'function', type: 'keyword' }),
+  snippetCompletion('struct ${Name} {\n    ${}\n}', { label: 'struct', detail: 'struct', type: 'keyword' }),
+  snippetCompletion('impl ${Name} {\n    ${}\n}', { label: 'impl', detail: 'impl block', type: 'keyword' }),
+  snippetCompletion('println!("${}");', { label: 'println', detail: 'print a line', type: 'function' }),
+];
+
+const rustList = [
+  ...RUST_SNIPPETS,
+  ...RUST_KEYWORDS.map((label) => ({ label, type: 'keyword' })),
+  ...RUST_STD.map((label) => ({ label, type: 'variable', detail: 'std' })),
+  ...'println print eprintln format vec assert assert_eq panic write writeln matches todo unreachable'
+    .split(' ')
+    .map((m) => ({ label: `${m}!`, type: 'function', detail: 'macro' })),
+];
+
+/** Rust completions, given rustLanguage (passed in so the Rust grammar loads only with the editor). */
+export const rustCompletions = (rustLanguage) => [rustLanguage.data.of({ autocomplete: completeFromList(rustList) }), rustLanguage.data.of({ autocomplete: completeAnyWord })];

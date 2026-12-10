@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Verifies course content with the local g++:
+// Verifies course content with the local g++ (C++) and rustc (Rust):
 //  - every lesson parses (frontmatter, exercises, quizzes)
-//  - every ```cpp run example compiles and runs
-//  - every ```cpp compile-error example FAILS to compile
+//  - every ```cpp run / ```rust run example compiles and runs (```rust run panics must exit non-zero)
+//  - every ```cpp compile-error / ```rust compile-error example FAILS to compile
 //  - every exercise solution compiles warning-free, passes all tests and static checks
 //  - every exercise starter compiles (warning only)
 //
@@ -21,6 +21,9 @@ const quiet = args.includes('--quiet');
 const filters = args.filter((a) => !a.startsWith('--')).map((f) => f.replace(/^\.?\/?/, '').replace(/\/$/, ''));
 const CXX = process.env.CXX || 'g++';
 const FLAGS = ['-std=c++20', '-Wall', '-Wextra', '-O1', '-pthread'];
+const RUSTC = process.env.RUSTC || 'rustc';
+// Keep in sync with RUST_FLAGS in src/lib/runner.js.
+const RUST_FLAGS = ['--edition', '2024', '-C', 'opt-level=1', '-C', 'overflow-checks=on'];
 const work = join(tmpdir(), 'skill-issue-verify');
 mkdirSync(work, { recursive: true });
 
@@ -49,15 +52,18 @@ for (const e of course.errors) {
   if (matches(path)) problems.push(`PARSE ${e}`);
 }
 
-function compile(code) {
-  const h = createHash('sha1').update(code).digest('hex').slice(0, 16);
-  const src = join(work, `${h}.cpp`);
+function compile(code, lang = 'cpp') {
+  const h = createHash('sha1')
+    .update(lang === 'rust' ? 'rust:' + code : code)
+    .digest('hex')
+    .slice(0, 16);
+  const src = join(work, `${h}.${lang === 'rust' ? 'rs' : 'cpp'}`);
   const bin = join(work, `${h}.out`);
   const log = join(work, `${h}.log`);
   if (existsSync(bin) && existsSync(log)) return { ok: true, bin, stderr: readFileSync(log, 'utf8'), cached: true };
   writeFileSync(src, code);
   return new Promise((resolve) => {
-    const p = spawn(CXX, [...FLAGS, '-fdiagnostics-color=never', src, '-o', bin]);
+    const p = lang === 'rust' ? spawn(RUSTC, [...RUST_FLAGS, '--color=never', src, '-o', bin]) : spawn(CXX, [...FLAGS, '-fdiagnostics-color=never', src, '-o', bin]);
     let stderr = '';
     p.stderr.on('data', (d) => (stderr += d));
     p.on('close', (code) => {
@@ -83,7 +89,7 @@ for (const lesson of course.lessons) {
     exampleCount++;
     jobs.push(async () => {
       const where = `${lesson.path} example #${i + 1}`;
-      const c = await compile(ex.code);
+      const c = await compile(ex.code, ex.lang);
       if (ex.mode === 'compile-error') {
         if (c.ok) problems.push(`${where}: marked compile-error but it COMPILES`);
         return;
@@ -92,7 +98,9 @@ for (const lesson of course.lessons) {
       if (c.stderr.trim() && !ex.warns) warnings.push(`${where}: compiler warnings\n${indent(c.stderr)}`);
       const r = run(c.bin, '');
       if (r.timedOut) problems.push(`${where}: timed out (examples must finish without input)`);
-      else if (r.signal) warnings.push(`${where}: crashed with ${r.signal}`);
+      else if (ex.mode === 'panics' && r.status === 0) problems.push(`${where}: marked panics but exited 0`);
+      else if (ex.mode !== 'panics' && r.signal) warnings.push(`${where}: crashed with ${r.signal}`);
+      else if (ex.mode !== 'panics' && r.status !== 0) warnings.push(`${where}: exited with status ${r.status} (mark it \`rust run panics\` if intentional)`);
       else if (ex.output != null && normalizeOutput(r.stdout) !== normalizeOutput(ex.output))
         problems.push(`${where}: output fence does not match the real output\n  fence:\n${indent(normalizeOutput(ex.output))}\n  real:\n${indent(normalizeOutput(r.stdout))}`);
     });
@@ -104,7 +112,7 @@ for (const lesson of course.lessons) {
       if (!ex.difficulty) warnings.push(`${where}: no difficulty tag (add {easy}, {medium} or {hard} after the title)`);
       if (ex.difficulty === 'hard' && (ex.tests.length < 3 || !ex.tests.some((t) => t.hidden)))
         warnings.push(`${where}: hard exercises need at least 3 tests including a hidden one`);
-      const c = await compile(ex.solution);
+      const c = await compile(ex.solution, ex.lang);
       if (!c.ok) return problems.push(`${where}: solution does not compile\n${indent(c.stderr)}`);
       if (c.stderr.trim()) warnings.push(`${where}: solution has warnings\n${indent(c.stderr)}`);
       ex.tests.forEach((t, ti) => {
@@ -125,8 +133,8 @@ for (const lesson of course.lessons) {
         }
       }
       if (ex.starter.trim()) {
-        const s = await compile(ex.starter);
-        if (!s.ok && !ex.starterBroken) warnings.push(`${where}: starter does not compile (mark it \`cpp starter broken\` if intentional)\n${indent(s.stderr)}`);
+        const s = await compile(ex.starter, ex.lang);
+        if (!s.ok && !ex.starterBroken) warnings.push(`${where}: starter does not compile (mark it \`${ex.lang} starter broken\` if intentional)\n${indent(s.stderr)}`);
         else if (s.ok && ex.starterBroken) warnings.push(`${where}: starter is marked broken but compiles`);
         if (s.ok && ex.tests.length && ex.tests.every((t) => normalizeOutput(run(s.bin, t.stdin).stdout) === normalizeOutput(t.expected)))
           problems.push(`${where}: starter ALREADY passes all tests`);

@@ -1,4 +1,4 @@
-// Compiles and runs C++ using free public compile services, straight from the browser.
+// Compiles and runs C++ and Rust using free public compile services, straight from the browser.
 // Compiler Explorer (godbolt.org) is the default; Wandbox (wandbox.org) is a fallback.
 import { normalizeOutput, runStaticChecks } from './parse.js';
 
@@ -9,6 +9,10 @@ export const GODBOLT_COMPILERS = [
   { id: 'clang2110', label: 'Clang 21.1' },
 ];
 export const STANDARDS = ['c++17', 'c++20', 'c++23'];
+/** Rust uses one fixed toolchain (no setting), matching the version scripts/verify-content.mjs checks content with. */
+export const RUST_COMPILER = { godbolt: 'r1970', wandbox: 'rust-1.97.1', label: 'rustc 1.97' };
+// Keep in sync with RUST_FLAGS in scripts/verify-content.mjs.
+export const RUST_FLAGS = ['--edition', '2024', '-C', 'opt-level=1', '-C', 'overflow-checks=on'];
 
 /** A transient failure (rate limit, server busy) worth retrying. */
 class RetryableError extends Error {}
@@ -19,22 +23,25 @@ const joinLines = (arr) => stripAnsi((arr || []).map((l) => l.text).join('\n'));
 // Program output keeps its escape codes: the terminal panel renders colors and carriage returns.
 const joinRaw = (arr) => (arr || []).map((l) => l.text).join('\n');
 
-function flags(settings) {
+function flags(settings, lang = 'cpp') {
+  if (lang === 'rust') return [...RUST_FLAGS, '--color=never'];
   const f = [`-std=${settings.std}`, '-O1', '-Wall', '-Wextra', '-pthread', '-fdiagnostics-color=never'];
   if (settings.sanitizers) f.push('-g', '-fsanitize=address,undefined', '-fno-omit-frame-pointer');
   return f;
 }
 
-async function runGodbolt(source, stdin, settings, signal) {
-  const res = await fetch(`https://godbolt.org/api/compiler/${encodeURIComponent(settings.compiler)}/compile`, {
+async function runGodbolt(source, stdin, settings, signal, lang) {
+  const compiler = lang === 'rust' ? RUST_COMPILER.godbolt : settings.compiler;
+  const file = lang === 'rust' ? 'main.rs' : 'main.cpp';
+  const res = await fetch(`https://godbolt.org/api/compiler/${encodeURIComponent(compiler)}/compile`, {
     method: 'POST',
     signal,
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify({
       source,
-      lang: 'c++',
+      lang: lang === 'rust' ? 'rust' : 'c++',
       options: {
-        userArguments: flags(settings).join(' '),
+        userArguments: flags(settings, lang).join(' '),
         executeParameters: { args: [], stdin: stdin ?? '' },
         compilerOptions: { executorRequest: true },
         filters: { execute: true },
@@ -47,7 +54,11 @@ async function runGodbolt(source, stdin, settings, signal) {
   if (!res.ok) throw new Error(`Compiler Explorer returned HTTP ${res.status}.`);
   const d = await res.json();
   const build = d.buildResult || {};
-  const compileOutput = [joinLines(build.stdout), joinLines(build.stderr)].filter(Boolean).join('\n').replaceAll('/app/example.cpp', 'main.cpp').replaceAll('<source>', 'main.cpp');
+  const compileOutput = [joinLines(build.stdout), joinLines(build.stderr)]
+    .filter(Boolean)
+    .join('\n')
+    .replace(/\/app\/example\.(cpp|rs)/g, file)
+    .replaceAll('<source>', file);
   if ((build.code ?? 0) !== 0 || d.didExecute === false) {
     return { compiled: false, compileOutput: compileOutput || joinLines(d.stderr) || 'Compilation failed.' };
   }
@@ -55,7 +66,7 @@ async function runGodbolt(source, stdin, settings, signal) {
     compiled: true,
     compileOutput,
     stdout: joinRaw(d.stdout),
-    stderr: joinRaw(d.stderr),
+    stderr: joinRaw(d.stderr).replace(/\/app\/example\.(cpp|rs)/g, file),
     exitCode: d.code,
     timedOut: Boolean(d.timedOut),
     truncated: Boolean(d.truncated),
@@ -63,16 +74,17 @@ async function runGodbolt(source, stdin, settings, signal) {
   };
 }
 
-async function runWandbox(source, stdin, settings, signal) {
+async function runWandbox(source, stdin, settings, signal, lang) {
+  const rust = lang === 'rust';
   const res = await fetch('https://wandbox.org/api/compile.json', {
     method: 'POST',
     signal,
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       code: source,
-      compiler: 'gcc-13.2.0',
+      compiler: rust ? RUST_COMPILER.wandbox : 'gcc-13.2.0',
       options: '',
-      'compiler-option-raw': flags({ ...settings, std: settings.std === 'c++23' ? 'c++2b' : settings.std }).join('\n'),
+      'compiler-option-raw': flags({ ...settings, std: settings.std === 'c++23' ? 'c++2b' : settings.std }, lang).join('\n'),
       stdin: stdin ?? '',
       save: false,
     }),
@@ -80,7 +92,7 @@ async function runWandbox(source, stdin, settings, signal) {
   if (res.status === 429 || res.status >= 500) throw new RetryableError(`Wandbox is busy (HTTP ${res.status}). Wait a few seconds and try again.`);
   if (!res.ok) throw new Error(`Wandbox returned HTTP ${res.status}.`);
   const d = await res.json();
-  const compileOutput = stripAnsi([d.compiler_output, d.compiler_error].filter(Boolean).join('\n')).replace(/prog\.cc/g, 'main.cpp');
+  const compileOutput = stripAnsi([d.compiler_output, d.compiler_error].filter(Boolean).join('\n')).replace(/prog\.(cc|rs)/g, rust ? 'main.rs' : 'main.cpp');
   const ran = d.program_output !== undefined || d.program_error !== undefined || /^0$/.test(d.status ?? '');
   if (!ran) return { compiled: false, compileOutput: compileOutput || 'Compilation failed.' };
   return {
@@ -104,12 +116,12 @@ const sleep = (ms, signal) =>
   });
 
 /** Compile and run once. Returns a result object; network problems become { error }. Rate limits are retried with backoff. */
-export async function runCode(source, stdin, settings, signal) {
+export async function runCode(source, stdin, settings, signal, lang = 'cpp') {
   const started = performance.now();
   const fn = settings.backend === 'wandbox' ? runWandbox : runGodbolt;
   for (let attempt = 0; ; attempt++) {
     try {
-      const r = await fn(source, stdin, settings, signal);
+      const r = await fn(source, stdin, settings, signal, lang);
       return { ...r, source, wallTime: Math.round(performance.now() - started) };
     } catch (e) {
       if (e.name === 'AbortError') return { aborted: true };
@@ -136,7 +148,7 @@ export async function checkExercise(exercise, source, settings, onProgress, sign
   const results = exercise.tests.map(() => null);
   const runOne = async (i) => {
     const t = exercise.tests[i];
-    const r = await runCode(source, t.stdin, settings, signal);
+    const r = await runCode(source, t.stdin, settings, signal, exercise.lang || 'cpp');
     if (r.error || r.aborted || !r.compiled) return r;
     const got = normalizeOutput(r.stdout);
     const want = normalizeOutput(t.expected);

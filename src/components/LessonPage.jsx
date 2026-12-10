@@ -88,11 +88,14 @@ function LessonSkeleton({ meta }) {
 function LessonWorkspace({ lesson, initialExercise }) {
   const ideRef = useRef(null);
   const scrollRef = useRef(null);
-  const [exampleOpen, setExampleOpen] = useState(false);
+  const [exampleLang, setExampleLang] = useState(null); // null until an example is run
+  const trackLang = trackBySlug.get(lesson.track)?.language === 'rust' ? 'rust' : 'cpp';
   const tabs = [
-    ...lesson.exercises.map((ex, i) => ({ key: ex.id, label: `Ex ${i + 1}`, title: ex.title, exercise: ex })),
-    ...(exampleOpen ? [{ key: 'example', label: 'Example', title: 'The last example you ran from this lesson' }] : []),
-    { key: 'scratch', label: 'Scratch', title: 'Your own scratchpad (kept between lessons)' },
+    ...lesson.exercises.map((ex, i) => ({ key: ex.id, label: `Ex ${i + 1}`, title: ex.title, exercise: ex, lang: ex.lang })),
+    ...(exampleLang ? [{ key: 'example', label: 'Example', title: 'The last example you ran from this lesson', lang: exampleLang }] : []),
+    trackLang === 'rust'
+      ? { key: 'scratch-rust', label: 'Scratch', title: 'Your own Rust scratchpad (kept between lessons)', lang: 'rust' }
+      : { key: 'scratch', label: 'Scratch', title: 'Your own scratchpad (kept between lessons)', lang: 'cpp' },
   ];
   const linked = initialExercise && lesson.exercises.find((e) => e.id === `${lesson.id}/${initialExercise}`);
   const [activeKey, setActiveKey] = useState(linked ? linked.id : tabs[0].key);
@@ -171,11 +174,11 @@ function LessonWorkspace({ lesson, initialExercise }) {
         <Lesson
           lesson={lesson}
           activeKey={activeKey}
-          onRunExample={(code) => {
-            setExampleOpen(true);
+          onRunExample={(code, lang) => {
+            setExampleLang(lang);
             setMobileView('code');
             // Wait a tick so the Example tab exists before it is selected.
-            setTimeout(() => ideRef.current?.loadAndRun('example', code));
+            setTimeout(() => ideRef.current?.loadAndRun('example', code, lang));
           }}
           onOpenExercise={openExercise}
         />

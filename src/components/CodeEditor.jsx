@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react';
 import CodeMirror from '@uiw/react-codemirror';
 import { cpp } from '@codemirror/lang-cpp';
+import { rust, rustLanguage } from '@codemirror/lang-rust';
 import { oneDark } from '@codemirror/theme-one-dark';
 import { EditorView, keymap } from '@codemirror/view';
 import { Prec } from '@codemirror/state';
@@ -9,11 +10,18 @@ import { autocompletion, closeBrackets, closeBracketsKeymap, acceptCompletion, m
 import { cppLanguage } from '@codemirror/lang-cpp';
 import { tags as t } from '@lezer/highlight';
 import { lintGutter, setDiagnostics } from '@codemirror/lint';
-import { cppCompletions } from '../lib/completions.js';
+import { cppCompletions, rustCompletions } from '../lib/completions.js';
 
-// One Dark's coral (#e06c75) is just under WCAG AA contrast on its background; brighten it slightly.
+const rustLang = [rust(), ...rustCompletions(rustLanguage)];
+
+// One Dark's coral (#e06c75) and violet (#c678dd) are just under WCAG AA contrast on the active line; brighten them slightly.
 const darkContrastFix = [
-  syntaxHighlighting(HighlightStyle.define([{ tag: [t.name, t.deleted, t.character, t.propertyName, t.macroName], color: '#ef8a92' }])),
+  syntaxHighlighting(
+    HighlightStyle.define([
+      { tag: [t.name, t.deleted, t.character, t.propertyName, t.macroName], color: '#ef8a92' },
+      { tag: [t.keyword, t.controlKeyword, t.moduleKeyword, t.definitionKeyword, t.operatorKeyword, t.modifier, t.self], color: '#d495ea' },
+    ]),
+  ),
   EditorView.theme({ '.cm-gutters': { color: '#9aa3b5' } }, { dark: true }),
 ];
 // The default light theme's strings/numbers are too faint on white.
@@ -84,7 +92,7 @@ function toCm(doc, diags) {
             .map((n) => `note: ${n}`)
             .join('\n')}`
         : d.message,
-      source: 'gcc',
+      source: 'compiler',
     });
   }
   return out;
@@ -103,7 +111,8 @@ export default function CodeEditor({
   wrap = true,
   completeWhileTyping = true,
   readOnly = false,
-  label = 'C++ code editor',
+  lang = 'cpp',
+  label = lang === 'rust' ? 'Rust code editor' : 'C++ code editor',
 }) {
   // Keep the latest callbacks in a ref so the keymap extension never has to be rebuilt.
   const handlers = useRef({ onRun, onCheck });
@@ -121,16 +130,13 @@ export default function CodeEditor({
 
   const extensions = useMemo(
     () => [
-      cpp(),
+      ...(lang === 'rust' ? rustLang : [cpp(), ...cppCompletions, accessSpecifierIndent, reindentAccessSpecifiers]),
       Prec.high(theme === 'dark' ? darkContrastFix : lightContrastFix),
-      ...cppCompletions,
       autocompletion({ defaultKeymap: false, activateOnTyping: completeWhileTyping, icons: false }),
       Prec.high(completionKeys),
       // Auto-closing is off by default: people type code from lessons, and auto-inserted `}`/quotes
       // turn into duplicates once a closing brace is on another line.
       ...(autoClose ? [closeBrackets(), keymap.of(closeBracketsKeymap)] : []),
-      accessSpecifierIndent,
-      reindentAccessSpecifiers,
       lintGutter(),
       indentUnit.of('    '),
       ...(wrap ? [EditorView.lineWrapping] : []),
@@ -151,7 +157,7 @@ export default function CodeEditor({
         '.cm-tooltip-lint': { maxWidth: '520px', whiteSpace: 'pre-wrap' },
       }),
     ],
-    [fontSize, label, theme, autoClose, wrap, completeWhileTyping],
+    [fontSize, label, theme, autoClose, wrap, completeWhileTyping, lang],
   );
 
   return (
