@@ -1,0 +1,4 @@
+{
+  "title": "Systems and Low-Level Rounds",
+  "description": "The rounds at systems, embedded, game and trading companies: bit manipulation tricks, memory layout with sizeof, alignment and padding, writing memmove, atoi and itoa without bugs, a fixed-block pool and a ring buffer, cache-friendly layouts and false sharing, the classic thread-ordering and producer-consumer questions with deterministic answers, a price-time priority order book, and code-review rounds where you find the bugs."
+}

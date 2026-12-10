@@ -1,0 +1,4 @@
+{
+  "title": "Trees & Graphs",
+  "description": "Tree and graph interview problems end to end: traversal patterns (recursive and iterative, top-down and bottom-up), path sums, binary search trees, lowest common ancestors, serialization, tries, turning word problems into graphs, BFS on grids and implicit state spaces, multi-source BFS, DFS with colors for cycles, topological sort, union-find, and Dijkstra as an interview problem."
+}

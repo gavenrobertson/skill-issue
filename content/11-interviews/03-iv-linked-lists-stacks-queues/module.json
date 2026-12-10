@@ -1,0 +1,4 @@
+{
+  "title": "Linked Lists, Stacks & Queues",
+  "description": "Linked-list problems with real C++ nodes (reversal, merging, fast and slow pointers, cycle detection, reordering) and the ownership question (raw pointers vs unique_ptr, recursive destructors that overflow the stack), stacks for brackets, minimums and expression evaluation, monotonic stacks and deques (next greater element, largest rectangle, window extremes), and design problems: circular buffers, LRU and LFU caches with list splicing."
+}

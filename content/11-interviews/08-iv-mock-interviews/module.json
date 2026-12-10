@@ -1,0 +1,4 @@
+{
+  "title": "Mock Interviews",
+  "description": "Full mock loops by role: a big-tech generalist loop, a game and engine programmer loop, a trading and HFT C++ loop, and a systems and infrastructure loop, each with what that kind of company probes, problems of increasing difficulty with their follow-up variants, and C++ knowledge questions. Then a low-level design round in C++ (rate limiter, LRU cache with TTL, logger with sinks, a parking-lot object model) tested through command scripts, a final round of hard problems, and how to handle the behavioral interview."
+}

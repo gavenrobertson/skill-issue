@@ -1,0 +1,4 @@
+{
+  "title": "Arrays, Strings & Hashing",
+  "description": "The patterns behind most array and string interview questions and how to recognize them: two pointers, fixed and variable sliding windows, prefix sums and difference arrays, hashing (complement lookup, frequency maps, canonical keys, rolling hashes), in-place tricks (Dutch flag, cyclic sort, rotation), and string manipulation (palindromes, anagrams, parsing)."
+}
