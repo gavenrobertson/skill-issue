@@ -3,5 +3,8 @@
   "tagline": "Fearless, with receipts",
   "description": "Rust from zero for people who already write C++. Every concept is shown side by side with its C++ counterpart: the same small program in both languages, run and verified, so you can see exactly what the compiler now enforces, which undefined behavior becomes a compile error or a clean panic, and what it costs.",
   "level": "Beginner → Advanced",
-  "prerequisites": ["foundations"]
+  "prerequisites": [
+    "foundations"
+  ],
+  "language": "rust"
 }
