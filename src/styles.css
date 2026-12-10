@@ -3331,12 +3331,17 @@ a:hover {
 .compare-col .prose > :first-child {
   margin-top: 0.4rem;
 }
-/* Long lines scroll inside the column instead of widening the page. */
+/* Side by side, every line of both programs stays visible: wrap long lines instead of scrolling. */
 .compare-col pre {
-  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12.5px;
 }
-@media (max-width: 1100px) {
-  /* The lesson column is narrow next to the IDE: stack the two languages. */
+.compare {
+  container-type: inline-size;
+}
+@container (max-width: 560px) {
+  /* Too narrow for two readable columns: stack the two languages. */
   .compare-cols {
     grid-template-columns: minmax(0, 1fr);
   }
