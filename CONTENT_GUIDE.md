@@ -151,7 +151,9 @@ Rust is a first-class language. Everywhere a `cpp` fence works, a `rust` fence w
 - ` ```rust run panics `: the example must exit non-zero (a panic exits with 101). Its ` ```output ` fence is the stdout printed before the panic.
 - In an exercise, ` ```rust starter ` and ` ```rust solution `. The exercise language comes from the solution fence; the starter must use the same one. Tests, hints and checks are unchanged.
 
-Rust code is compiled with rustc 1.97 using `--edition 2024 -C opt-level=1 -C overflow-checks=on`, the same flags in the browser (Compiler Explorer) and in `npm run verify`. Only the standard library is available: no crates. A program must read all input from stdin. `HashMap`/`HashSet` iteration order is randomized on every run, so never print it; sort first or use `BTreeMap`.
+Rust code is compiled with rustc 1.97 using `--edition 2024 -C opt-level=1 -C overflow-checks=on`, the same flags in the browser (Compiler Explorer) and in `npm run verify`. Only the standard library is available: no crates.
+
+Threads (C++ and Rust): Compiler Explorer's sandbox limits how many threads may be alive at once, and the limit varies. Keep every test at **8 or fewer threads running at the same time**, or thread creation can fail on the site even though it passes locally. A program must read all input from stdin. `HashMap`/`HashSet` iteration order is randomized on every run, so never print it; sort first or use `BTreeMap`.
 
 To show C++ and Rust side by side, wrap the two in a `:::compare` container. Everything before the first ` ```rust ` fence is the left (C++) column; everything from it on is the right (Rust) column. Runnable fences inside are verified like any other example. Columns stack on narrow screens.
 

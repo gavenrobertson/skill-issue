@@ -821,12 +821,12 @@ items 100 sum 5050 max<=capacity yes closed-push false
 
 ```stdin
 2 4 3 2500
-16 8 8 1000
+16 4 3 1000
 ```
 
 ```expected
 items 10000 sum 50005000 max<=capacity yes closed-push false
-items 8000 sum 32004000 max<=capacity yes closed-push false
+items 4000 sum 8002000 max<=capacity yes closed-push false
 ```
 
 ```stdin
