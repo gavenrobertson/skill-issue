@@ -559,22416 +559,17403 @@ empty
 ```
 
 ```stdin
-15000
-push -5057
-push -8418
-push 7559
-push 9096
-push 6627
-push -7184
-push -7711
-push 8056
-push 8528
-push -2685
+14000
 pop
-pop
-push 9187
-push -2756
-push -5637
-push -5274
-pop
-pop
-pop
-pop
-push 8717
-pop
-push 7948
-pop
-pop
-pop
-push 7423
-push 293
-push 4849
-push -1860
-min
-pop
-push 8822
-push 6223
-min
-pop
-push -7602
-push 3701
-push 1208
-push 6022
-push -7457
-min
-pop
-min
-push 1474
-pop
-pop
-push -6934
-min
-push -7871
-push 145
-pop
-min
-min
-push 2641
-min
-push 5128
-push -6164
-push -2850
-min
-push -1887
-push 6269
-push 4718
-push -896
-min
-min
-min
-push 3608
-min
-pop
-push -2439
-push -4226
-push -2355
-push 9304
-push -762
-push 3728
-pop
-pop
-push -5888
-pop
-pop
-pop
-pop
-push 8326
-push 3073
-push 5778
-pop
-push -7794
-min
-push -6398
-push -8278
-push 8572
-push -6676
-min
-pop
-push -3186
-pop
-push -1735
-min
-pop
-push -6221
-min
-min
-push 5854
-push -5278
-push 1227
-pop
-push -4710
-pop
-push 7309
-push 7798
-min
-min
-push -7018
-pop
-push 2016
-min
-push -2700
-pop
-min
-push -2692
-pop
-min
-min
-push -2156
-min
-pop
-push 6961
-push -9051
-min
-min
-push -3655
-pop
-min
-push 1453
-min
-push -2776
-push 5403
-push -3304
-push 9997
-min
-push 1272
-min
-push -6071
-min
-min
-min
-push -4151
-push 895
-push 2970
-push -7218
-pop
-push -5838
-push 9359
-min
-min
-push 9525
-min
-pop
-push 7978
-pop
-push -6633
-pop
-min
-push -3617
-min
-push -1748
-push 6422
-push 9216
-push 7837
-push -5705
-push 1592
-min
-pop
-min
-pop
-min
-min
-push -5025
-pop
-push 4422
-min
-pop
-min
-push -5362
-push -6057
-pop
-push 6985
-pop
-push -6524
-min
-push -3732
-push -6798
-pop
-pop
-min
-min
-push 6565
-pop
-push -918
-push 7474
-min
-pop
-push 7144
-min
-min
-push 8334
-min
-push 4664
-push -6015
-push 354
-push -2115
-push -3031
-pop
-min
-min
-push 1999
-push -5503
-min
-push -6916
-push 5966
-push -2670
-push 4140
-min
-push 3804
-push 437
-push 1991
-push 8155
-push -9408
-push 6955
-pop
-pop
-push -2511
-min
-push -1298
-push -4051
-push -5755
-min
-min
-pop
-min
-push 7583
-min
-pop
-pop
-push -8115
-min
-push -7628
-push -9449
-pop
-min
-push -2713
-push -6013
-push 1113
-min
-push -1223
-pop
-push -2187
-min
-min
-push -4065
-push 223
-pop
-pop
-push 4604
-pop
-push 1370
-min
-min
-push -9396
-pop
-pop
-push 5556
-push 4649
-push 4161
-pop
-pop
-min
-min
-push -2949
-min
-push -5422
-push 1388
-min
-min
-push -1625
-push -8185
-push 2480
-min
-pop
-push -2064
-pop
-push -3927
-push 4608
-push 1932
-min
-min
-pop
-push 143
-push -4005
-push 2505
-push -861
-pop
-push 6539
-min
-push -7059
-push 9228
-push -9263
-push -2372
-push 7340
-min
-push 9548
-push 686
-pop
-push -689
-pop
-pop
-push 6809
-pop
-pop
-min
-push 7162
-min
-pop
-min
-push 9138
-min
-pop
-min
-pop
-push -8629
-push 1819
-min
-push 4791
-pop
-pop
-pop
-pop
-push -9892
-push -7703
-pop
-pop
-pop
-pop
-push 5527
-push -7561
-min
-push -3276
-push 5084
-push 2535
-push -586
-min
-pop
-pop
-push -5170
-push -25
-pop
-push 5807
-push -1193
-min
-push -2867
-pop
-push 6925
-push 5266
-push -6117
-min
-pop
-push -7187
-min
-push 5039
-push 6600
-min
-push -1197
-push -3096
-push -7041
-push 7172
-push 1781
-push 6670
-push -6308
-pop
-push 5929
-push -4788
-push 6111
-pop
-push -5390
-push 2324
-push 856
-push 1084
-min
-push -3586
-pop
-min
-push 2196
-push 2784
-min
-pop
-push 4026
-min
-min
-push -8309
-min
-push -5121
-push -1293
-push 341
-push 2233
-min
-push -9050
-min
-pop
-min
-min
-pop
-pop
-push 3463
-push -5460
-pop
-push -8396
-min
-pop
-push 3594
-push -243
-push -1475
-push -2180
-push 8262
-pop
-push -4703
-push 6403
-min
-push -2791
-push 906
-min
-push -5426
-pop
-push -4276
-push -7016
-push 2068
-push 8665
-push -9342
-pop
-push 3562
-pop
-push -1145
-push -7967
-push 8818
-min
-push 6495
-pop
-min
-min
-push -1859
-push 4609
-push 224
-min
-min
-push -8944
-push 5508
-min
-push -7604
-push 7296
-min
-min
-push -6427
-push -5018
-pop
-pop
-min
-pop
-pop
-min
-push 8071
-min
-push -5883
-push -8769
-pop
-push -5807
-pop
-pop
-push -6326
-push -159
-pop
-pop
-push -2674
-min
-push 7612
-push 5095
-push 366
-pop
-min
-push -2308
-pop
-push 3494
-pop
-push -9287
-push 3763
-push -2535
-pop
-min
-push -8883
-pop
-pop
-push 2987
-push -429
-pop
-pop
-push -3433
-push -3646
-push -2744
-push -336
-push 6245
-pop
-min
-push -8152
-min
-push 2892
-push -9226
-min
-push -8302
-pop
-push 4733
-min
-min
-pop
-min
-min
-push -3922
-pop
-pop
-push 217
-pop
-push 2251
-min
-push -6430
-push -832
-push 3768
-min
-push -3204
-push 115
-min
-push -8386
-pop
-push 7744
-min
-push 1935
-pop
-push 3461
-push 3263
-push -8858
-push -7969
-push -7941
-min
-push -1077
-push -8572
-push 370
-min
-push 9515
-min
-pop
-min
-push -2337
-push 5261
-min
-push -1774
-min
-min
-push 6270
-push -61
-min
-min
-pop
-push 470
-push 9520
-push -3535
-push -4760
-push -7879
-pop
-push 7845
-push 3977
-min
-min
-push -7245
-push 3797
-push 4646
-push -5645
-push -2302
-pop
-min
-pop
-push -369
-push 8575
-push -1676
-pop
-push -1893
-push -2284
-push 8949
-push -7877
-push -1941
-pop
-push -6706
-pop
-min
-push 5557
-min
-push 4689
-min
-push -377
-push -8349
-push 9110
-push -7539
-push -4176
-push -1483
-min
-pop
-push 9534
-pop
-push -8773
-push -5368
-push -1647
-push -3334
-min
-min
-push 2183
-push 230
-push -8969
-min
-pop
-push -6678
-min
-pop
-push 7498
-push -4637
-push -1115
-push -717
-pop
-push -8318
-push 8563
-min
-push -9404
-min
-min
-push -3539
-push 3270
-push -9808
-push -4870
-push -7035
-push 1951
-push -4674
-push -8307
-pop
-pop
-min
-push 2151
-pop
-push 1401
-push 7077
-push -7802
-push 6073
-min
-min
-min
-push -8575
-min
-push -8252
-pop
-pop
-push -4749
-pop
-min
-pop
-pop
-push 5497
-push -2853
-push 6970
-push 1770
-push -1905
-min
-min
-push 8426
-min
-pop
-pop
-push 2774
-pop
-pop
-pop
-push 3764
-push -1833
-push 2040
-push 4363
-push -9886
-pop
-push -2292
-push 5017
-min
-min
-push -7801
-push 4109
-push 4482
-pop
-pop
-push -5732
-push 280
-min
-pop
-push 6512
-min
-pop
-min
-push -7825
-min
-pop
-min
-push 6117
-push -4590
-pop
-pop
-push 1498
-pop
-push 611
-min
-push 4955
-push 6456
-min
-push 9394
-push 6580
-push 2198
-push -4034
-push -885
-pop
-min
-push -1339
-push 7390
-push 1789
-min
-push 7086
-pop
-min
-push 7553
-pop
-push 2172
-push 2089
-pop
-push -7334
-push -4209
-pop
-min
-push 6911
-push 9197
-min
-min
-pop
-pop
-push -466
-pop
-push 6799
-push -8435
-push -2554
-pop
-push -8218
-push 1631
-push 7140
-push -2652
-push -132
-pop
-push 5561
-push -9538
-min
-push -5108
-push -7914
-pop
-min
-min
-push -1342
-min
-push 8426
-min
-pop
-pop
-pop
-pop
-push -4591
-min
-push 7417
-push -3917
-push -8088
-min
-push 8052
-pop
-push 3539
-push 9925
-pop
-pop
-push -4278
-pop
-push -8412
-min
-pop
-push 7642
-push 4308
-pop
-push 4827
-push -6551
-push -8729
-push -1373
-pop
-push 8146
-pop
-pop
-min
-min
-push -2890
-push 6627
-push -1469
-min
-min
-push -4784
-pop
-push 2737
-push -2163
-push 7575
-push 7387
-pop
-min
-push -2338
-pop
-push -3055
-push 9180
-push -4379
-push -9119
-push -4698
-push -5353
-pop
-push -5465
-pop
-pop
-pop
-pop
-push 9348
-min
-push 7494
-min
-push 2577
-push -3259
-push -8891
-push -7134
-min
-pop
-push -6728
-push -3283
-push 1026
-push -9315
-push -740
-push 2059
-min
-min
-pop
-push -575
-pop
-push 3530
-push 6994
-min
-push -8424
-pop
-push -7022
-pop
-push 4288
-push -3380
-push -8232
-push 6083
-push -3954
-min
-pop
-min
-pop
-pop
-push -2965
-min
-push -4568
-push -7350
-push 8391
-min
-pop
-push 3148
-min
-min
-pop
-push -9176
-push -67
-push 7856
-pop
-push -2347
-min
-push 9467
-min
-min
-pop
-push 704
-pop
-min
-push 8144
-pop
-push 4378
-pop
-push -2430
-push 5139
-pop
-pop
-pop
-push -4935
-pop
-min
-pop
-pop
-push -2260
-push -3798
-push -6665
-push -6670
-push -5054
-min
-min
-pop
-push -3572
-push -6499
-push 2725
-push -9587
-push 4304
-pop
-pop
-pop
-push -5354
-push 3261
-push -2061
-min
-push 8808
-pop
-pop
-min
-pop
-pop
-min
-pop
-pop
-push -4053
-pop
-push 256
-push -6794
-min
-push 3111
-pop
-pop
-push 3879
-push -9356
-pop
-push -4002
-min
-push -9652
-push 6051
-min
-push -1768
-pop
-push -3453
-pop
-push 8827
-push -3284
-pop
-pop
-pop
-min
-pop
-push 4972
-push -3978
-push -5990
-pop
-pop
-pop
-push 2512
-push -9564
-push 3780
-pop
-pop
-pop
-push -56
-pop
-min
-pop
-push 2843
-push -4609
-push -7743
-min
-pop
-push 8417
-pop
-min
-push 3542
-push -355
-min
-pop
-min
-push -2449
-push 2325
-pop
-min
-pop
-push -786
-push -110
-push 5889
-push -7201
-pop
-push -66
-min
-push 8500
-min
-min
-push 1309
-pop
-push -9624
-push -7641
-pop
-push -6674
-pop
-min
-push 4809
-push -4998
-push 3188
-min
-push 9934
-min
-push 7973
-min
-min
-push -3018
-pop
-pop
-push -6167
-pop
-push -2327
-min
-push 8258
-push 5305
-min
-pop
-push -4606
-pop
-min
-push 508
-push 8434
-push -274
-min
-push 3723
-min
-pop
-push 1808
-pop
-push 9977
-push 828
-min
-push 5865
-push -5266
-push 3618
-pop
-push 1998
-push 7220
-pop
-min
-push 1205
-push 8154
-push -526
-push 6178
-push 6506
-min
-min
-push -3331
-pop
-min
-push 390
-pop
-push -7131
-min
-push 8163
-min
-pop
-push -157
-push -8480
-push 5566
-pop
-pop
-min
-min
-pop
-pop
-pop
-pop
-pop
-pop
-push 5003
-pop
-push -4060
-min
-push -6704
-min
-pop
-push -5456
-min
-pop
-push -103
-push -8878
-push 4112
-pop
-pop
-min
-push 7109
-push -6106
-min
-push 3259
-push -9537
-pop
-pop
-min
-pop
-push 3514
-pop
-push 5472
-push -5027
-pop
-push -9695
-pop
-push -7112
-push -6024
-push -9418
-push 8644
-push -3859
-min
-push -5256
-pop
-push 8267
-pop
-push -1676
-min
-push -8953
-push -9518
-min
-pop
-pop
-push 239
-pop
-push 5936
-pop
-push 8840
-pop
-push -4546
-push -6176
-push -4626
-pop
-push 2639
-min
-push -1088
-min
-pop
-push -8014
-pop
-pop
-min
-pop
-min
-pop
-push -5049
-pop
-push 4043
-min
-push 2692
-pop
-pop
-min
-min
-push -9945
-push -1218
-push 9223
-min
-min
-min
-push -5391
-min
-min
-pop
-push 7951
-pop
-min
-push -7213
-pop
-push 2508
-push -2332
-push -8114
-pop
-push -3231
-min
-pop
-push 2614
-push -7127
-pop
-push -7948
-push 8992
-pop
-push 7100
-push 6586
-pop
-push -3699
-push -504
-push 8495
-push 6948
-min
-push 6163
-push -6523
-push 5185
-min
-push 9569
-push -808
-pop
-push -8900
-push 8529
-push 8585
-push -831
-push 4642
-min
-min
-min
-push -8760
-push -4078
-push -9099
-push 8264
-push 5016
-push -7897
-min
-pop
-min
-pop
-push 443
-pop
-pop
-min
-pop
-push 4691
-min
-push -2296
-min
-push -8735
-min
-min
-push 8115
-min
-min
-push 6820
-pop
-pop
-min
-push -5256
-push -9811
-min
-pop
-push 9381
-push -6546
-push 2179
-push -5933
-push 2440
-push -2187
-min
-min
-min
-push -3607
-min
-push -2773
-push 2225
-min
-push 4655
-min
-min
-push -9288
-pop
-push 1133
-push -2337
-push 1994
-push -2737
-pop
-push 4790
-pop
-push -5105
-push 3493
-push -9168
-push -283
-push -4502
-push -6421
-push 5808
-push 6824
-push -3081
-pop
-min
-push -3394
-min
-push -1431
-min
-min
-push -517
-push -4686
-push -382
-push -9475
-push 6639
-push -5408
-push 7255
-push 1799
-push 3400
-push 8721
-push -4098
-pop
-push -4246
-push -7403
-min
-min
-pop
-min
-push -5510
-pop
-pop
-min
-pop
-push -7848
-pop
-pop
-min
-min
-pop
-push -768
-min
-min
-push -9494
-push 5617
-push -1276
-push 8452
-min
-push -4643
-pop
-pop
-min
-push 4606
-min
-push 1688
-pop
-min
-min
-push 2497
-pop
-min
-push -6472
-min
-push 6820
-push 7607
-push -2020
-min
-push -4024
-push 220
-push -9015
-push -3608
-push 9641
-pop
-push -2190
-pop
-push -6923
-pop
-push -5968
-push 9198
-pop
-push -6002
-push -5513
-pop
-push -2561
-push 8770
-push 2996
-push -9394
-min
-push 3778
-pop
-pop
-push -8298
-min
-push -2124
-min
-pop
-min
-pop
-min
-push 3126
-min
-push 6953
-push 1580
-push 3832
-pop
-push -6428
-pop
-push 4189
-push -9318
-push 3786
-min
-min
-min
-pop
-min
-min
-min
-push -1292
-min
-pop
-pop
-min
-push -6707
-push 7049
-push -2246
-min
-push 7
-push -4529
-push 9473
-min
-min
-min
-push 9341
-pop
-push -5940
-pop
-min
-min
-pop
-push -7122
-pop
-push 4881
-pop
-pop
-pop
-push 2019
-push 7957
-push 5658
-push 174
-push 933
-push 6791
-pop
-min
-push 1555
-push -2184
-push 665
-push -668
-min
-push -8136
-min
-push -7812
-pop
-push -7968
-pop
-min
-push -6421
-pop
-min
-pop
-min
-push 1549
-push -3365
-pop
-min
-min
-pop
-pop
-pop
-min
-push -5830
-push -6614
-push 8020
-pop
-push 8741
-push -848
-min
-pop
-push 4820
-pop
-push 1554
-push 2801
-pop
-pop
-pop
-push 6369
-push -169
-push -38
-min
-push 2353
-pop
-push 816
-push 9925
-min
-min
-push 3973
-min
-min
-push -1594
-pop
-push 7578
-min
-pop
-min
-pop
-pop
-pop
-push 1721
-push 1505
-push -9660
-pop
-pop
-push 2268
-pop
-pop
-min
-push -3833
-min
-push 4423
-min
-min
-pop
-pop
-pop
-push 1885
-push -7540
-min
-pop
-push -337
-pop
-min
-min
-min
-push -4876
-pop
-min
-push -3837
-push -8029
-pop
-pop
-push -8614
-pop
-push -9909
-push 8118
-push -24
-push -6773
-pop
-pop
-push 6313
-min
-pop
-min
-min
-pop
-push -3495
-push -6019
-push 6987
-min
-push -6720
-push 7121
-push 5319
-pop
-min
-push -9591
-pop
-pop
-push -2193
-push -4449
-push -6742
-min
-min
-push -3720
-push 2637
-push -2790
-min
-pop
-min
-push -2192
-push -8559
-push 9234
-min
-push 4923
-push 9744
-push 6238
-min
-push 2772
-pop
-pop
-push 3061
-min
-push -2025
-push -4432
-push -3888
-push -475
-push 1892
-push 7489
-min
-push -7856
-min
-push 1509
-pop
-push 5303
-push -2229
-push -854
-pop
-push -4892
-push -5745
-push -1164
-pop
-min
-pop
-push -2130
-push 1564
-push 3276
-push 9029
-push 5596
-pop
-push 4833
-pop
-min
-min
-pop
-push 2058
-pop
-push 6718
-push -5977
-pop
-push -1140
-pop
-min
-push 8601
-push -9509
-push -7181
-pop
-min
-push -3830
-pop
-push 8415
-min
-min
-min
-push 199
-push -545
-push 3073
-push 3217
-min
-push -5670
-min
-push 2012
-pop
-pop
-push 3519
-push 5157
-push 3124
-push -6799
-push -6225
-push 9952
-pop
-pop
-push -8690
-pop
-push -69
-push -8715
-pop
-pop
-min
-pop
-push 6314
-pop
-push 4251
-pop
-pop
-min
-push -618
 min
-min
-pop
-pop
-min
-pop
-push 438
-push 1326
-pop
-push 2898
-min
-pop
-push 7279
-push 3892
-push 1150
-pop
-pop
-min
-pop
-push -8221
-pop
-push 6773
-min
-min
-push -3798
-push 8321
-push 7904
-push -2267
-pop
-push -8055
-push 1378
-push -3401
-pop
-push 5939
-pop
-push -2080
-push 4582
-push 1516
-pop
-push -5351
-pop
-push -6135
-pop
-min
-push -4928
-pop
-push 3307
-min
-push -519
-push 5945
-push -8024
-min
-push -6377
-pop
-push -6298
-push 4584
-push 1893
-push 8269
-push -9646
-push 5909
-push 869
-min
-pop
-push 6019
-min
-push 7795
-push 1773
-min
-pop
-pop
-min
-pop
-push -1940
-push -9094
-push 2952
-min
-push -3914
-min
-pop
-min
-pop
-push 169
-pop
-push -3953
-pop
-push -2456
-push 8059
-min
-min
-push -8109
-push 8575
-min
-min
-min
-push -8344
-min
-push 6368
-pop
-min
-pop
-pop
-push -2546
-push 4522
-pop
-push -8692
-min
-push -2848
-pop
-push 6753
-push -719
-push -8188
-pop
-push 1097
-push -9712
-pop
-min
-min
-push -310
-push 8460
-pop
-pop
-push 7783
-push 5088
-push 7520
-min
-min
-min
-min
 pop
 min
-push 863
+push -1479
+push 6734
+push -2676
 pop
-push 8714
-push 2079
-push -5516
-push 1252
-pop
-pop
-min
-push 4658
-pop
-push 8975
-push 9030
-min
-push -2128
-pop
-push -6257
-push -3354
-pop
-push -1694
-pop
-push -1758
-pop
-push 5012
-push 8766
-pop
-pop
-min
-pop
-min
-pop
-min
-push 6486
-pop
-pop
-min
-push 6880
-push 2843
-pop
-min
-push 5568
-min
-push -8115
-push -8453
-push -9503
-pop
-min
-push -6051
-pop
-push -7127
-pop
-min
-pop
-min
-min
-push 1186
-min
-pop
-push -1624
-push 2222
-pop
-pop
-push 6023
-push 9785
-push 1656
-pop
-min
-push -2056
-push -3671
-pop
-push 9050
-push -9314
-push -7584
-min
-push 8161
-min
-min
-pop
-min
-pop
-push -1195
-min
-push 1218
-min
-push 5858
-min
-min
-push -4027
-pop
-pop
-pop
-min
-min
-pop
-push -2490
-min
-pop
-push 789
-pop
-push -5710
-pop
-push -4439
-min
-pop
-push 5348
-push 1589
-push 993
-pop
-push -9328
-push 9944
-push -5222
-pop
-push 2597
-push 6384
-min
-push 8793
-pop
-min
-min
-push 8370
+push -4459
 min
 push -3472
-min
-pop
-pop
-push -774
-min
-push -5376
-pop
-push 1190
-pop
-pop
-pop
-push 8046
-pop
-push 1049
-pop
-min
-min
-pop
-min
-min
-min
-push -3271
-push 4848
-push 2978
-pop
-push -4465
-pop
-push 108
-push 8739
-pop
-min
-push -3767
-pop
-push -4143
-push 1583
-min
-push 4033
-pop
-min
-min
-push -4258
-push -1561
-pop
-min
-pop
-push -9343
-push 3093
-push 9755
-push 6446
-pop
-push -8139
-min
-pop
-push 8857
-push -5522
-push -1132
-pop
-min
-pop
-min
-push 706
-min
-push 5935
-push 1068
-push 3574
-min
-push 961
-min
-min
-push 5183
-min
-push 383
-pop
-min
-push 786
-push -9391
-push -5326
-pop
-min
-push 1853
-push 7650
-pop
-min
-push 9712
-pop
-push -1552
-min
-push -8964
-min
-push 8005
-min
-push -882
-push 7355
-min
-push -9704
-pop
-push 1878
-push -2524
-push -7054
-min
-pop
-push 7801
-pop
-pop
-push 9859
-push -5108
-min
-min
-min
-min
-pop
-push -2051
-push 6349
-push 1279
-min
-push -3051
-push -9133
-push -9495
-push 3167
-pop
-push -2526
-pop
-push 2306
-min
-pop
-push -1745
-push 4214
-push 1609
-push 3946
-pop
-push 6338
-push 8662
-min
-push -1242
-min
-push -167
-push 863
-push -1817
-push 9996
-pop
-push 8980
-push -3125
-min
-pop
-push 4387
-push -5420
-min
-push -9200
-min
-push -9692
-push -81
-push 1523
-push -4471
-push 3014
-push 1126
-pop
-pop
-push 999
-min
-push -2313
-push -9497
-push 6540
-pop
-pop
-pop
-pop
-push 370
-push -6385
-push 5969
-min
-pop
-push -2663
-pop
-push 7875
-pop
-push 1585
-min
-min
-push -2951
-min
-min
-push -7628
-push -4193
-push -1186
-push -8585
-push -8432
-push 8239
-min
-push 672
-pop
-pop
-pop
-pop
-pop
-min
-min
-pop
-push 428
-pop
-push -5045
-push 2629
-min
-min
-min
-pop
-push 6418
-min
-push 2352
-min
-min
-pop
-push -8898
-min
-push 8301
-push 4497
-pop
-push 8930
-push 5420
-pop
-pop
-min
-push 2413
-push -7899
-push 7244
-push 555
-push 7795
-pop
-min
-min
-push 5508
-min
-push 9316
-push -2751
-min
-push 7326
-push -3288
-pop
-min
-push -4353
-push 5083
-push -8583
-push 1854
-min
-min
-push -4959
-pop
-push 1952
-push 7124
-pop
-push -7117
-push -481
-min
-pop
-push 5674
-pop
-push 6952
-push -5724
-push 7062
-pop
-pop
-pop
-min
-push 8225
-push 8695
-push 9352
-push 7847
-push 617
-push -1304
-min
-push 6167
-min
-push 3865
-min
-push 2177
-min
-pop
-push -8632
-pop
-push 3366
-push 9904
-min
-push 2627
-min
-push -3722
-min
-min
-pop
-push -3344
-push -7681
-push 4598
-push 7229
-push -9162
-push 8464
-push 5144
-pop
-push 5519
-push -7867
-push 6097
-push -9689
-pop
-pop
-push -8671
-min
-push 818
-min
-min
-push -2768
-min
-pop
-push 6283
-push -2935
-pop
-push -3452
-pop
-push -8206
-pop
-pop
-min
-push 3334
-min
-min
-push 955
-push -9803
-push 7658
-push -1404
-push 2573
-push -210
-pop
-pop
-push -8324
-push -1857
-min
-min
-min
-push -3381
-push -3201
-pop
-push 5211
-pop
-pop
-push 1198
-push 8223
-pop
-pop
-push -7784
-push 8511
-min
-push -2802
-min
-push -3140
-min
-pop
-push 4577
-push -3342
-push 4212
-min
-push -5511
-min
-push 9539
-push -9535
-min
-pop
-min
-push -337
-min
-pop
-push -3221
-pop
-push -3394
-min
-min
-push -1560
-pop
-push 3912
-push -8144
-min
-push -4753
-min
-push -2376
-min
-min
-pop
-pop
-push -1545
-push -2969
-push -2437
-push -8921
-push -4889
-pop
-push 7882
-pop
-push -5121
-pop
-push 3152
-push 1528
-push -3104
-min
-min
-pop
-push 1401
-push 6270
-min
-min
-push -825
-min
-pop
-pop
-push -5423
-push -2556
-pop
-push 9009
-pop
-min
-push -5013
-pop
-push 916
-push 5762
-push 1929
-push -228
-min
-pop
-push 8073
-push -4713
-pop
-push -8895
-push 8980
-push -5676
-push 1562
-push -4630
-push -7050
-push 5736
-push -1439
-push -2178
-push 6257
-push 7728
-push 5329
-push 8624
-pop
-pop
-push -3522
-push 8195
-push -5835
-min
-pop
-pop
-push -6888
-push -8242
-push 8691
-push -2488
-push -4388
-push -1344
-min
-push 6977
-push 8671
-min
-push 8956
-push -2020
-pop
-min
-pop
-push -1948
-push 1052
-min
-push -4276
-min
-push 5131
-pop
-push 403
-min
-push 3340
-push -1978
-push 6757
-pop
-push 1282
-min
-push -2803
-pop
-pop
-push -9907
-min
-push 6296
-pop
-push -7738
-min
-pop
-push -8351
-min
-min
-push 1442
-pop
-min
-push 6260
-push -73
-min
-pop
-min
-min
-pop
-push 6808
-push 9450
-pop
-min
-push -1743
-min
-min
-push 9255
-push -2246
-min
-pop
-min
-min
-push 2937
-min
-pop
-min
-min
-push -7146
-push 1127
-pop
-min
-push -14
-push 6025
-pop
-min
-min
-push 3461
-pop
-push 990
-pop
-push 2906
-min
-pop
-push -7118
-min
-push 4484
-push 7634
-min
-push -8640
-push -3968
-push 900
-min
-push -2654
-push 9996
-min
-min
-push 436
-min
-pop
-min
-push -4685
-push -9704
-push -4255
-push -1944
-push -1782
-pop
-pop
-min
-pop
-min
-pop
-push -1699
-pop
-push 850
-push -307
-push 2316
-min
-min
-push 6322
-push -9411
-push -6099
-pop
-push 6793
-min
-pop
-pop
-push 656
-push -9769
-min
-min
-push 9252
-min
-pop
-min
-push 9319
-pop
-push -2079
-push 7835
-push 7963
-min
-pop
-min
-pop
-push 1804
-pop
-push -4696
-min
-push -8417
-min
-push -5417
-push -7980
-push 7056
-push 222
-min
-pop
-min
-min
-push -3868
-push 5556
-push 515
-min
-push -1474
-push 473
-push 5484
-push -3317
-min
-pop
-pop
-push -4763
-min
-push -5017
-push 7553
-push 8308
-min
-push -7495
-push 1886
-pop
-push -551
-min
-push 4734
-min
-push 8562
-push 9731
-min
-push -2026
-min
-min
-push 9751
-pop
-push -6354
-min
-push -4220
-min
-pop
-pop
-min
-push 1198
-push 6377
-min
-push -3914
-pop
-push 7078
-push -539
-push 1099
-pop
-min
-push -9899
-min
-pop
-pop
-push 8799
-pop
-min
-pop
-min
-push -2720
-pop
-min
-pop
-min
-min
-pop
-min
-pop
-min
-push 2593
-pop
-push -7795
-min
-pop
-pop
-pop
-min
-push 1788
-pop
-min
-min
-push 6949
-push 654
-push 4999
-pop
-push -987
-pop
-min
-pop
-pop
-push 7624
-min
-push -2645
-push 1144
-min
-pop
-push 8238
-min
-push 8924
-pop
-push -4330
-push 6537
-push 2268
-push -1031
-pop
-pop
-push 6780
-min
-push -8207
-min
-min
-push -1751
-push 5659
-pop
-push 4898
-push -3777
-push -4575
-push -3637
-push 6915
-push -3522
-min
-pop
-min
-push -294
-pop
-min
-min
-pop
-pop
-push -3262
-push 7620
-push 1645
-pop
-pop
-push 1618
-push -8551
-pop
-pop
-push -9038
-min
-push -6653
-push -4958
-push 5442
-push -7289
-min
-min
-push -5796
-min
-pop
-push 2743
-push -1745
-pop
-min
-push -881
-min
-min
-push 2587
-push 4309
-push -9579
-push 9180
-pop
-push -7181
-push -8583
-push 8770
-pop
-push 596
-push 8336
-min
-push -3259
-push -3301
-min
-push -6592
-push -5864
-min
-push 8745
-pop
-pop
-pop
-push -7787
-pop
-pop
-min
-push -2143
-pop
-push 5457
-pop
+push 102041685
+push -1130
+pop
+push -2133
+min
+push 4713
+push -4408
+push 1016
+push -9408
 push 6317
-pop
-push -2182
-min
-min
-push 8549
-min
-min
-pop
-pop
-push -6927
-min
-push -9970
-push -8405
-push -2805
-min
-push 8225
-pop
-min
-push -4973
-push 5690
-min
-push -6836
-push 7337
-push 6781
-push 6705
-min
-min
-min
-push -9027
-pop
-min
-pop
-pop
-pop
-min
-push -8223
-pop
-pop
-push -9750
-pop
-push -3861
-min
-min
-push -5998
-pop
-pop
-pop
-min
-pop
-push 7028
-push -6919
-push -2171
-min
-min
-push 2045
-push 132
-min
-push 9871
-pop
-push -3708
-push -7543
-push 9620
-push 2627
-push 3349
-min
-pop
-push -7385
-min
-min
-pop
-push -5576
-min
-push -8204
-push -387
-push -5605
-push -153
-min
-push 2526
-push 4512
-push 5509
-min
-min
-min
-min
-push -1817
-push 7623
-push -2438
-pop
-push 771
-push -2176
-min
-min
-pop
-push 278
-push 1041
-push 7605
-push 5008
-push 7397
-push 7642
-push 3353
-min
-pop
-min
-pop
-pop
-push -9554
-pop
-push -6123
-min
-push 4352
-pop
-push -684
-min
-push -1575
-min
-push -3145
-pop
-pop
-pop
-pop
-push -7726
-pop
-pop
-push -7905
-pop
-pop
-push -7560
-push -6302
-pop
-pop
-pop
-min
-min
-push -6721
-push 2936
-push -4324
-push -6893
-min
-push 573
-min
-push -2587
-push -3156
-min
-pop
-push -9679
-min
-push -7068
-push 9234
-push -1381
-push -5293
-push -8125
-push -7086
-pop
-push -7877
-push -1208
-min
-push 1644
-push -4223
-push -1755
-push -4553
-pop
-push -1864
-min
-push 2477
-min
-push -3646
-min
-min
-min
-push 5459
-push -9753
-push 2367
-min
-push -9037
-push 5972
-push 5071
-pop
-push 3260
-push 5712
-min
-min
-push -8011
-push -7775
-push 4546
-push 1093
-pop
-push -2713
-push -2927
-pop
-min
-min
-min
-push 4151
-pop
-push -4409
-pop
-push -6675
-push -1307
-push 5103
+push 4653
 min
 push 4844
-pop
-push -805
-pop
-push -6078
-pop
-push -1569
-push -9644
-pop
+push 9744
 min
-min
-pop
-pop
-push -2330
-min
-pop
-push 1943
-push 551
-pop
-min
-push -4046
-pop
-push 5023
-min
-push -2891
-min
-push -5397
-min
-push 289
-pop
-min
-push -4588
-push 5866
-push 5632
-push 6125
-pop
-push -2910
-push 5415
-push 4961
-push 544
-push -4184
-push -9248
-pop
-min
-push -9995
-push -1551
-pop
-push 7952
-pop
-push -2122
-pop
-push 3632
-push -5509
-min
-push 525
-min
-push -2323
-push -7372
-pop
-push 3399
-push 8683
-pop
-min
-min
-push 3361
-push 4273
-min
-push -9427
-min
-push -4260
-min
-push 7346
-push -161
-min
-pop
-pop
-push -2013
-push 7380
-pop
-min
-min
-min
-push -7509
-pop
-push 2517
-push -1623
-pop
-push 7165
-push -7595
-pop
-push 5456
-push 751
-min
-push 5576
-push -4094
-push 625
-min
-push 4111
-push -3213
-pop
-push -5612
-min
-push 1785
-push 6198
-min
-push -2707
-pop
-min
-push 6707
-push 3308
-pop
-pop
-push 4880
-min
-pop
-push 4326
-push 5784
-pop
-pop
-min
-push -6162
-min
-min
-min
-pop
-pop
-pop
-min
-push -142
-pop
-push -7879
-pop
-min
-min
-pop
-push -9509
-pop
-push 8371
-push -7705
-min
-min
-push -1844
-push -2465
-push -2255
-push -6257
-push -7101
-min
-push 988
-push 1433
-push 3676
-pop
-min
-push -7250
-push -1299
-push -8286
-pop
-push 769
-push 6115
-push 9830
-min
-pop
-push -4957
-min
-push -329
-pop
-push -7636
-min
-push 9209
-push 4816
-min
-min
-push -6943
-min
-push 4269
-push -3685
-min
-push 4985
-push -1529
-pop
-pop
-push -8130
-push -9230
-push -471
-push 4884
-pop
-min
-push 195
-min
-min
-push -7968
-push 1104
-min
-pop
-min
-min
-push 336
-pop
-push 9962
-push -384
-push 6834
-push -4257
-min
-min
-push -3522
-push 6606
-pop
-min
-pop
-push 183
-min
-push -7705
-pop
-push -7815
-push 6828
-push 428
-min
-min
-push 2178
-pop
-min
-pop
-push -8328
-push 4933
-push -872
-push 8269
-push 5265
-pop
-push -7755
-min
-pop
-push 7032
-push 2906
-pop
-pop
-pop
-push -5575
-pop
-pop
-push 7427
-pop
-push -2147
-push 3952
-pop
-push -2044
-push 8085
-push -1495
-min
-min
-pop
-push -2579
-min
-pop
-push 5244
-push -3386
-pop
-push -3655
-min
-push 6811
-push -1877
-push 6804
-push -5134
-min
-pop
-push 1193
-pop
-pop
-push -9997
-min
-pop
-push -1667
-pop
-min
-min
-push 413
-min
-push 1987
-push 1563
-push -696
-push -2557
-push 3453
-min
-min
-pop
-min
-min
-pop
-push -4383
-min
-min
-push 679
-push 63
-push 7665
-pop
-pop
-push -4343
-min
-min
-push 7779
-pop
-push 7949
-min
-min
-push 5131
-min
-min
-push 1155
-push -7903
-push 719
-min
-min
-push 2125
-push -7783
-push -8279
-push 5141
-pop
-push 5618
-min
-push 8897
-push 1303
-pop
-push 1543
-pop
-push 9250
-min
-min
-push 4618
-push -2559
-push 1873
-pop
-min
-pop
-min
-pop
-pop
-push 8652
-push -5708
-push -6975
-push -465
-min
-min
-push -2715
-min
-pop
-push 2016
-min
-min
-push 2471
-pop
-push 3658
-push -112
-min
-pop
-min
-push 6394
-push -5306
-pop
-push 8386
-min
-push -9425
-min
-pop
-min
-min
-push -8184
-push -9233
-min
-min
-pop
-pop
-push 5152
-min
-pop
-push 4361
-min
-push 9730
-pop
-pop
-push -2908
-pop
-push -6974
-min
-min
-min
-push -2233
-pop
-push -4251
-push -4270
-min
-push 9186
-pop
-push 5150
-pop
-pop
-push 3907
-min
-push -9944
-push -7171
-min
-min
-pop
-push 483
-push -2908
-min
-push -1968
-min
-push 3439
-push 4286
-push -4694
-pop
-push -5329
-push 347
-push -297
-push 5719
-min
-min
-pop
-push -921
-push -3514
-push 6678
-push -4456
-push 1527
-pop
-min
-push 1602
-pop
-push 2842
-pop
-push 8762
-pop
-push 5623
-push 3161
-min
-pop
-push -9872
-min
-push 1988
-pop
-push 702
-pop
-pop
-push -4875
-pop
-push -4023
-push -5545
-min
-min
-push 591
-min
-push -1000
-push -9351
-push 7431
-min
-push 5627
-push -1659
-push 9960
-pop
-min
-push 2704
-push 7660
-push 891
-push 6221
-push 2362
-push -3671
-push -5394
-push -2530
-push 4307
-push -6491
-min
-pop
-min
-push -5132
-push -3678
-push 6281
-min
-push -6948
-pop
-pop
-push -5861
-min
-push -8167
-push -8722
-push -4480
-push -4691
-push -3530
-pop
-pop
-min
-push 4236
-push 3402
-push -2377
-push -9199
-min
-pop
-push -4106
-min
-min
-pop
-pop
-push -8901
-min
-pop
-min
-push 4384
-min
-pop
-push 2973
-pop
-push -8424
-min
-pop
-push -4265
-pop
-push -9850
-pop
-min
-pop
-min
-min
-push -3806
-pop
-pop
-push 5714
-min
-min
-pop
-push 2340
-push -3088
-min
-min
-min
-min
-pop
-push 8345
-push 1036
-push 7892
-push -986
-min
-min
-push -8479
-push -7293
-pop
-min
-pop
-push -9857
-push -5623
-push -936
-min
-pop
-push -1592
-push 4709
-pop
-push 6182
-min
-push -7869
-pop
-push 2140
-push 6643
-min
-min
-push 8735
-pop
-pop
-push 410
-push 5491
-min
-push -5253
-min
-push 9723
-min
-pop
-pop
-push 2337
-min
-push 6593
-push 5660
-push -7320
-min
-min
-push 5222
-pop
-min
-push -465
-push 9947
-push -5524
-pop
-min
-pop
-min
-push -4619
-push -2689
-push -2666
-push -8004
-push -107
-min
-min
-pop
-pop
-min
-push -6778
-push 5389
-min
-pop
-pop
-push 5182
-push 7367
-min
-min
-push -6077
-pop
-push -4504
-min
-min
-push -1224
-pop
-push 6301
-min
-pop
-push -6876
-push -6323
-min
-push 9080
-push 821
-push 7939
-push -9061
-push 5017
-push -687
-push 2106
-pop
-min
-pop
-push -3519
-pop
-min
-pop
-push 9818
-push -397
-min
-push 9220
-push -9678
-push -7677
-push 6628
-pop
-min
-push -6384
-pop
-min
-min
-pop
-pop
-push -8387
-min
-push -809
-push 8627
-pop
-pop
-push 9316
-pop
-push 8779
-push -4127
-min
-push -3101
-min
-push 6893
-min
-pop
-push -9119
-push 3908
-push -1140
-pop
-push -9277
-min
-min
-min
-pop
-pop
-push 1975
-pop
-push 2126
-push -5358
-push -5031
-push 9285
-min
-push 134
-pop
-pop
-pop
-push 7812
-min
-pop
-push -5397
-push -9812
-push 1711
-push -6967
-min
-pop
-push 5609
-min
-push -8397
-push 6485
-push -8768
-pop
-push -7723
-push 867
-min
-push -7417
-push 109
-push 4644
-push -4931
-push 4154
-push -6522
-pop
-push -4562
-pop
-push -4870
-min
-min
-push -8702
-push -6643
-pop
-pop
-push 3252
-push -3136
-push 4872
-push 5305
-push -2702
-pop
-push 3367
-push -574
-min
-push -1277
-pop
-push -8759
-push 4113
-push -7221
-push 7793
-push -1378
-min
-push 6459
-pop
-push -6750
-pop
-push 4676
-push 9310
-min
-push -5370
-push 4330
-push -9176
-pop
-pop
-min
-push -7546
-push 552
-push -2759
-pop
-pop
-push 2016
-push -926
-push 4345
-push -9883
-push 7822
-pop
-min
-pop
-push -1459
-pop
-push 2471
-push -2759
-push -8614
-min
-push 28
-min
-push 8318
-min
-pop
-min
-pop
-min
-pop
-push 6998
-push 1055
-push 1623
-pop
-pop
-push -910
-pop
-push -9267
-push 9588
-push 7426
-push -6104
-min
-pop
-min
-pop
-push 6738
-pop
-pop
-push -8957
-min
-push -3024
-pop
-min
-pop
-push -7176
-min
-pop
-push -2339
-min
-push -1618
-pop
-pop
-push -8006
-push 3422
-push 9934
-pop
-pop
-min
-min
-push 1040
-push -3905
-push 2100
-push 5964
-push -5703
-min
-min
-min
-push 3802
-push -4957
-min
-push -4830
-push -8013
-min
-min
-push -4330
-min
-push -3699
-push 2276
-pop
-push -1100
-push 3024
-min
-min
-min
-push -3911
-push -9637
-pop
-push 520
-push -8851
-pop
-push -9333
-pop
-pop
-push -6779
-push -2113
-push 9201
-min
-min
-push 8731
-push 9724
-push 5080
-push -3027
-push 3646
-min
-push -2521
-push 3088
-push 3840
-push 9242
-push -8757
-pop
-pop
-push 5380
-min
-push -9554
-push 2462
-push 9628
-pop
-min
-min
-pop
-push -6573
-min
-min
-pop
-min
-min
-push -3037
-pop
-push -7019
-push -9843
-push 6639
-push 1398
-pop
-min
-push 6731
-pop
-push -490
-min
-push 2698
-push 992
-pop
-pop
-push -7233
-pop
-pop
-min
-push 7432
-pop
-push -6267
-push 3677
-push 1824
-push -9880
-push -3522
-pop
-push 3300
-push -4354
-min
-push 2286
-min
-push 2341
-push 510
-pop
-pop
-push 5477
-min
-pop
-push -4283
-pop
-push 6441
-push -4376
-pop
-min
-push 7504
-push 5839
-pop
-push -1031
-push -3410
-pop
-pop
-min
-pop
-push 4500
-pop
-push -5863
-min
-push 4695
-pop
-push -8054
-pop
-push -8913
-pop
-pop
-pop
-push -7700
-push 7062
-push -2471
-push 4874
-pop
-min
-push 1102
-pop
-push 2213
-push -7636
-push -6042
-push -413
-pop
-push -7137
-min
-min
-push -795
-pop
-push -8070
-pop
-push -7003
-min
-pop
-push 9682
-min
-push 7786
-push 4940
-min
-min
-push -1129
-pop
-min
-push 14
-push -2658
-push 4411
-min
-push 6706
-push 5883
-push 1696
-push -4759
-push 3305
-push -4951
-push -3953
-push 6607
-push -3517
-pop
-push 8713
-min
-push -958
-push -6029
-push 2349
-pop
-min
-push -9938
-min
-push -5484
-pop
-pop
-pop
-push -4432
-push -6867
-min
-pop
-min
-push 4312
-push -6700
-push -4354
-pop
-push -2753
-pop
-push -905
-push -4005
-pop
-min
-push 9214
-pop
-push 6505
-push -6752
-push -3472
-push 8676
-push 4265
-push 40
-pop
-pop
-min
-push 1362
-push 5726
-min
-min
-push 60
-push 8044
-min
-min
-push 8761
-min
-push -1861
-push -1623
-push -7173
-push -4024
-push -166
-min
-push -2049
-min
-pop
-push -2678
-min
-push -6457
-push 6066
-min
-min
-push -8799
-push 2721
-push 7481
-push 239
-push 6781
-pop
-pop
-pop
-pop
-min
-push 3314
-min
-min
-push -8391
-pop
-push 8835
-min
-min
-pop
-push 2089
-min
-push -9709
-push 5998
-pop
-min
-push -5709
-min
-push -3297
-push 2880
-pop
-pop
-push 4471
-pop
-pop
-push -7776
-push -7412
-push -324
-push 7886
-pop
-push -6996
-pop
-push -203
-push 2081
-pop
-pop
-pop
-pop
-min
-push 5203
-push 4546
-push 4264
-min
-push -3451
-push 2409
-push 8224
-push -6411
-pop
-pop
-push -3348
-push 2771
-min
-push -4999
-pop
-push -5129
-min
-min
-push 8377
-push -7322
-push 4560
-pop
-min
-min
-push -7934
-push -6423
-push 6584
-pop
-push 2303
-push 5511
-push -9113
-push -2711
-pop
-min
-pop
-pop
-push -510
-min
-push -1747
-pop
-push -8463
-pop
-min
-pop
-pop
-push -8087
-min
-push -7903
-pop
-push -897
-pop
-push 8822
-push -772
-push 660
-push -995
-pop
-pop
-push 6920
-push -2501
-push 374
-pop
-pop
-pop
-push 3508
-min
-pop
-pop
-pop
-push 4228
-min
-push -3316
-push 7944
-pop
-min
-pop
-push -4251
-push -3644
-push -4299
-pop
-push -6577
-push 7323
-pop
-push -3738
-min
-push 3920
-push 8407
-pop
-pop
-push 8662
-push 2966
-push -5385
-min
-min
-min
-push -7327
-push -7507
-pop
-min
-min
-min
-push 5047
-push 239
-pop
-min
-min
-push 7887
-pop
-push -4899
-min
-pop
-push -6643
-pop
-push 8051
-push 783
-min
-push -7309
-push 2937
-min
-min
-push 5281
-push 2293
-min
-push -2515
-push -2120
-push -6739
-push 3746
-pop
-pop
-push -605
-push -8084
-push -8957
-min
-push 9361
-push 9222
-min
-pop
-pop
-min
-push 7687
-push 1328
-push -3732
-push 8779
-min
-pop
-push 4211
-min
-min
-pop
-push 6414
-push -6654
-push -1671
-pop
-min
-pop
-pop
-min
-min
-push 5131
-push 8567
-push -6403
-pop
-push -6286
-push -5817
-push -3149
-push 955
-push 921
-min
-push -8476
-pop
-push -8104
-push -7510
-push -8989
-push 5753
-pop
-pop
-push -2399
-min
-min
-pop
-push -12
-pop
-push -8124
-pop
-pop
-push 9884
-min
-push -2742
-push -9606
-push -8183
-min
-min
-push 6156
-min
-min
-pop
-pop
-push 2567
-pop
-push -7855
-push 7268
-push 6121
-push -6652
-push 4163
-min
-pop
-push 9632
-push -34
-push 3804
-pop
-push -9909
-min
-min
-push 8906
-push -6609
-push 9770
-pop
-push 7793
-push 8570
-push 8547
-min
-pop
-push 8096
-pop
-pop
-push 5663
-push 7478
-push -514
-min
-push 498
-pop
-pop
-min
-push -4603
-min
-push 2491
-min
-pop
-pop
-min
-min
-pop
-push -6691
-push 6909
-min
-min
-push 4690
-push 8301
-min
-push 2146
-push -1129
-min
-push -5997
-push -9969
-push 7950
-pop
-pop
-push -7670
-push -5616
-min
-pop
-push -6009
-min
-push -5309
-push -6044
-push -4960
-min
-push -9968
-push -1537
-push -4039
-min
-pop
-min
-min
-push -5761
-min
-push 2864
-pop
-min
-pop
-push -1755
-pop
-push 2189
-min
-push -9334
-pop
-push 35
-min
-push -6784
-pop
-min
-pop
-min
-pop
-push -6957
-push -4107
-push -7595
-min
-push 3147
-push -1912
-push -8274
-min
-push 4732
-push 3005
-push -2069
-pop
-push 1364
-min
-pop
-pop
-push 2617
-push 3716
-push -6158
-push 661
-push -3853
-min
-pop
-push 2446
-pop
-push -6112
-push 8573
-push 4011
-push -1526
-push -2410
-pop
-min
-push 4170
-push -9800
-push 2529
-min
-min
-push -5953
-pop
-pop
-push 2857
-pop
-push 6874
-push 632
-push 5339
-push 9317
-push -5448
-push -1679
-pop
-min
-push -9181
-push 7571
-min
-push -3000
-push -9339
-push 3471
-pop
-pop
-pop
-push -2749
-push -3355
-push 8890
-pop
-pop
-push 4199
-push -6480
-push 109
-pop
-pop
-push 3553
-pop
-pop
-pop
-push 9365
-pop
-min
-push 2632
-push 6173
-pop
-push 6370
-pop
-push -8241
-min
-push -235
-min
-min
-push -213
-push 7613
-push -7485
-push -7831
-push -3213
-pop
-push 7288
-min
-push -7807
-push 639
-pop
-push -8564
-push 646
-push 3206
-pop
-push 4604
-min
-push 5326
-push 4853
-min
-min
-min
-push 2868
-min
-push -50
-min
-pop
-pop
-pop
-push 959
-push 450
-push 4569
-pop
-push 2182
-push -2388
-pop
-push -3170
-pop
-push 5652
-pop
-min
-min
-push -9674
-pop
-min
-pop
-pop
-pop
-pop
-push 4263
-min
-pop
-min
-push -8801
-push -2853
-push -9982
-pop
-push -5513
-pop
-push -3250
-push 6113
-pop
-pop
-push 182
-push -9265
-push 1418
-min
-push -5192
-push -648
-push 9298
-push -6841
-push 6875
-push 4909
-min
-push 8387
-push -9570
-push -2483
-push -3497
-min
-push 1213
-push 123
-push 6806
-min
-push -3050
-push 2033
-push 6651
-push -1806
-push 4620
-push 1996
-pop
-min
-pop
-push -1409
-pop
-push 799
-min
-push -1546
-pop
-push -1883
-min
-push 7152
-push 7550
-pop
-push 6329
-push -8106
-push -2443
-push 5603
-push 1261
-push -1017
-push 5905
-push 7309
-min
-min
-pop
-pop
-push 2321
-push -2875
-pop
-push -7412
-min
-push 3041
-push 1267
-push 6102
-min
-push 7884
-pop
-min
-pop
-push -2654
-pop
-push -5098
-push 8307
-pop
-push -7439
-push 7721
-push 2597
-min
-push -1147
-min
-push 7862
-min
-push -4181
-push 1280
-pop
-push -7919
-min
-push -8564
-pop
-push 5998
-push 9497
-pop
-push -9043
-push 8533
-push -8653
-push 5116
-min
-pop
-push -5200
-push 9104
-push 5948
-push -9893
-push -8132
-pop
-min
-push 9152
-min
-pop
-push -5543
-push 6097
-push 6784
-push -5693
-pop
-min
-push -7215
-push 5065
-min
-push -6791
-min
-pop
-pop
-min
-push -9457
-push -2420
-push -5938
-push -4060
-push 5648
-push -3088
-min
-push -3248
-push 9507
-push 5408
-push 1274
-pop
-push 948
-min
-push -3114
-push -6157
-pop
-pop
-pop
-min
-pop
-pop
-min
-pop
-pop
-pop
-push 3797
-pop
-push 3954
-pop
-push -2131
-pop
-push 2816
-push -1440
-push 9959
-push -9446
-push -6263
-push 4709
-push -6071
-push -2163
-pop
-push -8317
-min
-push 5244
-pop
-min
-min
-push -2101
-push 5389
-push -6176
-push 1974
-push 9455
-min
-pop
-min
-min
-min
-push -2931
-push 4584
-pop
-push -5729
-push 9286
-push 3399
-push -6011
-pop
-push -2878
-pop
-push 4404
-pop
-min
-pop
-pop
-min
-pop
-push 9859
-push -1795
-push -4260
-pop
-push -8889
-push 552
-pop
-push 30
-pop
-push 6884
-push 9198
-pop
-push -4888
-push 4373
-push 9927
-push -3697
-push -2998
-pop
-push -8
-push 5567
-min
-push 1963
-min
-push -1787
-push 7214
-push -3222
-push -1102
-min
-push 1782
-min
-min
-pop
-pop
-push 1018
-min
-min
-push 4192
-push -1484
-push -6426
-min
-pop
-push -1855
-min
-min
-min
-pop
-pop
-push 8541
-pop
-push -8542
-push 8557
-push 7311
-push 9193
-min
-push 6016
-min
-min
-push -8494
-min
-push -6158
-push 1679
-min
-pop
-pop
-pop
-min
-min
-pop
-pop
-push -1018
-push -7158
-push -8579
-push 2512
-push -3883
-pop
-push -1182
-push -4607
-min
-min
-pop
-push 8917
-min
-push -4296
-push 2051
-pop
-push 8140
-min
-push 9012
-push -8626
-push -7178
-push 419
-min
-push -8034
-min
-push -355
-min
-min
-min
-pop
-push 3387
-pop
-pop
-push -4244
-push -4603
-push -4090
-push 2619
-push 618
-pop
-push -7122
-pop
-pop
-push -6898
-min
-pop
-min
-pop
-push -1632
-pop
-push 758
-push 3352
-push -6793
-push 3811
-min
-min
-push -5234
-pop
-push -5905
-push 1249
-pop
-min
-push -8568
-push 524
-pop
-push 307
-min
-push 7387
-push 1668
-min
-pop
-push -1030
-push -7696
-min
-push -7225
-pop
-pop
-push -8682
-min
-pop
-pop
-pop
-push 8261
-pop
-push -1835
-push -5454
-min
-push -9962
-min
-push -9652
-pop
-min
-min
-push -5112
-push 7284
-min
-min
-pop
-min
-min
-push -2396
-pop
-push 5950
-min
-push 4292
-min
-pop
-push 8439
-pop
-pop
-push -9764
-pop
-min
-pop
-pop
-pop
-push 5665
-pop
-min
-push -9099
-pop
-push -5965
-push -7102
-pop
-push -1445
-pop
-pop
 push 7663
-min
-pop
-push 105
-pop
-pop
-push -2879
-min
-push -5948
-pop
-pop
-pop
-min
-pop
-push -2183
-push -2732
-push 3150
-push -8149
-push 3714
-push 8384
-push -175
-min
-pop
-pop
-push 4887
-push -630
-push -6805
-push 574
-push 6610
-min
-min
-min
-push -4242
-push 2098
-pop
-min
-push -9796
-pop
-min
-push -6320
-min
-min
-push 789
-min
-push -9242
-pop
-min
-push 7790
-min
-push -2800
-min
-push 2230
-push 3405
-pop
-min
-push -9163
-push 7476
-push 8371
-pop
-push 8211
-min
-min
-min
-push -9398
-push -9197
-min
-push 2032
-push -8076
-push 7337
-pop
-push 1085
-push -1652
-push -5296
-min
-pop
-min
-min
-push -2264
-min
-min
-pop
-push 6991
-push 5541
-pop
-min
-push 8314
-pop
-min
-push -9194
-pop
-min
-push 4397
-push 3378
-push 9378
-push -3691
-push -6973
-min
-pop
-push 4512
-min
-min
-min
-push -9830
-min
-push 1944
-push -8026
-push -2230
-push -6531
-min
-push -7542
-pop
-push -2457
-push 4391
-pop
-push 4249
-push 5570
-min
-min
-push -4839
-push 4678
-push -6673
-pop
-push 8386
-min
-push -2122
-pop
-push -5796
-push 3508
-push 5483
-push -5517
-pop
-push -3903
-min
-push -6880
-min
-min
-pop
-push -2702
-pop
-min
-push 4606
-pop
-min
-push 6206
-push -5313
-push 1322
-min
-push -7672
-push 5613
-push 5148
-pop
-min
-pop
-push -7663
-pop
-pop
-push 7235
-min
-push 1275
-push -3137
-push -3686
-pop
-push -9869
-min
-min
-pop
-min
-push -201
-push -6427
-push 2797
-min
-min
-pop
-push -9458
-min
-pop
-pop
-push -8845
-push 5217
-push -1248
-min
-min
-push -582
-push 1432
-push -7622
-min
-min
-push 3680
-min
-min
-push -7010
-min
-push -9562
-push 7411
-min
-pop
-push -2739
-push 647
-pop
-pop
-pop
-pop
-min
-pop
-push 7349
-min
-min
-min
-push -2371
-push 636
-min
-push -8024
-push -5803
-pop
-min
-push -38
-pop
-min
-push 3547
-push 4760
-pop
-min
-push 1102
-pop
-pop
-push 8579
-push -7010
-push 201
-pop
-push -7132
-pop
-pop
-push -5899
-min
-pop
-push 8501
-push -2166
-push -5132
-pop
-push 4983
-min
-push -1344
-min
-push -96
-push -2548
-push 8920
-pop
-pop
-min
-pop
-pop
-pop
-pop
-pop
-push -2717
-pop
-pop
-min
-push -4747
-push -1516
-push -3276
-push -1481
-pop
-min
-push -1375
-push 619
-push 6555
-min
-pop
-push -9908
-pop
-push 5458
-push -3272
-min
-push -5552
-push 6418
-push -6156
-push -3964
-pop
-pop
-pop
-pop
-push -7745
-pop
-push 8806
-min
-min
-push -6215
-push 1346
-push 8467
-min
-min
-min
-push -3536
-push 8814
-push 3645
-push 2508
-push 3917
-min
-push -5544
-min
-push -5345
-pop
-min
-min
-push 7520
-min
-push -3943
-push -7477
-push 462
-pop
-push -2823
-push 7358
-push -6922
-pop
-min
-min
-push 2121
-push 9308
-push 1143
-push 2962
-pop
-pop
-min
-pop
-push 7650
-min
-min
-min
-push -198
-min
-push 8628
-push -2423
-push 5380
-push -7639
-push 3988
-push -1207
-pop
-min
-min
-min
-push 6237
-pop
-push 6302
-push -9152
-pop
-push 101
-push 6037
-push -7688
-min
-push 1407
-push -922
-pop
-push -5624
-push 8330
-push 2015
-push 1526
-min
-push 3504
-push -9829
-push -3245
-min
-push 840
-push 8488
-push 8860
-pop
-push 9422
-pop
-min
-push -8822
-pop
-push 9074
-pop
-min
-push 3647
-pop
-push 6539
-push -970
-pop
-push 5875
-push 5955
-pop
-pop
-min
-push -7538
-min
-pop
-pop
-push -7679
-push -6708
-push -2648
-push 5661
-push -5063
-min
-push -4626
-pop
-push 6297
-min
-push 5738
-push -9801
-push -1368
-pop
-pop
-push 9971
-push -6518
-min
-pop
-push -4604
-min
-pop
-pop
-min
-min
-push -9689
-push 7612
-push -651
-min
-min
-min
-min
-push 2733
-push -4884
-push -6284
-push 6585
-min
-push 4772
-push 289
-push 6960
-push -4052
-push -842
-min
-push 5831
-push -7279
-push -4749
-push -6576
-push -8438
-push -7506
-min
-min
-pop
-push -8878
-min
-push 6663
-push 9000
-pop
-min
-push 734
-pop
-push -6523
-push -2288
-push 8221
-min
-min
-min
-push 5489
-min
-push 6022
-push -2926
-pop
-push -5606
-pop
-min
-push -9680
-push -4249
-push -1343
-push -6352
-push 1020
-min
-pop
-pop
-push 9877
-push 3806
-min
-pop
-push -2706
-push -8375
-push -6500
-push 2409
-pop
-push -8936
-pop
-push 8529
-push -8105
-push 4238
-push 2481
-min
-pop
-push 9072
-min
-pop
-push -5073
-push 6633
-push 7489
-pop
-min
-push -6963
-push -1612
-push -9047
-pop
-push 6369
-push 796
-push -136
-min
-min
-push -7667
-pop
-pop
-push -174
-push 4464
-push -233
-push 1960
-push -7078
-pop
-pop
-push -2886
-pop
-min
-push 8768
-push 5887
-pop
-min
-push 6959
-push -8963
-push 5981
-push 541
-push -3520
-push -9363
-pop
-push -1816
-min
-push -8996
-push 2483
-pop
-pop
-pop
-push 4801
-pop
-push -5192
-push -5923
-pop
-push -4610
-push -7131
-push 3503
-push -5286
-push 9015
-pop
-push -7916
-min
-min
-min
-push -6554
-pop
-push 877
-min
-min
-pop
-min
-min
-push -5333
-min
-push 9063
-pop
-min
-push -7337
-push -4324
-min
-min
-pop
-push 7709
-push -198
-pop
-push -971
-min
-push 7667
-push -4828
-push 1907
-pop
-push -1105
-push -8055
-push 15
-push -6889
-push 509
-push 4039
-push -3185
-pop
-push 5431
-push 154
-push -6239
-pop
-pop
-pop
-push 2583
-min
-pop
-pop
-push -1593
-min
-min
-pop
-push -2065
-push -6270
-pop
-pop
-pop
-push 7777
-min
-min
-push -9625
-push 1848
-pop
-min
-pop
-push 4267
-pop
-min
-push 1726
-push -5208
-pop
-push -1523
-min
-min
-push -9259
-min
-min
-min
-push 6857
-push -6761
-push -7558
-pop
-push 5192
-min
-push -950
-min
-min
-pop
-pop
-push -3008
-push 3934
-push 2114
-pop
-min
-min
-push -9715
-min
-pop
-pop
-pop
-push -3826
-min
-push 5490
-min
-push 8897
-pop
-push 8388
-pop
-pop
-push 2117
-min
-min
-min
-pop
-pop
-min
-min
-pop
-pop
-push 1087
-push 5773
-min
-min
-push 7637
-push -7980
-push -7470
-pop
-push 2722
-push -7734
-pop
-pop
-push 5078
-min
-pop
-pop
-pop
-min
-push 7353
-pop
-min
-push -8065
-push -5494
-min
-pop
-min
-pop
-min
-pop
-push 5172
-push 3706
-push 7063
-min
-push 6828
-push -5657
-min
-min
-push 1379
-push 1938
-push -166
-min
-push 7581
-pop
-push 6117
-push 821
-push 4961
-pop
-push 4060
-push -308
-push -5193
-push -3991
-min
-min
-push -2334
-min
-min
-push 8953
-min
-push -7601
-pop
-push 9916
-min
-pop
-pop
-min
-push 2237
-push -7569
-push -7952
-min
-push 2190
-min
-min
-push -5787
-push 6690
-push 2277
-min
-min
-min
-min
-push -5753
-push 2280
-min
-pop
-pop
-push 3920
-pop
-pop
-push -3369
-push 4045
-pop
-min
-push 8899
-pop
-push -7565
-push -4891
-pop
-push -7379
-push 7137
-min
-pop
-push 6793
-push -8409
-push -5468
-push -7309
-min
-pop
-push 6852
-push 2817
-pop
-push 6560
-pop
-push 8992
-min
-push -3871
-min
-pop
-min
-min
-push -3439
-pop
-push -4669
-min
-pop
-push -4621
-push -6310
-min
-pop
-pop
-push 6017
-min
-min
-push 5595
-push -6002
-push -7539
-pop
-push -8605
-pop
-push 5780
-pop
-pop
-min
-push -8567
-push 6398
-min
-min
-pop
-push -7958
-min
-min
-push -9493
-pop
-min
-min
-push 2949
-push 4163
-pop
-pop
-min
-push -9562
-push 9832
-push -5821
-push 9331
-push -5609
-push 3447
-min
-push 1799
-min
-pop
-pop
-push 3494
-push -6346
-min
-push -6931
-pop
-push -6801
-pop
-pop
-min
-pop
-pop
-push 5299
-min
-push 5378
-push 995
-pop
-min
-push 3596
-push 6310
-push 3750
-push 5827
-push 5415
-push 6165
-min
-push 1418
-push 7883
-push -4561
-push -7905
-push 1667
-push -7039
-pop
-push -1100
-min
-push 39
-push 4567
-pop
-min
-push 7038
-push 9624
-push 7974
-push 8023
-pop
-pop
-min
-pop
-push -3922
-push -5063
-push 3661
-push 5315
-min
-pop
-min
-push 7304
-push 2292
-push -7537
-pop
-pop
-push -4724
-push 2017
-min
-pop
-min
-push -7592
-push -8145
-push -1356
-push -5940
-push 283
-push 5438
-push 4536
-pop
-push 6749
-min
-push -7874
-min
-pop
-pop
-push 517
-push -3576
-push -9207
-push 2088
-pop
-min
-push -621
-pop
-pop
-push 3305
-pop
-min
-push -2631
-push -9477
-push 7871
-push -7301
-push 5629
-pop
-pop
-min
-min
-push 9309
-pop
-push -4709
-push 1913
-pop
-push -1190
-push -9715
-min
-pop
-min
-pop
-min
-push -519
-pop
-pop
-push -4425
-min
-min
-push -6359
-min
-min
-push -1625
-push 7694
-pop
-push 612
-pop
-pop
-pop
-push 6344
-pop
-pop
-min
-push -4814
-min
-pop
-pop
-pop
-pop
-pop
-push 4538
-push 4315
-push 5318
-push -647
-push -5085
-push 9545
-min
-min
-push 4248
-push 4757
-pop
-min
-push -9649
-push -9844
-pop
-push -7442
-min
-push -3716
-min
-pop
-min
-min
-pop
-push -7199
-pop
-pop
-push -5816
-min
-min
-push -4192
-push -2112
-min
-push 8247
-push 4740
-pop
-push -5782
-push 336
-min
-pop
-push 7561
-push 9740
-push 156
-pop
-min
-min
-min
-min
-push 9300
-pop
-min
-push 9598
-push 1677
-pop
-push 5675
-min
-pop
-min
-push -5696
-pop
-pop
-min
-push -995
-min
-pop
-pop
-push -2113
-push 1805
-push 7555
-min
-min
-push -7821
-min
-push -9499
-pop
-min
-pop
-min
-min
-pop
-min
-push -6620
-min
-min
-pop
-pop
-push -2243
-pop
-push 3140
-push -8475
-push 1944
-push -8466
-pop
-push -5216
-min
-push 5879
-push 5616
-min
-push -4354
-push 6874
-push 9533
-push 8076
-pop
-push 6917
-min
-push 2825
-pop
-min
-pop
-push 6655
-pop
-pop
-push 6692
-min
-push -9773
-pop
-min
-pop
-push -1511
-push -619
-push 6094
-min
-push -1972
-pop
-push 6400
-min
-push -417
-min
-push -6401
-min
-push -5270
-push 9673
-push 1477
-push 3574
-min
-min
-min
-push 2099
-push -8155
-push 1149
-min
-pop
-push 3469
-push 427
-pop
-push -9218
-min
-push -372
-min
-push 3274
-push -9338
-pop
-push -718
-min
-pop
-pop
-pop
-pop
-min
-push -4834
-push -2095
-push 8068
-pop
-push -4296
-push -7131
-push -7804
-push -5396
-push -109
-push -9946
-pop
-min
-push -8620
-push 8025
-pop
-pop
-min
-push -849
-pop
-min
-pop
-push -5881
-pop
-push 5285
-pop
-push 7643
-pop
-pop
-push -8595
-push 1857
-pop
-push 8519
-push 7007
-push 3670
-min
-pop
-pop
-min
-push -8924
-push 6261
-push 982
-min
-push 220
-min
-push 4956
-push 6835
-push 6900
-push -6773
-min
-push -4497
-min
-pop
-push -6965
-push -6295
-push -4012
-push -35
-pop
-min
-pop
-min
-push -5255
-pop
-pop
-push -7015
-push 9627
-push 5952
-min
-push 3130
-min
-push -8182
-push 386
-pop
-push 3727
-pop
-push -7473
-min
-pop
-min
-pop
-min
-pop
-pop
-min
-push 3725
-push 1490
-min
-pop
-min
-push -9996
-push -8005
-push -5669
-min
-push -179
-pop
-push -2146
-push -6381
-push -3660
-push -6978
-pop
-pop
-min
-min
-pop
-push 9313
-pop
-min
-min
-push 7680
-pop
-min
-push -9192
-pop
-push 4308
-push 8100
-push 8487
-push 3784
-push -6543
-push 6578
-pop
-push 3017
-pop
-push -3459
-push -2432
-push -3691
-min
-push -6108
-push -6996
-push 1484
-min
-pop
-min
-min
-push -9065
-push 719
-min
-push -7270
-push 2990
-pop
-pop
-push 8607
-push -2912
-push 935
-min
-pop
-push 3706
-min
-pop
-push 8679
-push -4312
-min
-push 8012
-min
-pop
-min
-min
-pop
-push -2014
-push 214
-push -8600
-push 1110
-push 7772
-push 7276
-push 7324
-min
-pop
-pop
-push 5907
-push 3545
-pop
-pop
-pop
-push 5044
-pop
-push 2459
-pop
-min
-push 9891
-push 9366
-push 641
-min
-push 9072
-push 3807
-push 1526
-push 6039
-push 1146
-pop
-push -2481
-min
-push 6364
-min
-min
-push -9576
-pop
-push 9596
-min
-push 6253
-push 1702
-pop
-push -8605
-push -1051
-push -4216
-push -1267
-min
-push 9631
-min
-push -2204
-push 696
-push 8741
-min
-min
-min
-push 5830
-push -4056
-push -2035
-push 8842
-pop
-push -5608
-push 5477
-push -5020
-min
-push -1667
-min
-push 5280
-pop
-pop
-min
-pop
-push -9847
-push 5930
-push -4188
-push -8025
-pop
-min
-pop
-pop
-min
-min
-push -6610
-push 1187
-push -8020
-pop
-min
-pop
-pop
-pop
-push -7418
-pop
-push 5376
-push 8319
-push 4764
-push 1726
-pop
-pop
-min
-push 4787
-pop
-push 1011
-min
-min
-push -2944
-push -4296
-pop
-min
-push -7951
-pop
-push -5404
-push -5736
-push -1013
-pop
-pop
-push 7038
-push -8030
-min
-pop
-min
-push 4683
-push -5765
-min
-push -1119
-pop
-push 7220
-push 5966
-push 9940
-min
-push 8150
-pop
-pop
-min
-pop
-min
-pop
-min
-push -6118
-push 3611
-min
-min
-min
-push 7162
-push -8101
-push 8616
-push 1209
-pop
-pop
-push -169
-pop
-min
-push 7241
-pop
-push -1155
-min
-push 5438
-push -2450
-pop
-pop
-push -9107
-push 8727
-min
-push -3271
-pop
-push -9057
-push 1051
-min
-push -2536
-push -1130
-min
-push 460
-pop
-min
-pop
-push 5853
-pop
-push 2631
-push -9314
-push -9820
-push -4609
-push 4897
-pop
-min
-push 5160
-pop
-pop
-push -1138
-push -731
-push -7690
-pop
-push -4837
-min
-push -2630
-push 6487
-push -698
-pop
-pop
-min
-pop
-push 4285
-push -5615
-push -2414
-push -7683
-push -5668
-push -5035
-min
-min
-push -4559
-push -8635
-min
-push -330
-push -164
-min
-push -9907
-push -6929
-min
-pop
-push 779
-push 2877
-push -2759
-push 4010
-pop
-push -5070
-min
-push -6887
-push 3830
-pop
-min
-push 2249
-pop
-min
-min
-min
-pop
-push -9771
-push 160
 push -9989
-push -8781
-push -500
-push 1790
-min
-push 1119
-push -7008
-push 8599
-min
-push 8416
-push 3904
-push 5583
-pop
-pop
-min
-push 9151
-min
-push 2366
-push -6490
-push 1511
-min
-min
-pop
-min
-push 6971
-push 8750
-push 1848
-pop
-pop
-min
-push -6136
-push 7849
-min
-pop
-push 6364
-push 1928
-min
-min
-push 5942
-pop
-min
-min
-push -8642
-push 9575
-min
-pop
-push 9620
-pop
-push 6173
-pop
-pop
-push -2467
-push -9302
-pop
-pop
-min
-min
-push 2781
-push -1979
-push 3757
-push 1209
-push -3296
-min
-push -7387
-min
-pop
-pop
-push -5581
-min
-push 6358
-min
-min
-push 7374
-pop
-push -3931
-min
-min
-pop
-push -8426
-pop
-push -1398
-pop
-min
-min
-push 2306
-push 9189
-min
-pop
-pop
-pop
-pop
-min
-push 3748
-pop
-push -2238
-min
-pop
-push -4781
-push 8804
-min
-min
-push -2989
-push -1766
-push -6507
-push 387
-pop
-min
-push -530
-push -7536
-pop
-push 7529
-push -8565
-push 6321
-pop
-push -8426
-push 994
-push -4893
-pop
-push 3419
-pop
-min
-min
-min
-push 4854
-pop
-pop
-pop
-push 3031
-min
-min
-min
-pop
-pop
-push 1016
-push 3172
-min
-push -3846
-pop
-push -6409
-pop
-min
-push 5938
-pop
-push -2752
-push 8357
-push 758
-min
-min
-min
-push 4982
-pop
-pop
-pop
-push 2921
-pop
-min
-pop
-pop
-pop
-push 6842
-push 6347
-pop
-push -1779
-push -8387
-min
-min
-push 1840
-min
-min
-min
-push 9532
-push 5398
-min
-push -6666
-min
-push 7580
-min
-push -6670
-min
-push 6542
-push 9120
-min
-push -3813
-push -4792
-push -5921
-pop
-pop
-pop
-pop
-min
-push 918
-min
-pop
-push -9073
-push -4286
-min
-push 1152
-push -9600
-min
-min
-push -8143
-push 3134
-min
-min
-min
-push 6863
-min
-push -7648
-min
-min
-push 5826
-min
-min
-pop
-pop
-push 836
-min
-push 6769
-push -5653
-push -1637
-push -1633
-push -5394
-min
-push -3135
-push -2477
-pop
-push -6546
-pop
-push -5308
-push 6495
-push -8446
-pop
-push -5630
-pop
-push 4062
-push 549
-pop
-min
-min
-push -6181
-pop
-pop
-push 3018
-min
-push -6881
-push 24
-pop
-push 2493
-push 4034
-push 3977
-min
-pop
-push 9771
-push -9234
-min
-push -8724
-pop
-min
-min
-pop
-min
-push -6905
-push -7007
-push -860
-push 9486
-pop
-min
-push 5665
-pop
-min
-min
-pop
-pop
-push -2772
-push 3951
-push 1370
-push -9581
-min
-min
-pop
-push 7566
-push 9910
-min
-pop
-min
-pop
-pop
-push 4969
-pop
-push -592
-push 7564
-min
-pop
-push 2205
-push -5766
-push -4542
-pop
-min
-pop
-pop
-push -8717
-push -6489
-push 7281
-pop
-push 6999
-pop
-pop
-push 5624
-push -2014
-min
-push -8262
-pop
-pop
-min
-min
-min
-pop
-min
-pop
-push 6152
-push -7338
-min
-push 554
-push 403
-push -1501
-push 7073
-min
-pop
-push 537
-min
-pop
-push -5597
-pop
-push 2836
-min
-push -8185
-min
-push -3861
-pop
-pop
-push 995
-push 3689
-pop
-min
-pop
-push 5120
-min
-push -5241
-push -9171
-push 9231
-push 7331
-min
-min
-min
-push 3796
-min
-pop
-push -5018
-min
-min
-pop
-push 9770
-min
-push -5085
-min
-push 276
-pop
-min
-push 2143
-push 804
-pop
-min
-push -4026
-push 7066
-min
-min
-push -9560
-push 8671
-min
-push 7885
-pop
-min
-push -9306
-min
-pop
-push -6463
-pop
-push 5872
-min
-min
-min
-min
-push 5966
-min
-push 757
-min
-pop
-push -1720
-min
-pop
-pop
-push 2503
-pop
-min
-push -6763
-pop
-min
-push -9385
-push -86
-push -7900
-push -2635
-min
-push -2930
-pop
-push -9625
-pop
-push -1595
-push -4339
-push -4070
-push 1636
-push -2231
-min
-push 6534
-push -4183
-push 8685
-push 2702
-push -8824
-push -4009
-pop
-push -1293
-min
-push 8152
-min
-push -3389
-min
-push -8032
-push -7574
-min
-pop
-min
-push 611
-pop
-pop
-push -41
-push 1246
-pop
-pop
-pop
-pop
-push 787
-push -7686
-push -3877
-push 7203
-pop
-pop
-min
-push -7857
-push -4233
-push 4357
-push 4553
-min
-min
-push 3262
-push 7492
-pop
-pop
-push 8597
-pop
-push -4968
-push 9015
-min
-pop
-pop
-min
-push 4455
-pop
-pop
-push 3868
-push -2690
-push -9873
-push 6066
-min
-push -6633
-pop
-pop
-push 1641
-push 2313
-min
-min
-push -7740
-push -2816
-min
-push 2804
-pop
-push -5818
-pop
-push 3670
-pop
-push -8633
-pop
-push 8109
-push 2044
-push 4521
-push 5288
-pop
-pop
-pop
-pop
-pop
-push 4593
-push 2008
-pop
-push 2373
-push 8055
-push -2704
-min
-pop
-pop
-push -8518
-push -2361
-pop
-push 6536
-min
-pop
-min
-pop
-push -9495
-min
-pop
-push 6404
-push 2078
-min
-min
-pop
-push -5630
-push 3115
-min
-push 1604
-push 3233
-push -6234
-push 4585
-min
-push 4465
-push -6622
-pop
-push -8448
-push 5506
-push 6908
-push -230
-pop
-min
-push -305
-pop
-push -2375
-push -9007
-pop
-push 5388
-min
-min
-push 9221
-push 5191
-pop
-pop
-push -7291
-pop
-push 6248
-min
-pop
-min
-push 5321
-pop
-push 3271
-push 5156
-push 6562
-push 7504
-push -5117
-push -4065
-push 9703
-push -509
-pop
-push -8835
-pop
-min
-push 7799
-push -6916
-pop
-push 4359
-push -6484
-pop
-push 1856
-push -2743
-push -5942
-min
-push -3759
-push -3440
-pop
-pop
-min
-push -2763
-push 9097
-pop
-push -1250
-pop
-min
-min
-pop
-min
-pop
-push -7992
-push 6773
-push 1293
-min
-push -5417
-min
-min
-pop
-push 7871
-push -4907
-pop
-push 2695
-min
-push 4225
-min
-push -698
-push -2334
-push -1027
-pop
-push -1922
-push 2180
-min
-push -9157
-pop
-pop
-min
-min
-pop
-push -1440
-pop
-push 2905
-push 1375
-push -3936
-min
-push -6396
-pop
-push -4920
-min
-push 4534
-min
-push 4702
-min
-push 7105
-pop
-pop
-push 1713
-push 8243
-push 8780
-pop
-min
-push 340
-push 665
-pop
-push 5191
-pop
-push -9325
-push -5883
-pop
-pop
-pop
-push 4052
-min
-min
-push 1261
-pop
-push -2893
-push 6942
-min
-pop
-pop
-pop
-push 9033
-push 4924
-min
-min
-pop
-pop
-push 8529
-pop
-min
-min
-push -756
-push 7345
-min
-push -2037
-pop
-push 68
-min
-push 6597
-push -7701
-push 1428
-push -336
-pop
-push 9318
-push 3986
-pop
-pop
-push -2159
-push 8135
-pop
-min
-pop
-push -3099
-pop
-push 8199
-pop
-push 581
-push -2462
-min
-push -3736
-pop
-push 4486
-push -2225
-push -9389
-push -3018
-push 3231
-push 5678
-push -5327
-push 602
-push -328
-min
-push 3087
-pop
-push 3491
-min
-pop
-push 3659
-min
-push -8281
-push 3108
-pop
-pop
-push -9112
-push 9921
-push -8212
-push -4428
-push -4404
-min
-push 4858
-push 9539
-push 4983
-push 8440
-push -1277
-push -6076
-min
-push -5000
-push -4951
-push -1938
-push 8337
-push -5881
-push 7970
-min
-push 4315
-push -4448
-push -2920
-push -8036
-min
-min
-push 3854
-push 201
-push 6391
-push 7480
-pop
-push 3651
-push -1730
-push 5395
-min
-push -5733
-push -324
-pop
-push 8326
-push 5109
-push 3618
-min
-push 9183
-pop
-min
-min
-push 9822
-push -8577
-min
-push -5160
-pop
+push 8789
+push -5005
+push -3882
+push 4601
+push 9793
+push -7217
+push 2042
+push -7119
+push 2893
+push 8744
+push 7911
+push -5785
+min
+push -5170
+push 7973
+push 5262
+pop
+pop
+push -851
+push -7236
+min
+push 3540
+push 244
+min
+push -3989
+push -1003
+push -3940
+pop
+push -6199
 push -449
+push 6197
 min
 pop
-min
-push 8989
-min
-pop
+push 150
 min
 pop
-push -4746
+push -2433
+push -117778276
+push 7770
+push 527
+push 7958
+push -933
+push 8263
+push -5379
 pop
-push 3742
+push 87239916
+push 6092
+push 5750
+push -8731
+push 678
+push 3121
+pop
+push -930
+push -78
+push 8968
+push -214
+push 3889
+push -3244
+push -1964
+pop
+push -3477
+push -1234
+push 2503
+push -7663
+push 5700
+push 1466
 min
-pop
-min
-push -9388
-pop
-pop
-push -2352
-pop
-push -3735
-pop
-push 722
-push 7070
-pop
-min
-min
-push 3714
-push 9480
-min
-push -4119
-min
-push -8492
-push 1517
-pop
-pop
-min
-push 8986
-pop
-pop
-push 6079
-push -151
-push 4495
-pop
-pop
-push -6146
-push 7329
-push 8041
-push -9956
-push 1008
-min
-min
-push -2692
-pop
-push -7745
-push 5351
-push -9795
-push 9719
-pop
-push 7219
-min
-push 9454
-min
-push -2997
-min
-push 8795
-push 4204
+push -4235
 push -1148
-push -1009
-pop
-push -4261
-min
-min
-pop
-push -9952
-pop
-pop
-push -552
-min
-push 4427
-pop
-pop
-push -267
-push -6492
-push -6664
-push -3711
-min
-push -2938
-min
-min
-pop
-min
-pop
-min
-push 3742
-push 5379
-push -9507
-pop
-push 4983
-min
-min
-min
-min
-push 7808
-push -7244
-push -2580
-push 7837
-push 1006
-push 2710
-min
-pop
-min
-push -1242
-push 9899
-push -5225
-min
-pop
-push 436
-pop
-pop
-pop
-push 3836
-push -2379
-pop
-push -8692
-push -756
-push -7908
-push 3648
-min
-push 7994
-pop
-push 5770
-min
-pop
-pop
-push -3931
-pop
-push -7748
-push -8671
-pop
-push -6244
-push 6469
-push -9266
-push 0
-pop
-push 7983
-min
-push 2697
-push -2659
-push 4676
-push -1762
-pop
-push 3454
-push 403
-pop
-min
-min
-push -7232
-push 729
-push -1183
-pop
-push -4789
-push -1217
-push 9239
-push 8258
-push -8158
-pop
-min
-pop
-min
-pop
-pop
-push -9192
-push 9983
-push 5923
-push 1077
-push -1773
-push 8108
-pop
-pop
-pop
-push 6129
-min
-min
-push 2
-push -2423
-pop
-push -4149
-pop
-min
-push -5844
-push 5747
-pop
-push -3601
-min
-push -4417
-push 6464
-push 9297
-push -8548
-push 6616
-pop
-push 8704
-push -1492
-push 7237
-pop
-min
-push -7205
-push -2659
-pop
-min
-push -1396
-push -9228
-push 2747
-min
-pop
-push -617
-min
-min
-push -8597
-min
-pop
-push -8968
-push 7569
-min
-pop
-push 192
-push 3633
-pop
-push -4783
-min
-pop
-push 5402
-pop
-min
-push -6007
-push -6300
-min
-push 6631
-push 2715
-push 4333
-min
-min
-min
-push 6413
-min
-push -910
-min
-push 1781
-min
-min
-push -3654
-push -370
-min
-min
-pop
-pop
-pop
-push 7052
-pop
-push 1266
-push 181
-push -2212
-push 9110
-min
-min
-min
-push 5986
-min
-push -7948
-push 5809
-pop
-min
-pop
-push 7891
-push 8711
-push 1330
-push -8762
-pop
-min
-push -5870
-min
-pop
-min
-min
-push 4819
-min
-pop
-pop
-min
-min
-pop
-push -2093
-push -1057
-pop
-pop
-push 3921
-pop
-push 7454
-pop
-min
-pop
-min
-pop
-push 9350
-min
-min
-push 6947
-min
-min
-pop
-pop
-push -2460
-min
-pop
-push -876
-min
-min
-push -9231
-push -8269
-pop
-min
-push -6898
-pop
-min
-pop
-pop
-push 9153
-pop
-min
-push -3199
-min
-pop
-push 3607
-push -3817
-min
-min
-pop
-min
-pop
-min
-min
-push 2891
-pop
-pop
-push -607
-pop
-push -6576
-pop
-pop
-push 3062
-push 3214
-pop
-push 1118
-push 3043
-push -5001
-push -2807
-pop
-push 5611
-push 8053
-pop
-push -7152
-min
-push 2537
-pop
-push 1223
-min
-push 3363
-min
-push 7665
-pop
-pop
-pop
-min
-push 4317
-push 4635
-push 5420
-push 8568
-push 7184
-pop
-pop
-min
-push 3815
-min
-min
-push 8629
-min
-pop
-push 5248
-push -2036
-push 1170
-min
-push 8499
-push -9717
-push 7426
-push 501
-min
-min
-push -6406
-push -7150
-push 8122
-push -258
-push -7131
-push -57
-pop
-push 9678
-push -6036
-push 5201
-pop
-min
-push 1476
-push -3811
-push -337
-push 8369
-push -4870
-min
-pop
-pop
-push -4975
-pop
-push 2370
-pop
-push -8019
-min
-min
-push 9346
-push -5137
-push 6370
-min
-pop
-min
-push 4123
-push -1965
-pop
-min
-push 49
-push -956
-push -396
-push 4744
-push 7536
-push -7875
-min
-pop
-push -8595
-pop
-pop
-push -4447
-push -7410
-min
-pop
-push -480
-push 6886
-push -3207
-pop
-push -9992
-min
-min
-push -1448
-push 4565
-push -2450
-min
-min
-min
-push 8005
-push 6795
-push 6649
-push -8177
-pop
-push -5890
-pop
-push -7396
-push 161
-push -9849
-min
-push -2259
-push 3026
-min
-push 9515
-min
-push 4210
-pop
-push -4384
-push 6586
-min
-push 9265
-pop
-push 3408
-push -8670
-push -7182
-push 8490
-push 1424
-push -5920
-pop
-pop
-pop
-pop
-min
-push 2402
-push 3268
-pop
-push -2360
-pop
-push 8784
-pop
-push 2236
-push -5130
-push -2594
-push 1262
-push -5401
-min
-push -4763
-push -12
-push 4212
-pop
-push 3592
-push 3994
-min
-pop
-push 3992
-push 2284
-push -1561
-pop
-pop
-push 9501
-push 5830
-push -9726
-push -8633
-push -3218
-pop
-pop
-pop
-push -9625
-push -7566
-min
-push -5668
-min
-min
-pop
-min
-push 7699
-min
-pop
-min
-pop
-min
-push 5253
-pop
-min
-push 5171
-push -1621
-min
-pop
-min
-push -9489
-push 3597
-push 2940
-push -5498
-push -1925
-min
-min
-pop
-push 3849
-push -9969
-min
-pop
-push 4346
-push 5673
-push -2879
-push -4329
-pop
-pop
-push 5246
-pop
-push 1638
-pop
-push -9874
-pop
-min
-pop
-push 6277
-push -5347
-min
-push 3482
-push -867
-pop
-min
-push -2874
-pop
-min
-push 9090
-push -6537
-min
-pop
-push -5389
-min
-push 5871
-pop
-pop
-min
-push -8057
-push -844
-pop
-pop
-min
-pop
-min
-min
-pop
-min
-push -1328
-pop
-min
-pop
-min
-pop
-min
-push 7356
-push 6217
-pop
-min
-min
-min
-push -4624
-push -8995
-pop
-min
-pop
-pop
-min
-pop
-pop
-push -9215
-push 8049
-min
-push -3099
-min
-push 2208
-min
-push -3394
-pop
-push 4767
-push -6045
-push -3674
-pop
-push 3544
-min
-push 3654
-push 4759
-push -2730
-pop
-pop
-push -9598
-min
-min
-min
-pop
-pop
-pop
-pop
-pop
-min
-push -3296
-min
-push -621
-push 6469
-pop
-min
-push 2588
-pop
-min
-push 703
-min
-pop
-min
-pop
-pop
-push 6988
-push -1499
-min
-push -52
-push -4037
-push 3093
-push 1138
-min
-push 9060
-min
-push 4086
-push -1562
-min
-min
-pop
-min
-push 8497
-pop
-min
-pop
-push 4541
-push -3423
-push -9839
-push -7644
-min
-push -2163
-push -4358
-push 8313
-push -1744
-push -4647
-pop
-pop
-push 7453
-min
-pop
-push -7181
-push -8708
-push -811
-min
-min
-pop
-pop
-push 5219
-push 2872
-min
-min
-push -6730
-pop
-push 8000
-push 9567
-min
-push -3005
-push 6185
-push -3651
-pop
-push -5485
-pop
-min
-push 8171
-min
-push 1941
-push -4975
-push -7648
-push -4163
-push -5515
-push 3831
-pop
-push -5408
-pop
-min
-pop
-pop
-pop
-min
-push 6272
-pop
-pop
-pop
-min
-pop
-push 4400
-push -9866
-push 9017
-push -8413
-min
-push -6150
-min
-pop
-min
-pop
-min
-min
-pop
-pop
-push -2261
-pop
-pop
-pop
-pop
-min
-push 62
-push -834
-push 9325
-push 5349
-push -2782
-min
-pop
-push 9052
-min
-min
-min
-push -9230
-push -3221
-push 1312
-push -2984
-pop
-push -5082
-push -1938
-min
-push -2683
-pop
-push -8411
-push 6443
-push -6161
-pop
-push -5467
-pop
-pop
-min
-pop
-push -703
-min
-min
-push 5853
-pop
-pop
-push 9658
-pop
-pop
-min
-push -5700
-push -2013
-pop
-pop
-push -64
-min
-push 7081
-push -5938
-push 3298
-push -9048
-push 3893
-pop
-pop
-min
-push -8013
-push -1562
-push 9496
-push -76
-push -4445
-min
-pop
-pop
-push 6431
-push 763
-min
-pop
-pop
-push -8191
-push -9401
-push -4659
-push -1741
-min
-min
-push -1844
-pop
-push -6881
-push 8837
-push -4018
-push -354
-push -3293
-pop
-push 673
-pop
-push 8728
-push -2598
-push -4055
-pop
-push 4641
-min
-min
-pop
-min
-push 8419
-pop
-push 7456
-min
-push -4548
-push 8298
-push -9920
-push 9633
-push -9721
-push -51
-push 2777
-push -4921
-push 4306
-min
-pop
-pop
-push 8862
-pop
-pop
-pop
-min
-pop
-min
-push -239
-push 571
-min
-min
-push 3553
-min
-min
-push -1819
-push -83
-push 8074
-push 5080
-min
-min
-push -6104
-push 5776
-pop
-push 5721
-push -9308
-min
-pop
-push 868
-push 4821
-min
-pop
-push -5816
-pop
-push -8163
-min
-push 529
-min
-min
-min
-push 4872
-push 5534
-push -5381
-push -8334
-pop
-push -9978
-min
-min
-min
-push 7772
-push 1170
-pop
-push -8357
-push 7374
-pop
-push -4651
-push 1832
-min
-push 7501
-push -4024
-pop
-pop
-min
-min
-pop
-pop
-push 3680
-push 4474
-pop
-push -1274
-push -2841
-push -8324
-push 5560
-push -1568
-push 5713
-push 33
-min
-pop
-pop
-pop
-push -4051
-push -3188
-push 2765
-push -4571
-push 6725
-push 6291
-pop
-pop
-push 522
-push -8608
-push 1869
-push -470
-push -3490
-push -1788
-push -8614
-min
-push -2594
-push -2242
-push 5261
-push -7087
-min
-min
-min
-pop
-push -8426
-push -3213
-min
-pop
-min
-min
-push 3294
-push -4130
-pop
-push 1546
-min
-push -3914
-min
-min
-push -2389
-pop
-pop
-push 5048
-min
-push 6622
-push -2659
-pop
-min
-min
-push 2514
-pop
-push 7045
-pop
-pop
-push -1775
-push 8048
-min
-pop
-push 2340
-push -1004
-pop
-push -6446
-min
-min
-push 1270
-push 2384
-pop
-pop
-push -1128
-min
-push 2505
-push 8337
-pop
-push -838
-min
-push 4843
-min
-push -1507
-push -5246
-push 2665
-min
-min
-push 8655
-push 2334
-min
+push -5473
 min
 push 6438
 min
-pop
-pop
-min
-min
-push -200
-push 963
-push -367
-min
-pop
-push -8893
-pop
-push 3828
-pop
-min
-push 3162
-min
-push 2986
-pop
-pop
-pop
-min
-push -1799
-push -6147
-push -6152
-pop
-push 44
-push 120
-pop
-push -6753
-min
-push -7854
-pop
-push 968
-push 4639
-min
-pop
-pop
-push -619
-push 4898
-push 9710
-min
-push 4488
-push -4952
-push -3257
-min
-pop
-push 7964
-min
-push -3404
-push -7409
-min
-push 5675
-push -3869
-pop
-push 4288
-pop
-push -4539
-push 7776
-push 9050
-push 1624
-min
-push -5662
-push 849
-push 9847
-pop
-min
-push -7074
-pop
-push -3407
-push 1490
-min
-push -3541
-push -3296
-push -9535
-min
-push 4017
-push 193
-push 9290
-min
-min
-push -3539
-pop
-min
-min
-push -4191
-pop
-min
-pop
-min
-pop
-push -5678
-push -2110
-push 3608
-push -3631
-min
-push 8956
-push 2544
-min
-push 2674
-push -524
-min
-pop
-push 3466
-pop
-pop
-pop
-min
-pop
-push -3905
-push -369
-min
-push 8914
-min
-min
-push 4926
-push 9853
-min
-push 5776
-pop
-pop
-pop
-min
-push -4731
-push 5529
-pop
-push 622
-push -6602
-push -5836
-push 7424
-push -7422
-push 6311
-push 3142
-pop
-min
-pop
-push 5276
-min
-push -8402
-min
-push 7773
-min
-pop
-min
-push -8812
-push 9182
-push 3984
-pop
-min
-min
-min
-push 6368
-push -1908
-min
-pop
-push 9149
-pop
-pop
-pop
-pop
-push 5184
-min
-min
-push 9178
-push 8711
-push 1902
-pop
-min
-min
-push 3428
-push 6029
-push -155
-min
-min
-min
-pop
-pop
-push -9440
-push 1761
-push -6733
-push -5885
-pop
-push -1491
-pop
-pop
-push -4961
-push 489
-push -3405
-push 2796
-min
-push -7434
-push 7142
-pop
-min
-push 829
-push 1913
-min
-push 5059
-push 1158
-pop
-push 5504
-push 2939
-min
-push -716
-push 9513
-push 5250
-min
-pop
-push -2780
-min
-push -4343
-push 7976
-min
-push -394
-min
-push -7534
-push -4431
-pop
-push -3051
-pop
-push -1299
-min
-push 5268
-push 2347
-pop
-push -6256
-pop
-push 503
-pop
-push -3716
-push 1345
-min
-min
-pop
-push -2278
-push 1511
-pop
-pop
-min
-pop
-min
-push 787
-pop
-push 1283
-push 3004
-push 3540
-push 6220
-push -9908
-min
-push -3162
-min
-pop
-push -1294
-push -7623
-push 581
-push 9544
-pop
-pop
-min
-push -3286
-pop
-push 4101
-min
-pop
-push 8427
-push -9593
-push -5122
-pop
-min
-min
-pop
-pop
-min
-pop
-pop
-push -6481
-min
-push 7684
-min
-push 924
-push 8912
-push -377
-min
-pop
-push 159
-push 7211
-push 7293
-push -5952
-pop
-push -1524
-push -9031
-pop
-push 5834
-min
-pop
-min
-min
-push 4158
-push 6648
-push 2127
-push -795
-push 9767
-push 7740
-min
-push 4541
-pop
-push -106
-push -9292
-push 7136
-pop
-push -8966
-push -3383
-push 1574
-push -9167
-push -5465
-push 1396
-min
-push 4716
-push -4665
-push 7853
-min
-pop
-push 3700
-push 5602
-pop
-push 5063
-pop
-pop
-pop
-push 7270
-push -8226
-push -7592
-pop
-min
-push 2475
-pop
-pop
-min
-min
-min
-pop
-push 3694
-pop
-push 5370
-min
-min
-push 8004
-pop
-min
-push 4621
-min
-push -1990
-push -9621
-pop
-push -212
-push -1789
-min
-push 9262
-min
-pop
-push 7508
-push 8668
-push 3969
-pop
-push 8579
-min
-push -7476
-pop
-pop
-pop
-push 2213
-push 9175
-min
-min
-min
-push -8326
-push 4449
-min
-push -2870
-min
-push 2060
-pop
-pop
-pop
-push -9657
-pop
-pop
-push -3465
-min
-pop
-pop
-push 6959
-push -1554
-push 4860
-push -1501
-pop
-min
-push -7913
-push 1116
-push -2548
-min
-push -4916
-push 1950
-min
-push -5581
-push -4451
-pop
-push -6434
-pop
-push -669
-push 8067
-push -1205
-push 4270
-push 8880
-pop
-pop
-min
-push 930
-push 9990
-pop
-min
-pop
-push -1386
-pop
-pop
-push -8514
-push -9775
-push 6633
-min
-push -3206
-push -8152
-push -3415
-push -6908
-push -3310
-pop
-pop
-pop
-min
-pop
-pop
-push 5404
-push 718
-push 6779
-push 4709
-min
-push 3872
-push -3322
-pop
-push -1797
-pop
-push -3467
-push -6776
-push 9140
-pop
-pop
-push -3341
-push -4051
-min
+push 2721
+push -9696
+push -2132
+push 2969
 push -8283
-push -7477
-push -6881
-push -626
+push -2600
+push -9263
+min
+push 2087
+push -593
+push -4884
+push 4603
 pop
-push -8759
+push 6628
+push 9207
+push -3352
+push 7278
+pop
+push -941
+pop
+push -3654
+push -6038
+push 2537
+push 1063
+push 5187
+pop
+pop
+push -7230
+push -3391
+pop
+pop
+push 8186
+push 1515
+min
+min
+push -1184
+push -8019
+push -5483
+push 4020
+push -9666
+pop
+min
+push -5295
+push 1869
+push -6752
+push -242
+push 9102
+push -9293
+push 4813
+min
+pop
+push -9729
+push -2947
+push -189
+push 8204
+push 3275
+push 4417
+push -8962
+push -451
+min
+push -5794
+push -5985
+pop
+push -7223
+push 42
+push -7659
+push -8173
+push 7940
+pop
+push 5113
+pop
+min
+push 8488
+push -1001
+push -2225
+push -3888
+pop
+push 1837
+push -95
+push 6095
+push 3009
+min
+push -2694
+push 2482
+push -4346
+push 5276
+push -3303
+push -5385
+push 2881
+push -6414
+push 605
+push 7089
+push -2156
+push -1569
+push -244392270
+push 9158
+push 6161
+push 943118149
+push -1517
+push 9758
+push -3990
+pop
+min
+push 8448
+push 8536
+push 170
+push -9498
+pop
+push 2034
+push 6000
+push -9315
+push 3032
+pop
+push 9918
+push -328
+push 5052
+pop
+push 1065
+min
+push 6063
+push -2062
+push 8035
+push -397116222
+push 5938
+push -8519
+pop
+min
+push 1507
+push -6001
+push 8993
+min
+push 4543
+push 6710
+push 5786
+push 2631
+push -4649
+push 1750
+push 128
 pop
 push 2386
-push -7346
-push -188
-push 1841
+push 4706
+push 1185
+push -4518
+push 3368
+push -4209
+push 755
+pop
+push 9220
+min
+push 1338
+push -2445
+push -289357883
+push -2283
+pop
+min
+push -9520
+min
+push 9613
+push -5742
+push -2364
+push -9658
+min
+min
+push -4345
+pop
+min
+min
+push -2939
+min
+push -4615
+push 3876
+pop
+min
+min
+push 552
+pop
+push -2730
+push 1174
+pop
+push -5962
+push 3089
+push 8316
+push -4907
+push 3000
+push -5502
+push 9933
+push 961741965
+push 4033
+push -1770
+push -7765
+push 5960
+push 3996
+min
+push -9512
+push -7668
+pop
+push 2943
+pop
+push -7781
+push 3651
+pop
+push -3950
+push -90
+push 5503
+push -5356
+push -1911
+push -3997
+push -1461
+push 9739
+push -6370
+push 9582
+pop
+push 1879
+push 6431
+push 9272
+pop
+push -8091
+push 6592
+pop
+pop
+pop
+push 2110
+push 7088
+push -7753
+pop
+push -8202
+push -2976
+push 8914
+push -5711
+pop
+push -9826
+push 1641
+push 3076
+push -1396
+min
+push 7566
+push 5358
+push 6465
+push -366948030
+push 2992
+push -793
+push -2406
+push -9344
+push -6170
+push 6901
+pop
+push -6105
+push 726
+push 7963
+push 4892
+min
+pop
+push 9854
+push 6437
+pop
+push -5629
+push 9066
+push 4176
+push -8637
+push 493
+push 2252
+pop
+push 4483
+push -2528
+push -8169
+pop
+push -3361
+push -981
+push 2073
+push 5102
+pop
+push -6148
+push -896
+push 7235
+push 8971
+push -3431
+push 9038
+push -9133
+push 7404
+push -9060
+pop
+min
+pop
+push -175
+push -1627
+push 5697
+push -1731
+push -2379
+push 3209
+push 643
+push 1606
+push 3125
+push -3234
+push -3252
+push 9490
+push 6820
+push -2480
+push 9345
+push 346
+push 7106
+push 7652
+min
+push 6472
+min
+min
+push -8142
+pop
+min
+push -1588
+push 8740
+min
+pop
+push 2277
+push -4948
+push 3143
+push 2685
+push -9058
+push 2295
+pop
+min
+push 3106
+pop
+push 2353
+pop
+push -5577
+push -602
+push -4297
+push -9104
+push 9653
+push -5283
+min
+pop
+push -7
+push -1001
+push -2754
+push 7198
+push 9122
+push -6629
+push -7671
+push 9483
+push -2047
+push 5033
+push -9726
+push -5217
+pop
+push -1612
+push -8513
+push -3970
+push -3111
+push 1094
+min
+push -6980
+push -8839
+push 7815
+push -6658
+push 112
+pop
+push 9919
+push -8813
+push -9663
+push 434901951
+push -2722
+min
+push -6257
+pop
+push -4219
+min
+push 6250
+push -2193
+min
+push 2028
+min
+push -7358
+push -2782
+min
+push -6245
+push 1444
+push 432935356
+pop
+push 4466
+push -9437
+push -5668
+push 3472
+push -9665
+push -3140
+push 1091
+push -2956
+push 2315
+push 4103
+min
+push -8872
+push 93
+push -184
+min
+push -148049736
+min
+push -2328
+pop
+push -3904
+push 3793
+push -4143
+push 4418
+push -9771
+push 6214
+push 7805
+pop
+push 3981
+min
+push -4057
+push 5852
+push -964
+push -4218
+pop
+push 2911
+pop
+push 2558
+push 3039
+push 9676
+push 5290
+push -1058
+push -9392
+push 8842
+min
+push 2700
+push 6376
+push -9870
+pop
+push -802
+push 6629
+min
+push 6237
+push -9757
+pop
+push -790810506
+push 1718
+push 139
+push -8562
+push 7892
+push -59969697
+push -7542
+push 4716
+push 9683
+push 1670
+push -4609
+push 8174
+push 3041
+push -2141
+push 5298
+pop
+push 9466
+push 3601
+push 7003
+push -1868
+pop
+push 3124
+push 7953
+push -8216
+min
+push 1798
+push -5544
+min
+push -4822
+push -8296
+push 1180
+min
+push 889161511
+pop
+pop
+push -1654
+min
+push -4763
+push 8317
+push -8001
+push 2669
+pop
+push 3957
+min
+push -1598
+push -7549
+push -3093
+push -9299
+push -282939937
+min
+pop
+push -187
+min
+min
+push -3525
+push 971
+push -9585
+min
+push -5903
+push 8977
+push -832282521
+push -748953869
+pop
+push -7534
+push -7430
+pop
+push -675861290
+push -2653
+push -6570
+push -5792
+push -5028
+min
+push 241
+push 3206
+push -957
+pop
+push -3126
+push -5129
+min
+push -8924
+push 8937
+min
+push 9923
+push -9005
+push 2449
+min
+push 9372
+push -7350
+push 1739
+push -2261
+push -922
+push 9689
+push -912
+push 8528
+pop
+push -9085
+push -8049
+push 1678
+push 8461
+push 1090
+push -407
+min
+push -4296
+pop
+push -3032
+push -5636
+push -7998
+min
+push 8661
+pop
+push -9891
+push -9591
+push -3098
+push 8205
+push -8505
+pop
+push -3083
+min
+push -6393
+min
+pop
+push -8801
+push 2809
+push 6850
+push 1928
+push -1533
+push -4493
+push 9361
+push -6917
+pop
+push -203
+push -7009
+push 7016
+push -5422
+push 8158
+push 9869
+push 3159
+pop
+pop
+push 6545
+push 1468
+push 8465
+pop
+push 2772
+push -2871
+push -554832958
+push 9785
+min
+push 7108
+pop
+push 5867
+push 4986
+push -6313
+push 7276
+min
+push 5198
+push 3123
+push 7064
+pop
+min
+push -7096
+push 913
+push -2276
+push 3289
+pop
+pop
+push 8505
+push 1558
+push -8172
+min
+push -8618
+push -7110
+push 2647
+pop
+push 7841
+push -9865
+push -1342
+push 9791
+min
+min
+push -430330563
+push -9399
+push -4823
+pop
+push 1383
+push 6637
+push 7650
+pop
+pop
+push 3828
+push 8405
+pop
+push -2540
+pop
+push -2170
+push -4821
+push -2838
+min
+push 8624
+pop
+push 612
+push -93
+min
+push 7000
+push -1902
+push -9910
+push -1675
+push -6315
+push 5901
+push 6769
+push -7533
+push -9479
+push 3135
+pop
+push 7399
+push 1832
+push 6062
+min
+push 1581
+push -7066
+push 9280
+push -4013
+min
+push 9404
+push -7191
+push -8692
+push 8301
+push 9025
+push 297
+push 208
+pop
+min
+push -7375
+push 3501
+push -1676
+min
+push -6101
+push -8996
+push -1787
+min
+push -2202
+push 4759
+pop
+push 2444
+push -814
+pop
+push 9814
+push 7206
+push 470
+push -1475
+push -2544
+push 9198
+min
+push -3853
+push -1824
+push 403
+min
+push 3978
+min
+push -5508
+push 375
+push -6381
+min
+push -7527
+push 3336
+push -1353
+min
+pop
+push 2294
+push -1155
+pop
+push 5010
+push 8647
+push -1263
+push -5747
+pop
+pop
+push -4983
+min
+push 2737
+push -4093
+push -2498
+push 1363
+push -5666
+min
+push -2243
+min
+push 6561
+push -6279
+push 92
+push 8712
+push -3645
+push 2361
+pop
+push -7781
+push -2738
+push 1658
+push 9883
+push -1788
+push -4812
+push 1790
+push 9612
+min
+push -4896
+push -111
+push 3455
+push 8243
+push 9752
+pop
+push 4140
+push 5756
+push -9613
+push 823
+push -3728
+min
+push -1375
+min
+push -7280
+push -9862
+min
+pop
+push 2369
+pop
+push 330
+push 5189
+pop
+min
+push 128
+push 7770
+push -6967
+push 2676
+pop
+pop
+pop
+push 2525
+pop
+push -462
+min
+push -7549
+push -3602
+min
+push -439
+min
+push 6429
+push 9058
+pop
+push -1706
+push 8752
+push -4215
+push -6823
+push -5571
+push -9821
+push 3089
+min
+push -4829
+push 928
+push 6729
+push -329
+push -1842
+push 3611
+push -458
+push 24
+push -6370
+min
+push -4130
+push 1367
+push -4033
+push -5297
+push 7226
+push 708
+push 6853
+push 1883
+push -4432
+push 1614
+min
+pop
+push 2994
+push -1307
+push -581
+pop
+push 351
+push 2854
+min
+push -8433
+min
+push -2247
+push 2614
+push 6782
+push -5203
+push -5781
+min
+push -468813183
+push 555
+push -3559
+push 4770
+push 7808
+push -1713
+pop
+push -1064
+push 6365
+push 9616
+min
+push -169
+push 2396
+push -4523
+push -6911
+push -2257
+min
+push -5041
+push -2730
+push -5968
+push 5926
+push 7465
+min
+push 1503
+push -2953
+push -4190
+pop
+push -8114
+push -6635
+min
+push 606
+push 2866
+push -6857
+push -4331
+push -3789
+push 8771
+push 3957
+pop
+push 26
+push 1022
+pop
+push 9841
+push 4365
+push -8852
+push -1676
+push 3397
+push 2662
+push -171
+min
+push -1460
+push 1042
+push -2163
+push 7167
+push 3842
+pop
+min
+pop
+push -1663
+push -3887
+min
+pop
+push 2268
+push -7531
+push -1240
+push 4455
+min
+push -5677
+push -3795
+push -7897
+push -9888
+push -1340
+push 5552
+push -9745
+push -2493
+push -888
+push 266943199
+pop
+push 6747
+push 60
+push 7836
+push -9552
+push 9294
+pop
+min
+push 5164
+min
+push -5768
+push -7659
+min
+push 1523
+push -4053
+push -6182
+pop
+push 5990
+push 5834
+push 5561
+push -476
+pop
+push 3462
+push -6971
+push 6598
+push -2119
+push 3651
+push -2192
+push 8128
+push -4950
+push -1690
+push -422
+push 5312
+push 9790
+push -2015
+pop
+push 7552
+push 9440
+pop
+pop
+min
+push -3440
+push 152885161
+min
+push -2488
+push 5094
+push -7952
+push 7546
+push -8101
+push 3947
+push 3956
+push -1901
+min
+push 8899
+pop
+push -1037
+push -3344
+push -8201
+push -3376
+push -4867
+push -9403
+push 9690
+push -2
+push -1095
+push -4091
+push -2275
+push 8557
+push 4609
+push -4509
+push -6340
+push 8580
+pop
+push -386656537
+push 2957
+push 171
+push 8989
+min
+push -3088
+push -1472
+min
+pop
+push 5336
+push 5687
+pop
+min
+push -7160
+push 9832
+push 3070
+push 3740
+push 1408
+push 4385
+push 4916
+push 8189
+pop
+push 7874
+push 4758
+push 9625
+push 3587
+push -1242
+push 5391
+push -3420
+min
+push -9337
+pop
+push -9063
+pop
+push 2677
+pop
+push 7984
+push 848
+push -3166
+push 2456
+push -1048
+min
+push 1629
+pop
+push -6614
+pop
+pop
+push -6184
+push -7735
+pop
+push -4899
+pop
+push 4878
+min
+pop
+push 6554
+pop
+push 8644
+push 2336
+push -2528
+min
+pop
+push 3092
+push 2419
+push -3047
+push -1493
+push 3259
+push -1503
+push 2559
+push 1580
+push -649
+push -5981
+push -4353
+push -6665
+push -2906
+min
+push 4145
+push 5689
+push -2616
+push 554
+min
+push 6738
+pop
+push 9289
+push -2249
+push -4899
+push -8591
+push -3726
+min
+push -5196
+push 1835
+push -8030
+push -9592
+push -366620806
+push -3129
+push -2430
+push 6264
+push 456
+push 9538
+push 5531
+pop
+pop
+push -9930
+push 9415
+push 5201
+min
+push -2699
+min
+push 9535
+push 8805
+push 9139
+push 6967
+min
+push 8748
+push -50
+push -4103
+push -9703
+push -7081
+push -674
+push 5459
+min
+push -521
+push 2612
+push -521933572
+pop
+push 8333
+push 7354
+min
 min
 pop
 pop
 pop
-push 5367
-push 3799
+push 3723
+pop
 min
-push -1
-push 2006
-push 6379
+pop
+push -4519
+pop
+push -2972
+push 9661
+min
+min
+push -8971
+push -2201
+push 7666
+push -1051
+push 9215
+push 5647
+push 6342
+push -2208
+push 2707
+push 398
+min
+push 8886
+push -9560
+min
+push -4339
+push -9595
+push -5759
+push -525
+pop
+pop
+push -800
+push 8806
+push -8463
+pop
+push 8330
+push -5467
+push 1565
+push 2817
+push 797868014
+push 1989
+push 7791
+pop
+push -2743
+push 5387
+push 2522
+push 2705
+push 6502
+pop
+push 1579
+push -8574
+push 626
+pop
+push 861
+min
+push 2505
+push -9690
+push -6807
+push 3284
+pop
+pop
+pop
+push 8802
+push 572624152
+push 8749
+push -4267
+push -6787
+push -6764
+push 8224
+push -5331
+push 8294
+push 3272
+pop
+push -5372
+push 9486
+push -3850
+push -2546
+push 9426
+min
+push -5796
+push 8740
+push 298
+pop
+push 9178
+push 2365
+min
+push 3762
+push 1173
+push -1370
+pop
+pop
+push 7714
+push -552
+push 9041
+push -501
+push -1899
+push 717
+pop
+push -8718
+push -5269
+push -4677
+push 6556
+push -7575
+push 9464
+min
+push -7584
+push 691
+push -7915
+push -912
+push -9088
+push -2289
+push 4972
+push 3283
+push -4531
+push -1333
+min
+push -5396
+push 7798
+pop
+pop
+push -9989
+push 2884
+push -664450937
+push 7319
+push -1784
+push -8606
+push 1133
+push 6126
+push -5506
+push -1605
+push 4780
+push -9266
+push -6854
+push 874
+push -9749
+push -1049
+push 8382
+push -5821
+push 7763
+push 1885
+min
+min
+min
+push -8170
+push 508
+push 4487
+push -8545
+push -7448
+push -6990
+push 4589
+push -5093
+push 1086
+push -4992
+push -1452
+push -8095
+push -308
+push 5119
+push -4144
+push 3968
+push 6416
+pop
+push -36
+pop
+push -7459
+push 6576
+push -7545
+push -8761
+push 8520
+push 1708
+push 8203
+pop
+push -4947
+push 2503
+pop
+push -9805
+push 5819
+push -4313
+push 1548
+push -1262
+push 9789
+push -3039
+min
+push 9937
+push 4152
+pop
+push -5698
+push -8630
+push 3274
+push 2306
+push 4394
+pop
+push 2349
+push 2759
+push -2781
+push -9
+pop
+push -4879
+push -4020
+pop
+push -6126
+push 4428
+push -8767
+min
+pop
+push -2821
+push -6529
+pop
+push -8972
+push 6080
+push 1822
+push 4335
+push 57724974
+push 1
+push 3984
+push 1078
+pop
+push 5738
+pop
+pop
+push -296
+push -8109
+pop
+min
+push 4901
+push 1300
+push 1999
+push -5562
+min
+push 6934
+push -1171
+min
+push 88
+push 905
+push 8244
+push 2432
+push -5671
+push -8890
+pop
+push 58
+push 9472
+push -507
+pop
+push 8863
+push -2710
+push -5977
+push -7937
+push -9902
+push -9037
+push 1464
+push 6257
+push -5761
+push -567
+push 4330
+push 480
+push -2247
+push -5176
+push -3345
+push -1826
+push 6935
+push 630
+push 3232
+push -3296
+push 2264
+pop
+push 2469
+pop
+pop
+push 5574
+push -7765
+push -2547
+push 8974
+push -672
+push -1110
+push 5562
+push -309518208
+pop
+push -6079
+pop
+push -3739
+pop
+push 6527
+push 3550
+pop
+push -8844
+push -2532
+push -9958
+push -8932
+push 7629
+pop
+push 7023
+push 9815
+push -9521
+push 1773
+push -3648
+push -3890
+push 4842
+push 813
+push -247746786
+pop
+push -8278
+push 9317
+push 4021
+min
+push 9111
+push -9977
+push 889
+push 9963
+push 9340
+pop
+pop
+push -2086
+push 6326
+push -1355
+push 6953
+min
+push -9631
+push -146737761
+min
+push -1237
+push 9252
+pop
+min
+push 4284
+min
+push 3790
+push -1249
+push 166103521
+push -1122
+pop
+min
+push -8669
+min
+pop
+push 8224
+push 2880
+push -5212
+pop
+pop
+push 6370
+min
+push 1756
+push -7688
+pop
+pop
+push -4451
+min
+push 6419
+push 5348
+push 4332
+push 643
+pop
+pop
+push 4140
+pop
+push -4088
+push -9050
+push 4125
+push 3923
+push -5132
+push 5142
+push -5007
+push -528
+push 6401
+pop
+push -2298
+push -395601761
+push -7771
+push 3188
+push 9197
+pop
+push 8095
+push 2372
+push 8978
+pop
+min
+push -5416
+push -2245
+min
+push -8589
+push 7018
+min
+push 1165
+push 5041
+push -8735
+push -4084
+pop
+push -9794
+push 5914
+min
+pop
+push 8762
+push -8497
+min
+push -6467
+push -5052
+push 1555
+push -2714
+push -5754
+push -3919
+push -9816
+push 8713
+pop
+push -6202
+min
+push -6412
+push -2301
+min
+push 7977
+push 7857
+push 2671
+push -7581
+push 5943
+push -9663
+push 5037
+pop
+push -2851
+push -1142
+push -5795
+push -9544
+pop
+push 4879
+push -3817
+push 9603
+push -5765
+push 1235
+push 8623
+pop
+push -3500
+push 1191
+push -4708
+push 9344
+push -8784
+push 5883
+push 3422
+push -2431
+push 4306
+push -4969
+push -3940
+push -1828
+push -454
+push -4140
+push -4168
+push 6157
+push 7558
+push -751
+push -6575
+push -2737
+push 6865
+push 9459
+push -7514
+push -777404397
+push -2610
+push -8640
+min
+push 2135
+min
+pop
+push -1003
+push -95
+push -6727
+push 157
+push 3088
+push -2757
+push 4021
+pop
+push -7479
+push -279
+push -7198
+pop
+push -2958
+push 1428
+min
+push -1516
+push -2312
+min
+push 8713
+push -3569
+pop
+push 7505
+push 5637
+pop
+push 6160
+push -7943
+push -526
+pop
+push 7706
+push -792
+push 6873
+push -4835
+push 3052
+push -1532
+push 9906
+push 4604
+push 1494
+pop
+pop
+push 1327
+push 2641
+pop
+push -2106
+min
+push -2456
+push 9790
+push -868
+push -1360
+push -6897
+push 6650
+push 8390
+push -4637
+push 8646
+pop
+push -7066
+push -9930
+pop
+pop
+push -8405
+min
+push 3423
+push -3200
+min
+push -1104
+pop
+push -2084
+push -1104
+push 7469
+push -1517
+min
+min
+min
+push 6827
+push 767
+pop
+push 4248
+pop
+push 5434
+push 6960
+push 776388263
+pop
+push 5177
+push 1971
+pop
+push -3553
+push 8185
+push -4452
+push 7923
+push -1630
+push 3235
+push 9568
+push -8275
+push 8706
+push -4512
+push 3087
+push 4436
+push 6921
+push -5854
+push 3414
+pop
+push 6961
+min
+pop
+push 695
+push 6673
+min
+push 998
+push 3750
+push 1692
+push -8510
+push -9947
+push 1530
+push 1
+push 8554
+push 1037
+min
+pop
+push -2001
+min
+push 6949
+push -5392
+push -2012
+push -7607
+push 9575
+push 3008
+push 9731
+push -6890
+push 426
+push -7703
+pop
+pop
+push 894
+min
+push -1408
+push -8679
+push -9362
+push 6762
+push 661
+push -6127
+push 657330717
+push -2784
+push -4202
+pop
+push 1815
+push -9023
+push -5240
+min
+pop
+push 7299
+push -2382
+push 5308
+push 6610
+push 1294
+push 5766
+push -6497
+push 5081
+push -154
+push -7870
+push 805
+push 7284
+push -7337
+push -219
+pop
+push 6795
+push -641
+push 6591
+push -9955
+push -2520
+push 2196
+push -3767
+pop
+push 8288
+push -9968
+push 6673
+pop
+push -8390
+push 7820
+push -9740
+push 8961
+min
+push -1619
+push 4296
+pop
+pop
+min
+push 6558
+push -7654
+push 5800
+pop
+push 5086
+min
+push 7109
+push 1059
+push -6645
+pop
+push -9174
+push 5812
+push 3317
+pop
+push 2957
+push 4706
+push 4200
+push 6839
+min
+push -5443
+push 3022
+push 1525
+push -9450
+push 9264
+push 7664
+push 7909
+push 1633
+push 9694
+pop
+push 3078
+push 6718
+push 7367
+min
+push 1069
+push -8895
+push 4809
+push -3532
+pop
+min
+push -4627
+push -7029
+push -5197
+push 3201
+min
+push -70
+push -11645594
+push -2349
+push -3511
+push -2801
+push 5424
+push 9209
+push 3996
+pop
+push 8851
+min
+push 2491
+pop
+push 479
+push -3212
+push 2522
+min
+min
+push -406222466
+push -6720
+pop
+pop
+push 6987
+pop
+min
+push -8462
+push 9518
+push 5516
+push -8448
+push 6310
+push -6467
+push 6129
+pop
+push -2557
+pop
+push 8211
+push -8329
+push -4008
+push 609
+push 7504
+push -9517
+push 6955
+push -9650
+push 5420
+push 7620
+push 7506
+push 4781
+min
+push -523220275
+push 5309
+push 6889
+push 7265
+push 2606
+push -3251
+push -4448
+push -3153
+push 8516
+push 5204
+push 2095
+min
+push 6149
+push 8292
+push 8787
+push -3018
+push 7768
+push -4013
+push -7803
+push -4140
+push -2956
+push 8174
+push 3117
+push -2258
+push -2655
+pop
+push 496
+push -608979567
+pop
+push 2995
+pop
+push 5631
+push 6356
+push -7125
+push -6673
+push -2071
+push -9834
+push 7186
+push -3958
+push -1669
+push -1085
+pop
+push -4353
+push -165
+push -3793
+min
+push 9022
+push -8411
+push -1511
+push 217
+push -8940
+push 5195
+pop
+push -6468
+push 7807
+push -7597
+pop
+push -1012
+push -8763
+push -133
+push 3229
+pop
+push 592
+push 482268091
+push 5217
+push -3764
+push -4150
+push -9270
+pop
+push 903
+push -6308
+push -882
+push 5731
+min
+push -4211
+push -840
+push 659
+push -8635
+push -2758
+min
+push -363
+min
+push -9607
+push 8222
+push -5032
+push 3321
+push -1259
+min
+push -9434
+push 3951
+push 3383
+pop
+push 8737
+push 6511
+push 7309
+push 4865
+pop
+push 1602
+push -1359
+min
+min
+push 8799
+push -2572
+push 5232
+push -4914
+push 311
+push -8452
+pop
+push -4861
+push 6088
+pop
+push 6828
+push -988
+push 9273
+push 7552
+min
+push -5391
+push -7411
+min
+min
+pop
+push -8049
+push -400
+pop
+push -7540
+push -9405
+push -5312
+push 5828
+push 3043
+push 1335
+push 9866
+pop
+push 4033
+push 3723
+push -2529
+push -6120
+min
+push 3995
+pop
+push -202
+push -6503
+push -3756
+push 9290
+push 5114
+push 4255
+pop
+push -9336
+push 8357
+push 6227
+min
+pop
+push 3387
+push -3355
+min
+push 4482
+pop
+min
+push -8920
+push 9550
+push -520
+push 9012
+pop
+min
+min
+pop
+push 744
+push -7977
+min
+push 3720
+push -5
+push -2036
+push -7597
+push 9864
+push -8655
+push 5822
+push -9160
+push -1106
+min
+push -4261
+pop
+push 3433
+pop
+push -8135
+push 7906
+pop
+push -5416
+push -6003
+push 2068
+push 8902
+push 9250
+push 7855
+push 794
+push -5102
+push -243
+push 2443
+min
+push -3677
+push -5235
+push -2043
+pop
+push 7223
+min
+push -1575
+push -7854
+push -2269
+pop
+min
+push 8477
+push -6394
+push -6089
+min
+push -6043
+push 1466
+pop
+push 4255
+push 2553
+min
+pop
+push -9855
+push 6686
+push -7212
+push 9998
+push -143
+min
+push -2628
+push 5358
+push 7662
+push 9175
+push -3896
+push -7584
+push -6691
+push -1781
+push -3184
+push -9956
+push 6485
+push 887
+push -8339
+push 1691
+push 6803
+push -2538
+push -3490
+push 1284
+push -8614
+push 2121
+pop
+push -3343
+push -2141
+push 5479
+push 4387
+push 9723
+push 7628
+push 3168
+push 274
+push 7341
+push 5982
+push 344750624
+push 9641
+push -3954
+push 6371
+push 7569
+push -5581
+pop
+min
+push 5426
+pop
+pop
+push 8359
+pop
+pop
+pop
+push 6884
+push -4401
+push 7661
+push 2238
+push -930499158
+push -9476
+push -4876
+push 156
+push -413
+pop
+push -8287
+min
+push -8824
+push 1881
+push 5740
+min
+push 850
+push 6003
+push 669139939
+push 9356
+push -5156
+min
+push -9222
+push -8895
+push 6552
+push -3582
+push -6089
+push 7525
+push -738
+push 556
+pop
+push 5782
+push -411
+push -6412
+push -9850
+push -2347
+push 1758
+push 838
+push -9433
+push 4462
+push -8336
+min
+pop
+push 507
+push -7247
+min
+min
+push -6259
+push 8422
+push -7564
+pop
+push -7097
+push 5624
+push -684366108
+push -7029
+push 9935
+push 545370092
+min
+push -217738010
+min
+push 4530
+min
+push -1705
+push 6245
+push -5243
+push 1654
+min
+push -4429
+push 2367
+min
+push 4482
+pop
+push -2698
+push -4896
+min
+min
+push -817703013
+push 7557
+push 7161
+pop
+push -5343
+push 4542
+push -4347
+push 4850
+push 3591
+min
+push 4697
+push -917
+push 4600
+push 2511
+push 9249
+push -870294992
+push -6663
+push -8203
+push -9882
+push -54
+push -4658
+push -8560
+push 9219
+push -3332
+push -3327
+push -5616
+push -6639
+min
+min
+pop
+push 997
+push -895
+push -1778
+pop
+push 3464
+push 8067
+push 903
+push -712327033
+push 2390
+push 6207
+push -931
+push 3163
+push 1470
+min
+push -4268
+push 5482
+push 5613
+push -7103
+push -4295
+push 8316
+push 7787
+push 7677
+min
+push -7986
+push 1147
+push 5787
+pop
+pop
+push -3738
+push -6194
+push -5404
+pop
+push 2248
+push 7384
+push -6986
+push -851
+push -1003
+push -3269
+push 7120
+push 6910
+push -4450
+push 4513
+push 2459
+pop
+min
+push 6705
+push 9376
+push 7737
+push -983
+push -5844
+push 1071
+pop
+min
+pop
+push 1783
+push -8156
+push -8260
+min
+push 364
+push 8343
+push 4339
+push -8401
+push -4275
+push -8198
+pop
+pop
+push 1888
+push -8760
+min
+min
+push -7063
+push -7933
+push 9245
+push 5270
+push 9633
+pop
+push -526
+push -4235
+pop
+min
+push -4518
+pop
+push -2470
+push -8741
+push -8814
+push -3656
+pop
+min
+push -4652
+push -3542
+push 6425
+push -4976
+push 8271
+pop
+push -6681
+push -7289
+push 3373
+pop
+push -6057
+min
+push -1066
+push -461645518
+push -542506176
+pop
+min
+push -2514
+push 31
+push -771
+push 6780
+push -8965
+push -3880
+pop
+push -2006
+push -7506
+push -4200
+push -3575
+push -9411
+push 7282
+push 5551
+push -5835
+push -4603
+push -6519
+push 5724
+push -7438
+push 6044
+min
+push -1278
+push 1259
+pop
+push 3315
+push 9599
+min
+push -3433
+push -9253
+push -5262
+push -671
+push -7742
+min
+min
+push -784
+push 4994
+push -7722
+push -1886
+push 1696
+min
+push -3147
+pop
+push -9172
+push -6841
+push 1134
+push -5500
+push -532
+push 395
+pop
+push -2360
+pop
+push 2522
+push -9966
+push -1099
+push 428
+push 2994
+push 4369
+pop
+push -918051346
+push 6205
+push 4804
+push -5866
+min
+push 9557
+push -4738
+push 596
+push 1173
+push -287200787
+push 7250
+push -8710
+push 2579
+push 1315
+min
+push -6757
+push 2282
+push 6200
+push 9665
+push -5817
+push 2053
+pop
+push -9235
+push 7681
+push 9198
+min
+pop
+pop
+pop
+push 2415
+push 9004
+min
+push 5641
+push 6167
+push -5526
+push 6155
+push -2497
+min
+pop
+push -6784
+push 2955
+push 8169
+min
+push -820
+pop
+min
+push 4543
+push 4802
+push -7705
+min
+push -2257
+min
+min
+push -6369
+push -6392
+push -8169
+push 2305
+push -9792
+push 7558
+push -8281
+push 5806
+push -4653
+push -3555
+push 4930
+push 5058
+push 8506
+push 5872
+push -5187
+push 7688
+push -3113
+push -994
+push -635
+push 661
+push 380
+push 3954
+push -2515
+push 6067
+push 1283
+push 1834
+push -763
+push -1255
+min
+pop
+push -3300
+push -6393
+push -8056
+push -1435
+pop
+min
+push -8731
+pop
+push -3813
+min
+push 4549
+push -6597
+push -8380
+push -288
+push -299
+push 628
+push 4045
+min
+push 2576
+push 8183
+push 4607
+pop
+min
+pop
+push 9397
+min
+min
+pop
+min
+push -9683
+push 7281
+min
+push -3
+min
+push 9076
+push -9815
+push -1580
+push 7117
+push 3936
+push -1772
+push 4119
+push 4501
+pop
+min
+push -2525
+push -4619
+push -7206
+push -6463
+push 3997
+push 8494
+push -543
+pop
+min
+push 3549
+push 733
+push 7203
+pop
+push 7557
+push 2609
+push -8427
+push -2252
+push -8034
+push -4261
+push -278
+min
+push 7423
+push -7216
+push 7937
+push -6132
+pop
+pop
+push 6675
+min
+push -4596
+push -7228
+push -7245
+push -3506
+push -1094
+push 7238
+push 8516
+push -7240
+push 7335
+push -4471
+push 8667
+push 2612
+push 5281
+push 6067
+push -9204
+push -682228098
+push 7155
+push 423
+push -2599
+push 7822
+pop
+push -7968
+push -2243
+push 1735
+push 5425
+push -6626
+push 7080
+push 6162
+min
+push 4958
+min
+push 9544
+push 3745
+pop
+min
+push -2424
+min
+min
+pop
+pop
+push -5112
+pop
+push 2425
+min
+push -1841
+pop
+push -9525
+push 1547
+push 2461
+push 3097
+push 6898
+push -313
+push 5690
+push 3626
+push 7009
+push 5833
+push -3411
+pop
+push -2044
+push 3970
+push -6835
+min
+push 6204
+push 9319
+pop
+push 3066
+push -5681
+push 394834514
+min
+push -3892
+push 9761
+push 4122
+min
+push -5282
+push 6116
+pop
+push 104
+push 367985701
+push -9196
+push -6274
+push 542
+push 7409
+min
+min
+push -8802
+push -3122
+push -7531
+push 1287
+push 1060
+pop
+push -7796
+push -4193
+pop
+push 8627
+push -3694
+min
+min
+push 2146
+push 720
+min
+push -6691
+push -9137
+push 3772
+push 1114
+push -9580
+push 1708
+push 6253
+push -8955
+push 5821
+push -3386
+push -2354
+min
+push -3452
+push 5721
+push 2899
+push -7189
+min
+push 8304
+push -7723
+push -6996
+push 5139
+push -8579
+min
+push -9198
+push -582
+push -6508
+push 799
+push -7527
+push 9619
+push -7727
+pop
+push -8649
+push -4897
+push 6675
+min
+push -4203
+push -2732
+min
+push 9941
+push -6313
+push 2928
+push 9854
+push -7110
+push 298
+pop
+push 6682
+push 9505
+min
+push -7722
+push -7268
+push 6323
+push 602
+push -1888
+push -6907
+push 655
+push 9229
+push 2959
+push 340
+push -6219
+push 8644
+push 1347
+push 8685
+pop
+pop
+push -9602
+push 584
+push 297819816
+push 6920
+push 5610
+push 9673
+push -7563
+push -9748
+push 4989
+push 7798
+push -9660
+push -9170
+push -9799
+push 7128
+push 6737
+push -5527
+min
+pop
+push -6764
+pop
+push -3311
+pop
+push -4793
+pop
+push 9192
+push -8962
+min
+push -698181293
+push 2680
+push -5240
+push 9014
+min
+min
+min
+push -14
+push 4461
+push 3177
+pop
+pop
+push 7423
+pop
+push 9051
+push 357411991
+pop
+push 9912
+push 3579
+push 3819
+push 170
+push 7399
+min
+push 9047
+push -1540
+pop
+push -5297
+push 2789
+push -7458
+push 5584
+push -179
+min
+push 1902
+push 6825
+min
+push -6499
+pop
+push 6951
+min
+push 1705
+push 9588
+pop
+push -3315
+push 9553
+push -9556
+push -5736
+push 1669
+min
+push 590
+min
+push 2035
+min
+push -4964
+push -9870
+push -2363
+push -314
+push -4746
+push -3368
+push -2488
+push 6009
+pop
+push -8555
+min
+push -809
+pop
+push 3566
+push 8547
+push 1158
+push 8374
+pop
+min
+push -8686
+push 2383
+push 154
+push 8823
+push 5361
+push -6931
+pop
+push 6956
+push 6626
+min
+pop
+push 1726
+push 8638
+push 4131
+pop
+pop
+push -6792
+push -93593309
+push -1780
+push -6152
+push -6745
+push 2691
+push 55
+pop
+pop
+push 3448
+push -9505
+pop
+push 8538
+push 1425
+push 3105
+min
+push -3677
+push -6790
+min
+push -9143
+push 6699
+push 721930516
+push 9407
+push -4727
+push 9181
+push -8218
+push -5292
+push -6919
+push 1289
+push -563
+push 3963
+push 8485
+push 3993
+push -5533
+push -6871
 pop
 push 8323
+push -6716
+pop
+push -585666238
+push -4838
 min
+push -747
+push -2095
+push -2107
+push -3736
+pop
+pop
+push 4977
 min
-push -8190
-push -6210
-push 3963
-min
-pop
-min
-pop
-pop
-push 7279
-min
-pop
-min
-push 8026
-min
-push 9042
-pop
-min
-push -4985
-min
-push 8103
-push -8774
-push -6086
-min
-push -1342
-push 6358
-min
-min
-push 1038
-min
-push -8467
-pop
-pop
-min
-pop
-push -1951
-push 3862
-pop
-pop
-push 8015
-pop
-min
-pop
-push 6850
-push -6596
-min
-push 1415
-push 3488
-push 4148
-push 7332
-pop
-min
-min
-push -8231
-push -4513
-push 6580
-min
-push -8714
-pop
-min
-push -1838
-pop
-pop
-pop
-pop
-push 5684
-push -4854
-push 5186
-push 6242
-push 7503
-min
-pop
-min
-push 8670
-push 5151
-push 3184
-pop
-push -2878
-push 6053
-pop
-min
-min
-pop
-pop
-push -3069
-pop
-push -7732
-push 1728
-push 1531
-pop
-push -5034
-push -4184
-push -1460
-pop
-push 6779
-pop
-push 9010
-push 3576
-pop
-pop
-push 708
-min
-min
-push -2339
-min
-push 6851
-min
-push -2569
-push -5053
-push 2479
-min
-push -5207
-pop
-pop
-push 6727
-push -109
-pop
-min
-pop
-min
-push 3934
-pop
-push -363
-push -1151
-pop
-push -2487
-push -1714
-push -9367
-pop
-push -6401
-push -8193
-push 8083
+push -5526
+push 2487
 min
 min
 min
+push -618
 pop
 pop
-pop
-pop
-min
-min
-push -3393
-push 9097
-push -1870
-min
-pop
-push 7510
-push 7589
-push -1130
-push -4823
-push 9717
-min
-push -8288
-push 5960
-push 3020
-pop
-pop
-pop
-push 63
-pop
-push 6472
-push -1221
-push 4861
-pop
-push 2347
-pop
-push -5893
-pop
-push 5863
-min
-min
+push -5952
+push -9771
+push 1963
+push -1701
+push 2350
+push 8826
+push -9029
+push -3538
+push -9419
+push 7011
+push -9421
+push 20181205
+push -9087
+push 1505
+push 5480
+push -2880
+push -2882
+push 3051
 min
 pop
-push -290
 min
-min
-push 9244
-pop
-push -6354
-push -2383
-min
-min
-push -4681
-push -4568
-push 9215
-push -7266
-pop
-push 7036
-pop
-push 9534
-push 5217
-min
-push 430
-pop
-push 7147
-pop
-min
-push 4147
-push 6587
-min
-push -575
-push -2809
-push 9978
-push -7570
-push -6328
-push 7206
-pop
-min
-push -6468
-push -8080
-pop
-pop
-pop
-pop
-push 6348
-push -8452
-min
-push -3707
-push 9905
-push 1894
-push -8182
-push -3546
-pop
-pop
-min
-push -9346
+push 234
 min
 pop
-push 4145
-pop
-push -7929
-push 7821
-push -2154
-push 9041
-pop
-push -7944
-pop
-push 5539
-push -4998
-pop
-pop
-push -4340
-pop
-min
+push -906136390
 min
 pop
-push -7995
-min
-push -2512
-push 6457
+push -3297
+push -8768
 pop
+push 4615
+push -2852
+push -8612
+push -8690
+push -7762
+push -4891
 min
+push 8876
+push 8693
+push 6918
+push -7852
+push -7331
+push 1755
+push 2458
+push 353685426
 pop
-push -2142
-push -6485
-push -6595
-pop
-pop
-push 8145
-min
-min
-push 3222
-min
-pop
-pop
-push -8012
-push -8235
-push 6276
-push 2586
-push -3909
-push -29
-min
+push 2625
 min
 pop
-push -6539
+push -6142
+pop
+pop
+pop
+push 1286
+push -8141
+push 8431
+push -570
+push 753
+push 5102
+push 7470
+pop
+push -1347
+push -2988
+push 5590
+push -6606
+push -1550
+push -2599
+push -7970
+push 132
+push -1141
+push -8927
 min
+push -8352
+push 186
+push 7604
+push -448
+push -273
+push 5339
+push -856
+min
+push 8200
 pop
 pop
-push -8575
-push -5433
+push -6368
+push -769
+push -2320
+push 6413
+push -7571
+push 3864
+push -1686
+push 5880
 pop
-push -8106
-push -2899
+min
+push -128606151
 pop
+push 4056
+min
+push 8914
+push 5681
+push 224
+min
+push -3525
+push 1373
+push 6141
+push -7951
+push 402
+push -4096
+push 673
+push 4104
+push 3274
 pop
-push 3758
-push -4660
-push 3503
-push 2511
+min
+push 8508
+push -4359
 pop
-push -1816
-push 3637
+push 850
+push 5967
+push -7818
+push 1752
+push -1562
+push 6059
+push 857
+push -6085
+push -7054
+push 4034
+push 720
 pop
+push -2560
+push 9691
+push -4960
+push -3476
+push -9274
+push 9368
 push -4275
-push -4553
-push 1581
+push 20
 min
+push 5033
 min
+push 6314
 pop
-push 1802
-min
-push 3251
-push 5259
-min
-min
-push 5230
+push 8418
+push 4979
+push 6094
+push 6685
+push -1965
+push 3072
 pop
+push -1395
+push -5520
+push -7342
+push -7280
 min
-push -7765
-push 8846
-min
-pop
-pop
-min
-pop
-push -8397
-push 3997
-push 7548
-push -2620
-min
-pop
-push -2216
-pop
-push -4713
-push 5417
-push 2236
-push -3622
-min
-min
-min
-push 8324
-push 8103
-push 1124
-push -2201
-min
-min
-push 9666
-pop
-min
-push 8838
+push -8701
+push 810
+push 9875
 pop
 pop
+push 4199
+push -2855
+push 9472
+push -5200
+pop
+push -1770
+push 8329
+push 4560
+push 6629
+push 8162
+push 2684
+push -3335
+push -2011
+push 7138
+push 3321
+push -777
+push -8830
 min
+min
+push 4288
+push -9253
+push 8482
+push 3611
+pop
+push -2801
+pop
+push -5972
 pop
 pop
 min
+pop
+push -4518
+push -508
+push -7184
+push 9408
+push -3003
+push -9590
+push -25
+push -2121
+push 9972
+push -1928
+push -3238
+push 9755
+push 4730
 min
-push -1662
-push 7805
+min
+push -9558
+push 7996
+push -6075
+push 7462
 min
 min
+push 787056725
+push -9267
+pop
+push -5120
+push -6192
+pop
+min
+push -331
+pop
+push -4928
+push -6324
+push -6299
+pop
+pop
+push -8642
+push 2168
+push 6640
+push 3204
+push -115
+push 9723
+push 1655
+push 7061
+push 9376
+push 4184
+push -763
+min
+pop
+push -3383
+push -501
+min
+push 8650
+push -9217
+push 3883
+min
+push 3587
+push -6542
+push -4608
+push -8949
+push 5833
+push 4108
+push 5751
+push 2245
+push 8412
+push 6369
+push 1630
+push -484
+push -3897
+push 5182
+pop
+push -5165
+pop
+push -706
+push -5032
+push -7131
+push -3951
+push 319057663
+pop
+push -9308
+push 6079
+push 4964
+push -428
+push -5642
+push 7483
+push 8334
+push 7542
+push 7850
+min
+push -7670
+push -5974
+push -1969
+pop
+push 6315
+push 8918
+push 8815
+min
+push 1320
+push 4827
+push 9751
+push 4303
+push 2125
+push -2273
+push 6171
+pop
+push -2091
+min
+push 4562
+push 3277
+push 4255
+min
+push -9599
+min
+push 5019
+push 8703
+push -2978
+push -16781883
+push 7631
+push -6185
+push -4312
+push -7976
+pop
+push -246285125
+push -9029
+push -4696
+pop
+push 4098
+push -7182
+push -5180
+push 6466
+push 2242
+push 5886
+push -3201
+push 4824
+push 8979
+push -8481
+min
+push 1235
+pop
+push -4106
+push 97
+push -4819
+push 7229
+min
+push 666
+push -5870
+push -8858
+min
+push -5705
+push 1828
+push 9933
+push -6999
+push 437911962
+push -5835
+min
+push 4253
+push 9297
+min
+push 5435
+push -7725
+push -7785
+min
+push -6055
+push -9996
+push -5831
+push -8830
+pop
+push 5375
+push 97096983
+push 5502
+push -7007
+pop
+push -8555
+push 5058
+push 8722
+push -7319
+push -1811
+push -3766
+pop
+push 4778
+min
+push -1348
+push -6905
+push -7027
+push 3430
+pop
+push 9864
+min
+push 8700
+push 7198
+push -5882
+push 5612
+push -5596
+push 347
+push -7454
+min
+push 1089
+push -1468
+push -6932
+min
+push 5292
+push -733
+pop
+pop
+push 1308
+min
+push 7414
+push 4041
+min
+push -9226
+push 4378
+push -6789
+push -3017
+push 505
+push 764
+push -465
+push -1712
+push -1616
+push -7427
+push -6895
+push -1508
+push 8186
+push -620
+push 8940
+push 1105
+push 5467
+min
+pop
+push -502
+push 2273
+push -6601
+push -8871
+push -8033
+pop
+push 6280
+pop
+push -2482
+min
+push -4814
+push 962
+push -6933
+pop
+push 876
+push -7832
+pop
+min
+push -8532
+pop
+push 6625
+push -1421
+pop
+pop
+push -7812
+push -340
+min
+push -3414
+pop
+push 6569
+push -1561
+push -1602
+push -2599
+min
+push 19562377
+push 625
+pop
+push -5869
+pop
+push -5047
+push 9931
+push -6787
+push -4589
+min
+min
+push 6926
+pop
+push -6982
+push -9279
+push 1527
+pop
+push -8479
+push -1271
+push -1775
+push -3494
+push 2329
+push -9899
+push -6997
+min
+push -7423
+pop
+pop
+push 4693
+push -4293
+push 2848
+push 2521
+push 5062
+push 4906
+pop
+pop
+min
+push -627
+min
+push 2433
+push 4033
+push 4172
+push -2728
+pop
+push -553700516
+push 1054
+push 453939736
+pop
+min
+push -6258
+push 9440
+push -953
+push -8738
+push -5826
+push -7174
+push -717894045
+pop
+push 3952
+push -7842
+push -8322
+push -8619
+push 2334
+push 3463
+push -2240
+push 3042
+pop
+min
+pop
+min
+push 3530
+push 5971
+min
+push 5704
 push 1944
+push -8299
+push 7061
+push 8010
 min
+push -9182
+push 9895
+push 9712
 pop
-push 4880
-push -8303
-push -6637
-push -203
-push 6660
-min
-push -4564
+push 8293
+push 8115
+push -4009
+push 6696
 pop
-min
 pop
-push 3722
-push 7673
-push -4815
-pop
-push 6188
-pop
-push -3666
-push 526
-min
-pop
-push -4333
+push -7439
+push 7103
 min
 min
-push 1946
-push -8454
 pop
-push 3110
+push 7712
+push 7167
+push -1513
+push 2934
+push -1862
+pop
+push -7587
+push 299
+pop
+push -1517
+push 3669
+push -3274
+push -7923
+push 4022
+push 3708
+push 1800
+pop
+push 2298
+pop
+push 616
+pop
+pop
+push 6873
 min
-push -8430
-push -3503
+push 1896
+push -9500
+push -5665
+pop
+push -458
+push -1048
+push -8309
+push 8300
+push -2424
+push -3149
+push -6422
+push 8799
+pop
+push 9238
+push 8297
+push -9479
+push -9905
+push -3652
+push 8722
+push -4195
+push 5620
+min
+push 5096
+push -7440
+push 7507
+min
+pop
+push -4879
+pop
+push 5572
+push 6955
+min
+push 8748
+push -8202
+push 3654
+push 5203
+pop
+push -2793
+push 3092
+push -1645
+push -541
+push 6729
+push 7867
+pop
+push 5192
+push -5092
+push 7482
+push 8113
+push -9586
+push 3535
+push -767
+push 1885
+pop
+push 1593
+push -1012
+push 187
+push -1490
+push 9944
+push 1572
+pop
+pop
+push -3149
+push 353
+push -4709
+min
+push 8313
+push 5608
+push -5638
+min
+push -9953
+push 5780
+push 3331
+push -2518
+push 1731
+push 6599
+push 4361
+pop
+push -8719
+pop
+pop
+min
+push -6685
+push -1325
+push -5388
+push -281748644
+min
+push 436799732
+push -2765
+min
+push -5000
+push 8092
+pop
+push 5079
+pop
+push 6919
+min
+push -8282
+pop
+push 5713
+push -1637
+push -7253
+push 346834143
+push 2955
+push -3489
+push -3091
+min
+push 5693
+push -3571
+push -191
+push -8759
+push 6397
+push 8164
+min
+pop
+pop
+push 544
+push 7905
+push 6438
+push 1849
+push -347
+push 8550
+push 5568
+pop
+push -2508
+push -1091
+push 3564
+push 8454
+push 5860
+push 7524
+push 5140
+push -1394
+push 1361
+push -1023
+push -8781
+push 5897
+pop
+push -4145
+push -3513
+push -9517
+pop
+push -5188
+push -1456
+push -1562
+push -4647
+push 7233
+push -81
+push -514
+min
+push -9559
+pop
+min
+push -1864
+push -9877
+push -6997
+push -6514
+push -5276
+push -2245
+push -9618
+push -6973
+push -3563
+push -8091
+pop
+push 3038
+pop
+push 4107
+push -6575
+min
+min
+push 2783
+push 7957
+push -4541
+push -3235
+push 4505
+push -4630
+push 6404
+min
+push 31
+push 9036
+min
+push -819203828
+push -1990
+pop
+push 4466
+push -2815
+min
+push 3415
+pop
+push 3855
+push 5786
+push -2750
+min
+pop
+push 4459
+push -3974
+push 7498
+push -7738
+pop
+push -1013
+pop
+pop
+push 6996
+push -9088
+push -618269605
+min
+min
+min
+pop
+push -9552
+push 1036
+min
+pop
+push 5452
+push -9948
+push 7219
+push -9792
+push 3532
+push -6428
+push 8718
+push 3802
+push 655
+min
+push 4603
+push 696
+push -7491
+push 5467
+min
+push 6197
+min
+push 916
+push -2289
+push 7127
+push 2555
+pop
+push -5148
+push 1528
+push -7111
+push 4271
+push 8993
+push 9808
+push -8922
+push 4499
+push -5262
+push 1081
+push -4505
+pop
+push -5089
+push 452
+push 8322
+pop
+push -1292
+push 9840
+min
+push -9569
+push -7577
+pop
+push -3522
+push -8170
+push 9897
+push -9841
+push -68
+push 2203
+push 7715
+min
+push 292
+min
+min
+min
+push -3159
+push -1632
+pop
+push -8630
+push 1222
+min
+push -2030
+push 5867
+push 1632
+push -7141
+push -9521
+min
+push -4069
+min
+push 7772
+push 6843
+push 9242
+push -5341
+push -9678
+push -8301
+push -1397
+min
+push 7665
+push -7735
+push -7466
+push -373
+min
+push -3567
+push 7382
+push -1658
+pop
+push -7974
+push -4556
+push -5389
+push -1263
+push -1497
+push 9762
+push 2350
+push 1658
+pop
+push 9765
+push 4601
+push -2779
+push 7692
+push 7277
+push -7346
+pop
+push -5524
+pop
+push 2871
+push -1397
+push 5128
+push -3702
+push -9701
+push -9083
+push 4274
+push -491687648
+push -7027
+push 1587
+min
+pop
+push 787
+push -1708
+push 5197
+push 846518261
+push -404
+push -3322
+min
+pop
+pop
+push -4505
+min
+push -3873
+push 6843
+push 633
+push -5665
+push 2546
+push 7773
+push 9122
+push -7526
+push -8090
+pop
+push -5788
+push 4914
+push 6213
+pop
+push -9535
+pop
+min
+pop
+push 8647
+min
+push 1929
+push 6031
+push 5408
+pop
+min
+push -7806
+push -1075
+push -1514
+pop
+push 5441
+push 5427
+push -7871
+push -3569
+pop
+push -4118
+push -9781
+push 4563
+push 389
+push 418935721
+push 3602
+push 7289
+pop
+pop
+min
+push 6595
+push -308
+push -6920
+push -3800
+push -5019
+push -6958
+push -2759
+push 1595
+push -1209
+push 7284
+push 7183
+push 856
+push 8902
+push 1280
+push 7412
+push 6580
+push 3641
+push 9753
+min
+push -4277
+pop
+min
+pop
+push 3893
+push -776
+min
+push 4172
+push -4929
+min
+push -7807
+push -811862853
+push 7829
+push 3216
+push -7427
+push -9640
+pop
+push 532
+push 5194
+min
+push 297
+push -332
+push 536
+push -7417
+min
+pop
+pop
+min
+push -7708
+push -9845
+push -1297
+pop
+pop
+push 975227568
+min
+push -3073
+push 8761
+push 7740
+push 1679
+push -9484
+min
+push 2410
+push 4433
+min
+pop
+push -8081
+pop
+push 26
+push 4119
+pop
+push 8729
+push -547
+push 5067
+push -3754
+push -6219
+push -2721
+push 7117
+push -9229
+push -6605
+push 6138
+pop
+pop
+min
+push -7230
+push -9083
+push -7136
+push -591
+push 7803
+push -954771074
+push -7989
+push 7623
+push -9517
+push 192
+push 765
+push -2260
+push 8040
+push 9007
+pop
+push 3670
+push 5883
+push -396
+push -496313123
+push 6102
+pop
+push -2992
+push 8435
+push -8824
+pop
+push 5099
+push -2364
+push -5216
+pop
+push 132
+min
+pop
+min
+push 4283
+min
+push -5005
+push 1158
+pop
+push -2115
+push 5956
+push 580
+push 8785
+pop
+push 5950
+push 3300
+push 2260
+push 6451
+push 1638
+push -8885
+push -7003
+push 8685
+push 304
+push 7051
+push -1087
+push 2350
+push 6705
+push -6014
+push -4890
+push -1321
+push 1460
+push 1121
+push -2702
+push 4207
+push 1723
+push -2573
+push 1606
+push 6601
+pop
+push -2608
+push 5080
+push 6679
+min
+push 4611
+pop
+push -8907
+push -5458
+push 8517
+push -628
+push 7821
+push 5674
+push -5431
+push 3961
+push -685
+push -2475
+push 6720
+push 2793
+push -5120
+push -5384
+push -6643
+push 8136
+push 6181
+push -3695
+push -2746
+push -640
+push 9669
+push 9126
+push -8838
+push 6349
+min
+push -3104
+push -2967
+push 6572
+push -8400
+push 5859
+pop
+min
+push 4748
+pop
+push 9491
+push -2466
+pop
+min
+pop
+push 7914
+min
+min
+push 8727
+push -874
+push -3012
+pop
+push -1764
+push -6414
+push -3661
+push 4518
+push -807
+push 3574
+pop
+push 139
+push -1470
+push 9894
+push -2158
+min
+push 8046
+min
+min
+pop
+push 1904
+push -6506
+push 7417
+push 4816
+push -489
+push 389419381
+min
+push -4373
+push -4389
+min
+push -1859
+push 6578
+pop
+pop
+push 7496
+push 752421715
+push 2949
+min
+push 7859
+push -1301
+push 7339
+push 8548
+push 3337
+min
+push -3508
+min
+push 4264
+push 8047
+push 9089
+pop
+push 9777
+pop
+pop
+push 4885
+push -9546
+push 9783
+push 9654
+push -4221
+push 4532
+push -4704
+push -8055
+min
+push 7300
+push 5391
+push -3028
+push -9977
+min
+push -9611
+pop
+push -1652
+push -4920
+push -1958
+push -3976
+pop
+push 3445
+push 2807
+push -5974
+min
+pop
+push 5792
+push 8355
+min
+push 9185
+push 2334
+min
+push 9410
+push 4977
+push 951
+push -3277
+push 1618
+push 6360
+push -7252
+push -4743
 min
 push 3828
 min
-push 8190
-push -5513
-push 9702
-min
-push -9164
-pop
-pop
-push -2634
-pop
-push 2923
-min
-pop
-min
-pop
-push -1636
-push -3762
-min
-push 2277
-push 316
-pop
-push 8998
-pop
-push -9726
-push 1364
-pop
-push -8208
-push 939
-push 3830
-pop
-push 4387
-pop
-push -3615
-pop
-min
-push 8724
-push 4113
-pop
-min
-pop
-push -7504
-min
-pop
-push 9558
-push 9871
-push -2380
-pop
-min
-pop
-push 2761
-push 6417
-min
-push -8697
-push 498
-pop
-push -9775
-pop
-min
-min
-push 2240
-min
-min
-min
-min
-min
-push -8163
-push -5395
-push 4849
-push 455
-min
-min
-min
-push 6673
-push -9490
-pop
-pop
-push 5950
-min
-min
-push 8909
-push -3041
-push 412
-pop
-pop
-push -8885
-push 90
-push -2336
-min
-pop
-push 7465
-pop
-min
-push -4698
-push -137
-push 4080
-pop
-pop
-min
-push 3147
-push 9175
-push 3774
-push 6852
-pop
-push -4528
-min
-push -7336
-push 620
-pop
-pop
-push -6147
-pop
-min
-min
-pop
-pop
-push -1050
-push -6990
-pop
-push 6935
-min
-min
-pop
-pop
-push -6275
-push 9746
-push 7136
-pop
-pop
-min
-pop
-pop
-pop
-pop
-min
-push -5861
-push 4502
-pop
-pop
-push 6914
-push -9836
-min
-push -4011
-min
-push -647
-min
-push -6650
-pop
-push 1183
-push 4017
-min
-push -442
-pop
-pop
-pop
-push 383
-push -3761
-min
-push -9511
-push -8051
-push -399
-push -308
-min
-push -4474
-push 2431
-push -7963
-pop
-push -3048
-push 9657
-push 5841
-push 5688
-pop
-push 7536
-push -3358
-min
-pop
-min
-push -127
-push -3627
-min
-push -1374
-pop
-min
-pop
-push -8003
-push 8888
-push -5002
-push -4777
-pop
-push -3858
-push 6752
-pop
-push 3722
-push -4111
-min
-pop
-min
-push 8954
-pop
-min
-pop
-min
-push 9559
-min
-min
-min
-pop
-push 4534
-push -4905
-min
-min
-min
-pop
-push -4003
-push -905
-min
-push -2512
-push -6735
-min
-pop
-min
-pop
-push 1865
-min
-min
-push -5208
-min
-min
-push 4031
-min
-push -5889
-min
-pop
-push -9822
-min
-push 5574
-min
-push 5257
-min
-push 8228
-push -1203
-push -7155
-min
-min
-min
-pop
-pop
-push 9181
-push 4445
-push -5752
-min
-push -5053
-min
-pop
-push 8802
-min
-push 2068
-min
-push -3267
-push -863
-pop
-min
-pop
-push -8819
-push 3969
-push 7010
-push -5402
-push 5233
-pop
-push -3394
-push 2970
-push -5011
-pop
-pop
-min
-push -7894
-pop
-push -8990
-min
-push -9361
-push 5058
-push 1396
-pop
-pop
-pop
-min
-push 451
-push 6621
-min
-push -8563
-push 619
-min
-push -8005
-pop
-push -5805
-push 427
-push -80
-pop
-push -5230
-push -2538
-push -7534
-pop
-push 501
-push -2425
-min
-min
-pop
-pop
-push 1382
-push 5007
-pop
-push 3965
-push 1133
-min
-push 7676
-min
-pop
-min
-pop
-pop
-push 2845
-min
-min
-min
-push -4897
-push 458
-push -8339
-push 1634
-push -7810
-push 5247
-min
-push 3223
-push 7786
-push -2707
-min
-push -7781
-pop
-push 4737
-min
-push -6294
-min
-min
-push -9660
-push 6211
-push 8218
-pop
-pop
-push 2870
-push -97
-pop
-min
-pop
-pop
-min
-push -8525
-push -8307
-pop
-pop
-min
-push 747
-pop
-min
-pop
-min
-push -4577
-push 8230
-pop
-push -7640
-push -7653
-pop
-push 4226
-pop
-push 761
-push -9357
-pop
-push 7819
-pop
-push -1723
-push -7981
-push -1408
-push 3683
-push 4066
-push -164
-push 7057
-push 7783
-push -1968
-push 3567
-push 1904
-push 7843
-pop
-push 9511
-push 5572
-push 3082
-pop
-push 9046
-pop
-push 186
-push -667
-push 846
-push -7838
-push 746
-push -6179
-push -816
-push -7071
-min
-min
-push 4195
-pop
-push -5758
-push -3748
-push 9493
-min
-pop
-pop
-min
-push -8409
-push -9427
-push -4918
-push 7120
-pop
-push 2556
-pop
-push -7388
-pop
-push -2720
-push -4872
-push -9856
-push 2038
-pop
-push 2544
-pop
-pop
-push 8432
-push 1002
-pop
-push 7224
-min
-min
-push 6807
-push -5407
-pop
-push -2595
-push 7153
-push -9728
-min
-pop
-min
-push -8332
-push -5875
-push -7176
-min
-push 8819
-push -6225
-push 7088
-min
-min
-push -5382
-push 8752
-push -4413
-push 828
-push -5437
-push -7186
-min
-min
-pop
-pop
-pop
-pop
-push -4940
-min
-min
-push 3096
-push 6551
-push 4502
-push 5235
-pop
-push 5459
-push 8002
-pop
-pop
-push -4370
-min
-push 4711
-push -3757
-push 5861
-push 6856
-min
-push 1348
-push -1147
-push 9034
-push -8749
-pop
-min
-pop
-push 3148
-min
-min
-pop
-min
-push 3416
-push 3736
-push 1918
-push 2311
-push 159
-pop
-push 2659
-pop
-pop
-min
-min
-push -919
-pop
-min
-push 3463
-pop
-push -9271
-push -2788
-push -9801
-push -5218
-push -8371
-min
-pop
-min
-push -3577
-pop
-push -3511
-push -9610
-min
-push -2580
-push 2894
-push -7841
-min
-min
-push -3593
-min
-pop
-push 2765
-pop
-min
-push 2356
-push 3238
-pop
-min
-push -5818
-push -8013
-pop
-min
-push -805
-push -9635
-min
-push 4714
-push 1472
-push 7128
-min
-push -2739
-push 7070
-pop
-push -46
-min
-push -3151
-push -1962
-push 7074
-min
-min
-push -4794
-push 204
-push -1835
-push 9691
-min
-min
-pop
-push -2235
-pop
-pop
-pop
-push -63
-push -3714
-push 678
-push 5409
-push -2373
-pop
-min
-push -1027
-min
-push -2609
-push -6062
-min
-pop
-min
-push -1486
-push -9579
-push 8652
-min
-pop
-min
-pop
-pop
-push 1854
-pop
-pop
-push -3851
-push 3724
-push -7105
-min
-push 5262
-push 6604
-push 1301
-min
-push -5588
-push 4069
-min
-min
-pop
-min
-push -4389
-pop
-min
-push -7259
-push 4344
-push -4859
-push 8136
-pop
-min
-push -2808
-push -7982
-pop
-push 2200
-push -6224
-push 616
-push 6350
-push -7153
-push 146
-pop
-push 1320
-min
-pop
-push 4932
-push -9136
-push -3970
-push -3226
-pop
-pop
-push -4012
-min
-pop
-push 5776
-min
-min
-push 9139
-min
-push -43
-pop
-push 4518
-pop
-min
-min
-push -5045
-push 2413
-min
-pop
-pop
-pop
-pop
-pop
-push -3037
-min
-push 1099
-min
-push -331
-push -926
-push 6277
-push -1653
-push -3437
-push 4671
-pop
-min
-push -5781
-min
-min
-min
-push -4469
-push -4127
-push 6278
-pop
-pop
-pop
-min
-push 1972
-pop
-push 1746
-min
-push 7459
-push -42
-push -5767
-push -8369
-min
-push -5150
-push 1443
-push 6306
-min
-min
-min
-pop
-min
-push -1289
-pop
-pop
-pop
-push 7359
-min
-push 6272
-min
-push -7694
-pop
-pop
-push 6296
-push -1882
-push 4638
-pop
-push 2039
-push 1293
-push -206
-pop
-push 2027
-push 976
-push 2
-push -1238
-push 7095
-push -1322
-min
-min
-min
-push 3632
-push 7852
-pop
-pop
-pop
-pop
-push -1638
-push -994
-min
-push 4220
-min
-push 1931
-pop
-min
-min
-push -861
-min
-min
-min
-push 9319
-push 2606
-push 5378
-push 1323
-min
-min
-pop
-push -176
-pop
-push -8169
-min
-push -723
-push 700
-push 6717
-push -6487
-push 2111
-push -9566
-min
-push 4665
-push -1766
-min
-min
-push 7663
-push 2969
-pop
-min
-pop
-min
-push 1510
-min
-pop
-push 8489
-push -5009
-min
-min
-push 4380
-min
-pop
-pop
-min
-min
-push 4275
-push 6261
-pop
-min
-push -9238
-pop
-min
-pop
-min
-push 4047
-min
-push 7337
-push -4783
-min
-min
-min
-pop
-pop
-push -456
-min
-push -4583
-pop
-push 6709
-pop
-push 7456
-pop
-push -4320
-push -7020
-push 3979
-min
-pop
-pop
-pop
-push -8636
-pop
-min
-push -6568
-push 4039
-pop
-pop
-min
-min
-push -8999
-min
-pop
-push -702
-min
-push 6999
-push 3267
-pop
-push 8815
-min
-pop
-push -8222
-push 9622
-pop
-push 3237
-push 9258
-push 5563
-pop
-push -1854
-min
-push 7775
-push -1066
-push -5607
-pop
-min
-push 3182
-push -1522
-pop
-min
-push -1245
-pop
-push -1052
-push -7442
-min
-pop
-push 8702
-min
-push -9827
-pop
-pop
-min
-push 5330
-push -9478
-push 1590
-pop
-push 6535
-push -6264
-min
-min
-pop
-pop
-push -449
-push -4476
-push -3083
-push -6666
-push 4537
-push 7419
-pop
-push 2183
-push 4092
-pop
-push 9901
-push -7955
-min
-push 2545
-min
-push 2687
-push -4516
-push -347
-min
-push -5236
-pop
-pop
-push -4039
-min
-push -5960
-push 2597
-push -162
-push -5526
-pop
-push -2704
-min
-push 8302
-pop
-min
-push 8758
-pop
-push 1051
-push -1438
-min
-pop
-pop
-pop
-push -2317
-pop
-push 9794
-min
-pop
-min
-pop
-push -9620
-min
-pop
-push -2691
-min
-push -7673
-pop
-push 8997
-min
-push 9369
-push -2630
-push -1920
-min
-push 1268
-push 8432
-pop
-push 1690
-push 8739
-pop
-pop
-push 9629
-pop
-pop
-pop
-push 109
-min
-min
-push -9465
-push -6285
-push 9658
-min
-pop
-push -6137
-push -4868
-push -124
-pop
-min
-push 567
-push -8063
-push 8982
-min
-push 1397
-min
-push -3900
-push -1425
-push -276
-push -2559
-pop
-push -9679
-min
-push -852
-push 6412
-push -4619
-pop
-min
-push 7827
 min
 pop
 push 7938
-push -1436
-push -3011
+push -5689
 min
-push -9508
-push 8088
-push -5636
-min
-push -2626
+push -861
+push -1434
+push 7406
+push -7472
+push 32
 pop
-push -5347
-push 6936
-push -9319
-push 1928
-push -8791
+push -6199
 pop
-push 9566
-push -1874
-min
-min
-pop
-min
-push 394
-min
-push 3496
-min
-push 2484
-push -1738
-push 2681
-pop
-push -1223
-pop
-pop
-pop
-push 497
-pop
-pop
-push -4930
-push 1830
-push -3039
-push 2157
-push -3486
-pop
-pop
+push -1423
+push 6798
+push 8192
+push -5905
+push -8735
+push -9775
 min
 pop
 pop
-min
-push -6573
-push -6490
-pop
-push -8851
-min
-push -3466
-push -9303
-min
-push -256
-min
-min
-push 6431
-min
-min
+push -4218
+push -6542
+push 5485
+push 7523
+push -3604
+push 2097
+push -2268
 pop
 min
+push -9988
 min
-pop
-push 8848
-min
-push -7886
-push -9645
-push -6250
-min
-min
-push -933
-min
-push 2824
-pop
-push -4485
-min
-push 7711
-push -649
-push -2847
-push -9303
-push -4276
-push 3389
-push 2177
-pop
-pop
-push 3249
-pop
-push 2143
-push -7856
-push 8734
-min
-push -7627
-push -5619
-push -9869
-push 2125
-pop
-min
-push -9185
-pop
-push -1010
-pop
-push -9224
-pop
-push -2734
-pop
-pop
-min
-push -5166
-push -2544
-push -2620
-pop
-push 7893
-pop
-pop
-push -2955
-pop
-pop
-push 6764
-push 4329
-push 6107
-pop
-min
-push -5210
-push -288
-push -8055
-min
-push 7542
+push -149
+push -6623
+push -5373
+push -3657
 min
 min
-push 6751
-push -3271
 min
-push 9285
-pop
-push -3681
-push -8037
-min
-push 3837
-push -2321
-push -8145
-push -6916
-push -9902
-push 7984
-pop
-push -5651
+push -9644
+push -2950
+push -4997
+push 852
+push 9573
+push -2870
 pop
 pop
-push -5896
-push 2627
-push -8971
-min
+pop
+pop
+push 9192
+push -7872
+push 8655
+push -7910
+push 318230254
+pop
+push -7523
+push -6272
 min
 pop
-push 7911
-push 5545
-push -2912
-push -5379
 min
-push -5595
+pop
+push -7503
+pop
+push 5297
+push -3728
+push -8658
+push -841
+push -8348
 min
-push -5124
-push -8534
-push -8150
 min
-push -5116
+push -8576
+push 5123
+push -1830
 pop
-push 4903
-push 9215
+push 7520
+push 7665
+push 2999
+push 4
+push 7375
+push 1633
 pop
-pop
-push -1126
-pop
-push -183
-pop
-push 9167
+push -6947
 min
-push -1898
-push 7826
-push -4021
+push -5640
+min
+push 8732
+push -2333
+push -4446
+push 9427
+push -7329
+push 3320
+push -920
+push 604352955
+push 7176
+push -1750
+push 2742
+push -2226
+push 8192
+push 769
+push 8274
+push 94
+push -1430
+push -3564
+push 3319
+pop
+push 6022
+push 1549
+push 4496
+push 8595
+min
+min
+push -8219
+pop
+push -3036
+push 2108
 pop
 pop
-push 1170
+push 3532
+push -7005
+push 2439
+push -2117
+push 1400
+min
+push -5196
+push 5855
+push -1526
+push -3996
+push -3928
+push 4928
+pop
+push -4032
+pop
+push -3750
+push 8146
+push 3905
+min
+push -561
+push 5405
+pop
+push -3654
+push 563
+push 5915
+push 5664
+min
+push 2901
+min
+push 3126
+min
+min
+push -6697
+push 4909
+push -6718
+push 4064
+push -2045
+push 5397
+push 9710
+push 6321
+push 9455
+push -5737
+pop
+push 3803
+push -5963
+push 6106
+push -31248153
+push 9936
+push 3347
+push 1880
+push -2009
+push 9557
+push -7144
+min
+push -3478
+push 1429
+push -7512
+push 8378
+push 7579
+push -8295
+push 3634
 pop
 min
-push -3984
-min
-push -1885
-push -5801
+push 3405
+push -2581
+push -8028
+push 9861
 pop
+pop
+min
+push -2828
+push 7052
+push 811
+push -8096
+push 3550
+push 7567
+push 8842
+push 6016
+push -9259
+push -729
+push -1229
+push -132
+pop
+push -1089
+push -6813
+pop
+push 1262
+push 1510
+push -6230
+push 5854
+push 2341
+push 4260
+push -134
+push -843
+push 7276
+push 9882
+push -3717
+push 8394
+push 5681
+pop
+push 8035
+push -900
+pop
+push -5224
+push 4507
+pop
+push -763
+push 7924
+push -7350
+min
+min
+push -4410
+push -9517
+min
+push 1185
+push 8267
+push 8480
+push 3392
+pop
+push 5263
+min
+push -4454
+push -5146
+min
+push 3190
+push -8266
+push 8032
 push 1734
 min
+push -6296
+push 3702
+push 2680
+push 4965
+push -5262
+push -2806
+push 1394
+push -4102
+push -8925
+push 6347
+push -541
+push 1044
+push 9353
+push 9599
+min
+push -8161
+push 5300
+push 7467
+push 1818
+push 6212
+push -4246
+push -1267
+min
 pop
-push 6710
-push 1724
-push -555
+push -4359
+push -583733319
+push 8206
+pop
+push 4952
+push -1730
+push -3404
+push 9156
+min
+push -9814
+push -6268
+push 2587
+push 3673
+pop
+pop
+push -9597
+push 4719
+push -9772
+min
+push 4126
+min
+push -4282
+push 9801
+pop
+min
+push 6460
+push 1519
+pop
+push -3616
+push -9055
+min
+push -4127
 min
 min
-push 6838
+push 39
+push -58
+push 6753
+push -4253
+push -7206
 pop
-push -7099
+push 715
+push -5389
+pop
+push 316
+push -6101
+pop
+pop
+push -7971
+push 3448
+push -6263
+push -1299
 min
-push 7795
-pop
-push 9127
-pop
-push 4878
-push -3756
-push -9247
-pop
-push 8983
 pop
 pop
-push 2006
+push 4095
+push -8768
+push 9702
+push -8713
+push -683
+push 2718
+push 7878
+push -3063
+push 539152841
+pop
+push -9162
+push 4190
+push -1008
+min
+min
+push -8119
+push 5037
+pop
+push -9682
+push -1271
+pop
+push 5992
+push -5201
+push 979
+push 2102
+push 5267
+min
+push 6380
+pop
+push 764
+push 2615
+pop
+min
+push 8695
+push -1706
+pop
+push -5986
+push 8281
+pop
+push 1986
+pop
+push -7856
+push -5357
+push -6932
+push 325
+push -3747
+push -87
+min
+push 5735
+pop
+push -3213
+push 4402
+push 6817
+push 1662
+push 4857
+push -6736
+push 5525
+min
+push -7731
+push -97
+push -9614
+min
+push 4959
+pop
+push -3294
+push 8866
+push 7329
+min
+push 4259
+push -1823
+min
+min
+push -2186
+push -2007
+push -6515
+push -3184
+push 737
+push -8591
+push 678
+push -534
+push 9228
+push 4172
+pop
+push -8889
+push 1012
+push 3412
+push -2491
+push 9758
+pop
+pop
+pop
+push -448316875
+push -4557
+min
+min
+push -9476
+push 621
+push -3533
+push -8637
+push 9425
+min
+push 3433
+push 7831
+push 1721
+push -8529
+push -6948
+push 4480
+min
+push -6798
+push -1629
+push 1980
+push -6047
+push -9797
+push -8012
+pop
+push -1710
+push 4655
+push -389
+push -7700
+push 6775
+min
+push 9264
+push 7599
+push -1137
+push 7612
+push 5220
+push -792
+push 7639
+push -161
+push -7584
+push -7530
+pop
+push -8214
+push 51
+push -2571
+push 1029
+push 9760
+push -6028
+push 3460
+push 9694
+pop
+push 4898
+push 195
+pop
+pop
+min
+push 748
+push -7907
+push -4271
+push -1540
+push -7913
+push -7456
+push 9331
+push -8621
+push -7660
+push 1203
+push 378
+push -4902
+push 7096
+pop
+push 7491
+push 5925
+push 6807
+push -3576
+pop
+push 665
+push -9603
+push -8548
+push -3241
+push 5728
+push -9075
+push -3884
+push -7522
+push -7128
+push -7405
+push 8802
+pop
+push 2426
+push -6347
+push 3488
+push 4277
+pop
+min
+push 7463
+pop
+push -6716
+push 5533
+pop
+push 2725
+push 7663
+push -9597
+push -5405
+push 6160
+push -4575
+pop
+push -8875
+push 4122
+push 6216
+push 8971
+push -8953
+push 4114
+min
+push 291
+push -210
+push -1771
+push 6645
+push 649
+pop
+push -4597
+pop
+push -9444
+push 3431
+push -5169
+push -5936
+push 9012
+push -6452
+push -7770
+push -477732689
+min
+min
+pop
+push -909
+pop
+push 3263
+push 305
+min
+pop
+pop
+push -1637
+push -7403
+push 5663
+push -4641
+push -4036
+pop
+push 6370
+push 4868
+push -4832
+push -7227
+min
+push 7006
+push 2597
+push 9182
+push -7946
+push -8782
+push -2321
+pop
+min
+push -7634
+push -2950
+push -1175
+push 761
+push 7832
+push 4164
+pop
+min
+push -6662
+pop
+push -6639
+push 7610
+push -9420
+min
+push -6337
+push 9850
+push -4723
+min
+push 1533
+push 8059
+push 8178
+push -1878
+pop
+push 6755
+push -344
+push -5698
+push 628396180
+push 605815997
+push -2454
+push -3360
+min
+push -3318
+min
+push -8509
+push 272
+push -5522
+min
+push 6111
+push 7291
+push -226
+pop
+pop
+pop
+min
+push -3063
+push 5983
+push -4712
+push -1796
+push 6332
+min
+min
+push 5087
+push 9191
+push 3120
+push 2268
+push -8662
+push 4106
+push 2348
+push -5613
+min
+push -5182
+push -740
+push 7827
+push -5977
+min
+min
+push -2185
+push -5650
+push 5104
+push 4790
+push -5286
+push 1567
+push -4085
+push -1440
+push 5240
+push -7128
+pop
+push -3965
+push 3390
+push 8791
+push 4667
+push 6993
+push -3948
+push -2306
+push -8325
+min
+push -869
+push -3287
+push -5038
+push 9323
+push -7866
+push 893
+push -1290
+push -7522
+min
+push -8851
+min
+push -4396
+push 2616
+push -9141
+push 9744
+pop
+push 1636
+push -7749
+pop
+min
+pop
+min
+min
+push -9494
+push -5640
+push -253
+pop
+push -3633
+push 3593
+push 6126
+pop
+push -3403
+min
+push -2166
+push -8201
+push 4286
+push 7366
+push 7377
+push 8817
+min
+push 8297
+push -9518
+push 4309
+push 478003832
+push -1824
+min
+push -1293
+push -7643
+min
+push 8299
+pop
+pop
+push -6927
+pop
+push 3710
+push -9365
+push 564
+pop
+push 1130
+push -8044
+push -8955
+push -5627
+push -5668
+push 6421
+push 8919
+push -904
+pop
+push -3597
+push -2965
+pop
+push -6136
+min
+push 313
+push -1162
+push -9806
+push 7360
+push -6687
+pop
+push -1650
+push 9687
+pop
+push -35
+push 5739
+push 2235
+push 6694
+pop
+push 7604
+push -9086
+push -1230
+push 929038974
+push 343
+push -2130
+push -1207
+push 3108
+push 5253
+push 8579
+pop
+push -7268
+push 921
+push -5624
+min
+push -799
+min
+push -9170
+push -2733
+push -7314
+push 9143
+push -46
+push 5872
+push 6313
+push 9369
+push 41
+min
+push -6912
+push 9230
+push 1485
+pop
+push -5390
+min
+push -5422
+push -2429
+push 5511
+push 9445
+push 5060
+pop
+push 8189
+push -1189
+push 6770
+min
+push -8108
+min
+push -3059
+push -1104
+pop
+push 4535
+pop
+push -3061
+push 4449
+pop
+push 803
+min
+min
+min
+push 2712
+push -884140503
+push -3449
+push 9820
+push -8689
+push 2248
+push -3458
+push 3309
+push -705
+push -4727
+push -7067
+push -575
+push 2450
+push -176
+push -9499
+push -2643
+min
+pop
+push -4260
+push -5059
+push 7998
+push -3638
+push -3323
+push -9983
+push 7333
+push -7585
+min
+push -5270
+push 339643810
+pop
+push -7641
+push -6224
+push -3460
+push -2665
+min
+push 5105
+push -798
+push 3738
+push -8518
+push -3387
+push -7232
+min
+push -3166
+push 5483
+push -6803
+min
+pop
+push -4929
+push -8211
+push -6549
+min
+push 1048
+min
+min
+pop
+min
+push -522245069
+push -5782
+pop
+push 2879
+push 3140
+push -3723
+pop
+pop
+push 1279
+push 8018
+push -183
+pop
+push -9276
+pop
+push 8717
+push 232
+pop
+push 879
+push 1728
+push -6523
+push 2110
+push 9253
+pop
+push 5828
+push -3488
+pop
+pop
+pop
+push 3754
+push -2566
+push -2588
+push 292
+push -342
+push -562
+pop
+push 8590
+pop
+push -6549
+pop
+push 2337
+push 973631937
+push -1701
+push -1245
+push 8500
+push -4946
+push -8363
+push 6445
+push 8608
+min
+push 890810277
+pop
+push -7550
+pop
+push 2428
+push -9200
+push 9665
+push 5820
+push -2156
+push 4657
+push -5498
+pop
+push 9518
+push -6185
+push 663
+push -6040
+push -8173
+push -6945
+pop
+min
+push -8817
+push -803
+push 4807
+push 6427
+push -6317
+push 6855
+push 2461
+push 4715
+pop
+push -4955
+push -2636
+pop
+push -5716
+push 3178
+push -1033
+push 5439
+push -2560
+push 292904186
+push 6605
+push -8762
+push 4777
+min
+push -780
+push -730856230
+push -4212
+push 876
+push 8978
+push 9690
+push -941
+push -4150
+push 8762
+min
+push -7632
+push 1809
+push 330
+pop
+push 563340448
+push -4333
+push 7242
+push 28
+pop
+pop
+push 4864
+push -5406
+push 546828693
+min
+push -4867
+push 5469
+push -6830
+push 6551
+push -8060
+push 259
+push 166
+push -6774
+push -6311
+min
+push 561
+min
+push -751
+min
+push 4649
+push -1334
+push 6983
+pop
+push 9701
+min
+push 3759
+min
+push -5699
+push 2750
+push 9753
+pop
+push 4969
+push -5940
+push 6395
+pop
+push 7979
+push 8059
+push -1655
+push -5045
+push -727242657
+push 6088
+push -7497
+push 6655
+push 5848
+push -8233
+push -3453
+min
+push -4209
+push -4625
+push -5107
+push 3750
+push -6464
+push -8695
+pop
+push -4676
+push -2781
+push -5844
+push -7218
+push -4219
+min
+min
+push 8307
+push -2678
+push 2107
+push -3148
+push -3640
+push 509
+push -7207
+pop
+push 8463
+push -6536
+pop
+push -4220
+min
+push 7814
+pop
+push -3230
+push -5895
+push 8647
+min
+push 2296
+push -4114
+push -9793
+min
+push 3130
+push -6731
+push -6829
+push -6693
+push 2595
+push -4594
+push 2206
+push -2796
+push -2828
+push -2402
+push 5165
+push -1968
+pop
+pop
+min
+min
+push 2552
+min
+pop
+push 8010
+pop
+push -7678
+push -9622
+min
+push 5008
+min
+pop
+push 1697
+pop
+push 7725
+min
+push 5447
+push 5102
+push -3514
+pop
+push -9444
+min
+push -4373
+push 7139
+push 4211
+push -2673
+push 1359
+min
+push 274
+pop
+push 4175
+push 7266
+push 873
+push -4935
+push 2744
+min
+pop
+push -4161
+pop
+push 6198
+push -3536
+push 1900
+push 4284
+push -5947
+push 4330
+push -3618
+push 2714
+push -1721
+pop
+pop
+pop
+push 1010
+pop
+min
+push -5604
+push -7934
+push -5176
+push -779617267
+push -4614
+push -4174
+push -5777
+push 1015
+push -9826
+push -9801
+push 3173
+push -6226
+push -4976
+push -2687
+push -2110
+push 6068
+push 2533
+min
+min
+min
+push -6112
+pop
+push 3122
+push -7981
+push -9265
+pop
+push -3602
+push 753
+pop
+push 3482
+push 8723
+push 1912
+push -6462
+push -7998
+pop
+pop
+push -265
+min
+pop
+min
+pop
+push -4218
+push -7388
+push -5502
+push 1954
+min
+min
+push 3512
+push -4095
+push -2521
+min
+min
+push -9306
+push 136
+push 6304
+pop
+push -6393
+push 3125
+push -1325
+push -6506
+push -306
+push -7654
+push -5025
+push 713268525
+min
+push -455864923
+min
+push -9452
+push 513
+pop
+push 2161
+push -6369
+push 1208
+pop
+push 1741
+min
+push -3763
+push -9924
+push 7215
+push 9266
+push 8863
+pop
+push 4375
+pop
+push 1036
+push 928
+push -7070
+push -791007960
+min
+push -6122
+push 2202
+min
+push -3733
+push -1264
+push 5882
+push -5422
+push 3186
+push 3825
+push -9441
+push -6173
+pop
+push -5657
+push -5508
+min
+push 3488
+push 7909
+push -593
+push -8173
+push -7982
+push 169
+push 5301
+min
+pop
+push -2607
+push 3593
+push 6283
+push -6607
+pop
+push -572
+push 6186
+push -4647
+push 591683071
+push -4713
+push 130241706
+push -2434
+push -3186
+push 730
+push 899
+push -7460
+push 7174
+push -1280
+push 3141
+pop
+push -2439
+push -1155
+pop
+min
+push 4772
+push 6283
+pop
+push -7727
+push 6355
+push 4393
+pop
+push -4490
+push -9693
+push 5595
+push 7998
+push -7897
+push 1934
+push -1667
+push 926
+min
+push -8930
+push 1145
+push 6799
+push 991
+push -6425
+pop
+pop
+push -2738
+push -5073
+push 5183
+pop
+min
+pop
+push -3204
+push -3849
+push 370
+push -3337
+push 6454
+push 992
+push 5640
+push 2920
+push 2502
+push 620
+push 1034
+push 1999
+pop
+push 210
+min
+pop
+push 5664
+min
+push 9930
+push 8898
+push 3569
+push -1224
+pop
+push -557
+min
+push -5730
+pop
+min
+pop
+pop
+min
+push 4991
+push -3467
+push -1464
+min
+push -2296
+push 8195
+push -1856
+push 5465
+push 198
+push 9456
+push -141
+push 7509
+push 7273
+push 5415
+pop
+push 8158
+push 4484
+push 5260
+push 2570
+push 3496
+push 8156
+push -2528
+push -74002987
+push -4475
+min
+push 7222
+min
+push -5850
+push 5605
+push 2563
+push 9262
+min
+pop
+push -6390
+pop
+push -4395
+push -6376
+pop
+push -612052327
+push -3388
+pop
+pop
+min
+push -8866
+push -5310
+push -8069
+push 2868
+push -7197
+push -28
+min
+push 1882
+min
+push -8465
+min
+push 845
+push 8833
+push 492628620
+push 4331
+push -5257
+push -868720711
+min
+push -7062
+push 5977
+pop
+push 2021
+push 4754
+pop
+push 4988
+min
+push 9500
+push -4619
+push 5455
+push -776
+push 8223
+push 899
+push 1436
+push 26
+push 87
+min
+push -6019
+push 6033
+pop
+push -4804
+pop
+push 1252
+push 9814
+push 710
+min
+push 3437
+pop
+min
+push -305
+push -8294
+push 6956
+push -7022
+push -5658
+push -4079
+min
+push 893
+push -3172
+push 1967
+min
+push -773
+pop
+pop
+push 2310
+push 5604
+push -5619
+push -4890
+push -3570
+push -6463
+push -7306
+push -2280
+min
+pop
+push -146806637
+pop
+push 7403
+push -8780
+push -6260
+push 5830
+min
+push 3203
+push 9875
+push -5618
+push 830
+push -6819
+push 3653
 min
 push -9773
-min
-min
-push 1839
+push 3834
+push 3792
 pop
-min
-push -7744
-push -4006
+push 5923
 pop
-push -4993
+push -9140
+push 8580
+push 8963
+push -6752
 min
+push -5909
 min
-push 3236
-min
-push -6638
-push -7610
-min
-push -2418
-min
-min
-push 6359
-push 608
+push 53086679
+push -1789
 pop
-min
-push -4749
-push -5897
-min
-min
-min
-pop
-push -5041
-pop
-push 815
-min
-pop
-min
-min
-min
-push 4492
-min
-push 996
+push 9432
 pop
 pop
-push -9970
+push -6171
+push -6069
+push 6961
+push 1442
+push -5650
+push -4246
+push 7322
+pop
+push 990321524
+push -2043
+push -5530
+push 5716
+push -6248
+push -7182
+push -3392
+min
+push 7890
+min
+push 1339
+push 2867
+min
+push -7004
+push -1386
+push 1716
+push 420
+push 4071
+min
+push -4956
+push -5967
+push 1495
+push -6256
+push 5235
+min
+push -220
+push -7667
+push -2580
+push -3633
+push -5241
+pop
+push -2447
+push 5864
+push 5165
+pop
+push 606154992
+min
+push 2261
+push -8221
+push -8270
+push -9856
+push 9584
+push 3591
+push -5674
+push -495
+min
+push 2675
+push -534
+push 7187
+pop
+push 8253
+push -8487
+push 5071
+push 1790
+pop
+pop
+push 596
+push 8552
+push -8439
 pop
 min
+push 2282
+push 3169
+push 7340
+push -226
+push -587
+pop
+push 2758
+push 9779
+push -968
+push 1575
+push 5901
+pop
+push -4594
+push 4504
+min
+push -7360
+push -8647
+push 5957
+push 9385
+push 6297
+push -9660
+push 9803
+push -7849
+push 7446
+push -8704
+push 432
+push 32
+min
+min
+push 9793
+push 9741
+push -3021
+push -6184
+pop
+push 7918
+push -2609
+push 1120
+pop
+min
+push 6060
+push -4286
+push -8023
+push 5813
+min
+push -5717
+push -7709
+pop
+push 4330
+pop
+push 5945
+push -1364
+pop
+push -3388
+push -5569
+push -7676
+push -8774
+push -2147
+push 2335
+push -1
+push -4867
+push -9251
+push -8927
+push -7277
+push 9805
+push -7953
+push -4931
+min
+push 2892
+min
+push 7462
+push 3212
+push -8301
+push 2060
 pop
 min
 min
+push -49
+push 5786
 pop
+push 2782
+push 5570
+push -4071
+push -4177
+push -4330
+push 6799
+push -1111
 pop
-push 6701
+push -704408103
+push 1722
+push 6218
+push -408
 min
 min
+pop
+push -1421
+push -9830
+push 9051
+push -3701
+push 9289
+push -9493
+push 4728
+push 7423
+pop
+push 980703306
+push 498
+push 7284
+push 1642
 min
-push -6998
 pop
-push 7923
+push 479780236
+min
+min
+push -5844
+push -2508
+push -8031
+push 8990
+push 5854
 pop
-push 9311
-push -5091
-push 4038
-push -8813
-push 148
+push -90977147
+push -6862
+min
+push -5215
+min
+push -8167
+push 8951
+push -461
+pop
+push -7265
+push -303
+push 6219
+min
+push -899174244
+push 8248
+push -640
+push 6025
+pop
+push 6431
+push 4422
+pop
+push 3844
+push 1004
+push -6426
+push 7397
+push 3243
+min
+push 6605
+push 8615
+push -4333
+pop
+push -2334
+push 1308
+push 6801
+push 353
+push 5333
+push -2904
+pop
+pop
+pop
+push -3758
+push -3895
+push 7252
+push -5097
+push 3027
+push 7806
+min
+push -7423
+push 2992
+push 7097
+push -3555
+min
+push -6558
+push 3835
+push 2700
+push -176
+push 9729
+push -3044
+push 8000
+min
+push 5044
+push -9684
+push -9567
+push 7797
+push 4480
+push -7408
+push 4053
+push 4449
+push 7624
+pop
+push 1735
+min
+push -4983
+pop
+push 4971
+push -3961
+push 9647
+push -9461
+push 9359
+push -163
+pop
+push -7705
+push 4161
+push -8751
+push 8604
+min
+push 2297
+push 5189
+push 6212
+min
+push -128
+push -6707
+push 656219412
+push -2634
+pop
+push 8345
+push 2589
+push -5416
+min
+push 9315
+push -6794
+push -5056
+push -5989
+push 6698
+pop
+push 7149
+min
+push -9591
+push 2548
+push -9601
+push 2
+push 3525
+push 4394
+min
+push 178
+push 455
+push -3416
+push 2313
+pop
+push -3128
+push -3740
+push -4120
+push 2277
+min
+push 8930
+push 4400
+push -6921
+min
+push -4858
+push 3435
+min
+push 1914
+min
+min
+push 4254
+push 3624
+push 2329
+push -489
+push 3821
+push 7106
+push -6153
+push -3889
+push 7828
 push -3471
-push 5674
+push 9716
+push 5358
+push -4318
 pop
+push 5244
+push -5359
+push -81
+push -9513
+push -3823
+push -9415
 min
-push -5311
+push 6004
+push 179
+push 2467
+push 2760
+push -8523
+push 3514
+push -8231
+push 7463
+push 608653012
 min
-push 3081
-min
-push 1992
+push -3716
 pop
-min
-push 1359
-push -4296
-pop
-push 8127
-pop
-min
-push 5122
-pop
-push 255
-pop
-pop
-push -7351
-min
-min
-pop
-pop
-pop
-push 1166
-min
-pop
-min
-min
-pop
-pop
-pop
-min
-pop
-min
-pop
-min
-push 5054
-min
-pop
-pop
-min
-min
-push 2591
+push -9897
 push 7568
-push 8949
+min
+push 5026
+push 2547
+push 2459
+push -9261
+push 3302
+push -7641
+push -6779
+push -3391
+push 6746
+push 3007
+push 1292
+push 1559
+push 9365
+push -1624
+min
+push 2273
+push -4668
 pop
-push 8269
+push -1719
+push 2119
+min
+push 8297
+push -4783
+push -8729
+push 3499
+push 6762
+push -8785
+push -7920
+push -302766117
+min
+push -6733
 pop
-push -9137
+push -8080
+push 680
+push -4758
+push -2048
+push 2677
+push -2377
+pop
+push -2279
+push 749
+push -3468
+pop
+push -7272
 min
 min
-push 9960
-push -6684
-push -8404
+push -4761
+push 9769
+push -5629
+push -274
+min
+push 2878
+push 8462
+push -6984
+push -5141
+push -1372
 pop
-push 1351
+push 1280
+push 2742
+push 5022
+push 8674
+push -5923
+min
+push -7303
+push 9523
+push -296
+push -371
+min
+push 2801
 pop
+push 1328
+push 3439
+pop
+push -650
+push 4444
+push -639
+push 8281
+push -4860
 pop
 min
+push -7472
+push 6396
+pop
+push -2452
+push -6005
 min
+push 9615
+push -2495
+push 268
+push 7945
+push -5808
+push -2115
+push -1591
+push 6515
+push -3861
 pop
-push 9970
-push 9862
+push 7056
 min
-pop
-push 3949
-pop
-min
-push 6505
-push -90
-push -1214
-min
-pop
-pop
-min
-min
-pop
-push -2968
-pop
-push -8036
-min
-push 2072
-pop
-push -4298
-min
-push 8909
-push 6273
-push 2894
-push 4154
-min
-pop
-pop
-push 9238
-push -298
+push -1223
+push -1280
+push -4839
+push 6461
+push 544
+push 5059
 pop
 min
-push 5196
+push 1155
+push 8584
 pop
-push -789
-push 5974
+pop
+push 3753
+push -236
+push 209
+push -2662
+push -742
+pop
+push 5732
+push 756045892
 min
-push 54
+push 2029
+push 6313
+push -2092
+push 3619
+min
+push -3108
+push -5770
+push -7088
+push -5099
+push -1354
+push -3607
 pop
-push -5882
-push -9370
-push -3615
+push -4125
+push -4289
+push 7452
+push -3857
+push 4394
+push -28
+min
+push -2405
+push 1591
+push 4297
+pop
+push -5596
+push -2515
+push 7649
+push -3043
+push -5265
+pop
+push -5792
+push 625
+push 6752
+push 7424
+min
+push 219
+pop
+push -3365
+min
+push 6549
+push -8532
+push 1269
+pop
+push 9682
+push 6006
+push -1284
+pop
+pop
+push 6463
+push 5774
+push -8359
+push -3866
+push 3970
+push -9005
+push 790
+min
+push 6846
+push -5145
+push 4318
+min
+push -537109926
+push 9532
+min
+push 7445
+push -5721
+push 9716
+push -2192
+pop
+push 467070786
+push -7043
+push -4226
+min
+push -3078
+pop
+push 879
+push 5904
+push -3097
+pop
+push 82
+push -7246
+push -8595
+push 4616
+push -3477
+min
+push 2602
+push 7187
+push 5237
+push -4557
+push -8746
+push -4669
+push 4984
+push 1784
+push 8211
+push 20440403
+push 3559
+pop
+push -409
+push 5418
+push -7024
+pop
+push 6600
+push -4562
+push 3280
+push 8095
+push -5399
+push -224
+min
+push -5720
+push 5064
+push -8368
+push 5355
+pop
+push -7115
+push -9149
+push 3381
+push -9032
+min
+push 6375
+push -8786
+pop
+push 5500
+push 4476
+push -3346
+push 3955
+push 1055
+push 1739
+push 8514
+push 5426
+pop
+push 3783
+push 891
+push -3315
+push 3803
+pop
+push 2840
+push -1174
+push 6593
+push -2756
+push 6301
+push -1705
+push -6005
+push 925720678
+pop
+push -6604
+min
+min
+push 7942
+push 1554
+push 4012
+push 549
+push -3167
+min
+push 942
+push -7130
+push -5332
+push -5100
+push 5190
+push 2427
+push 194
+pop
+push -6269
+push 3688
+push -9660
+push 6855
+push 1159
+push 842890474
+push -1774
+push 8387
+min
+push -1899
+push -9732
+pop
+pop
+push -4522
+push -1100
+push 1819
+push -5830
+push 8786
+push -887
+push -41
+min
+push 815919551
+push -8601
+min
+min
+push -3323
+min
+push -69879848
+push -9980
+pop
+push -9085
+push 722371153
+push -4142
+push -4477
+push -122
+min
+push -5748
+push 4910
+push 2636
+min
+push -7338
+push -7669
+push 9732
+min
+push 3521
+min
+push 4071
+push 6641
+push -1334
+push 331
+push -6652
+push -5955
+pop
+push 3755
+push -6183
+push -3323
+push -7503
+push -3155
+push -1720
+push 9560
+min
+push -6480
+push 5334
+min
+push -6936
+push -5423
+push -3515
+push -6794
+push 2577
+push 8508
+push 3799
+pop
+pop
+push 8773
+push -9774
+push 3372
+push -8449
+pop
+push 6824
+push -2046
+push 7193
+push -659
+push 5257
+push -6524
+push 4883
+push -879
+push 3613
+push -2911
+min
+push 3144
+push 8042
+push 9458
+push -787371240
+push -9930
+push -6972
+push -7908
+push -616
+push 2571
+push -286
+pop
+push -9220
+push 9977
+push -7862
+push 2413
+push 6616
+push -3521
+pop
+pop
+push -6466
+push 9364
+push -53
+push -4573
+push 9496
+push 9475
+push 9527
 min
 pop
+push 3690
+push 4991
+push -6421
+push -7919
+push -7958
+min
+push 1864
+push -4956
+push -3655
+push 5558
+push 7840
 min
 min
+push -7429
+push -8245
+push 8019
 pop
-push -7061
-push 1487
-push 4683
+push 6573
+push 4390
+push 5383
+push -3644
+push -1013
+push 6787
 pop
+push 9632
+push -9674
+min
+push 8486
+push 7419
+push 5812
+push -9775
+push -8908
+push -8290
+pop
+push 2289
+push 9789
+push 7611
+min
+pop
+push 7578
+min
+push -2970
+push 6057
+push -6859
+min
+push -5932
+push 5351
+push 6662
+push 4488
+push 7539
+push -3033
+push -3921
+push 6573
+push -4299
+min
+push 6511
+min
+min
+min
+min
+push 9317
+pop
+push 8248
+push -4399
+pop
+push -5243
+push -4600
+push 2596
+pop
+push 4978
+push 8014
+push 2171
+push 4947
+push -4232
+push -2187
+push 5882
+push -8788
+pop
+push 553
+push -4122
+push 6862
+push -980
+pop
+push -1647
+push -8352
+push 1804
+push 7409
+push 7559
+pop
+push 5011
+push -7638
+push -2742
+push -5201
+push -4179
+push -5418
+push 7215
+push -1418
+push 6436
+push -6594
+push 6648
+push 5829
+push 8220
+push 1003
+push 4441
+push 6654
+min
+min
+push 6632
+pop
+push -892
+push -6319
+push 4172
+push -8017
+push -4990
+min
+push -2495
+push 8336
+push -8426
+push 6255
+push 4909
+push -3197
+push 5808
+push 4438
+push -309
+push 1812
+push -1259
+push -1175
+pop
+push -457
+push -7232
+push 6791
+push -322332770
+push -8585
+push -9344
+push 8612
+push -722
+push -6302
+push 7358
+push 353
+push 9324
+push 244
+min
+push -5781
+push 7702
+push 7606
+push 1911
+min
+push 147
+push 6624
+push -604
+push -5475
+pop
+push 7929
+pop
+push -6500
+push 6048
+push 6321
+push -3104
+push 5636
+push 9566
+min
+push 2938
+push 1618
+push -649297567
+push 2641
+push -4625
+min
+push 9654
+push -4419
+push -8350
+push -1367
+push -2839
+push 416
+pop
+push 8147
+push -4621
+push 8840
+pop
+push 9710
+push -3148
+min
+push -1828
+push -565039312
+push 707
+push -9297
+push -3748
+push 7340
+min
+push -1004
+push -8575
+push 5945
+push 6357
+push -4345
+pop
+push 4787
+push -9172
+push 4261
+push -4036
+pop
+push -2719
+push 2329
+push -9131
+push -7317
+push -5948
+push -4460
+push 8553
+push 5041
+pop
+push -3316
+push 8483
+pop
+push -8276
+push 512
+pop
+push -5203
+pop
+push -2264
+pop
+push -9039
+push -6945
+push -5832
+push 5531
+push 8979
+push 4822
+push 6436
+push 1128
+push -9197
+push 4011
+push -2264
+min
+push -7030
+min
+pop
+push 6779
+push -9391
+push 4178
+push 3675
+push -2975
+push -6540
+push -8755
+push -1882
+push -3632
+push -1891
+push -1938
+push 9375
+pop
+push -6306
+push -8141
+push 3724
+push -2988
+push -2641
+push -6337
+push -4488
+push -1427
+pop
+push 7654
+min
+min
+push 8469
+push -5923
+min
+push 2118
+push -3596
+push -6639
+push -3145
+pop
+min
+push 6096
+push -5255
+push 4260
+push 209
+pop
+push 6188
+push 1631
+push -8366
+push -9593
 min
 push 1909
-push -7538
+pop
 min
-push 831
-push -7622
-push 7747
-push 7638
+push 5829
+push 5021
+min
 pop
-push -6897
-push 8521
 pop
-push -8841
-push 3658
-push -2732
-push 2240
+push 4561
+push -3485
+push -1908
+push -8074
+push 6432
+push -7218
+push -5692
+push 9993
+push 6465
+push 8207
+push -9951
+push 7922
+push -9117
+push -8478
+push 4470
+push -7396
+push 2396
+push 5125
+push -3163
+push 332
+min
+push 9711
+push 2356
+push 3963
+push 473
+pop
+push -3749
+push 3068
+min
+push 2748
+min
+push -9146
+pop
+push -4753
+push 9662
+push -5885
+push 8473
+pop
+push -9695
+push 4741
+push 5581
+pop
+push 710095328
+min
+min
+push -9218
+push 433
+push -5934
+push -6035
+push -1345
+pop
+push -1762
+push 3394
+min
+push -8432
+pop
+min
+push 9850
+push -1363
+push -299
+push 4590
+min
+push -2499
+push 4775
+push -6577
+min
+pop
+push 6595
+pop
+push -4305
+push 5935
+push 749396445
+push -3690
+push -4864
+pop
+push -3646
+push 7592
+push 8584
+push 875
+push 929
+push -5331
+min
+push -3547
+push 5219
+push -4453
+min
+push 2315
+push -118
+push 388
+push -6942
+push 9467
+push -783581174
+pop
+pop
+push -1874
+push -5153
+push -721
+push -1413
+push -3374
+push 1891
+push -1946
+push 8938
+pop
+push -7330
+min
+push 1839
+push -5458
+push -3969
+push -2415
+push -3729
+push -5600
+min
+pop
+push 5147
+push 690
+min
+push -5691
+push -467
+push 7062
+min
+min
+push 3813
+push -9262
+min
+push -9825
+push -896
+push -9569
+push 7495
+push -7791
+push -363
+push -955
+pop
+push -63015660
+push -9383
+push 5867
+push -4400
+push -9544
+push 9548
+push -9152
+push -5867
+push 1643
+min
+push -3333
+pop
+push 9194
+min
+push -435464822
+pop
+push -5726
+push 5583
+push -4101
+push 8482
+push -215
+push 8387
+push 879
+push -5643
+min
+pop
+push 5822
+push 6477
+push 7114
+push 9259
+push 8183
+min
+push -7029
+push -2029
+push -5321
+push -9338
+push 993
+push -10
+push -5499
+push -2234
+push 1421
+push 560
+push 7293
+push -6478
+min
+push -6352
+push -8380
+min
+pop
+push -9426
+min
+pop
+push -9368
+min
+pop
+push -9434
+min
+push 4398
+push 2024
+push -126
+pop
+pop
+push -9416
+push 4793
+pop
+push -319
+push 4776
+push -2846
+push -7063
+push 3402
+push -4597
+push -5528
+min
+push -582
+push 6116
+push 9519
+push -7259
+push -6084
+push -4665
+pop
+push -2820
+push -5787
+min
+push 8415
+push -192
+push -5644
+pop
+min
+push 4137
+push -1541
+push 144
+push -9245
+pop
+push 1091
+push -3815
+push 9391
+push -2938
+pop
+push -5425
+push 9948
+push -322543285
+push 8951
+min
+pop
+pop
+push -5158
+push 4001
+min
+pop
+push -9595
+push 5405
+push -796
+push -3398
+push -8076
+push -5089
+push 361
+min
+push -4018
+push 320
+pop
+min
+push 9911
+min
+push -1476
+push -1539
+min
+min
+push -8997
+push -8879
+push 808
+push 3208
+pop
+push 5835
+push -7199
+push -7921
+push -6037
+push -6639
+push 2494
+push 1716
+push 5353
+push 9667
+push -7585
+push -4610
+pop
+pop
+push -7021
+push -1572
+min
+push 4381
+push -3289
+push -770
+pop
+pop
+pop
+push -8948
+push -2485
+push 5304
+pop
+push -1736
+pop
+push 9070
+min
+push -7833
+min
+push -9202
+push 7522
+push 571
+push 2921
+push 9405
+push 8845
+push -713
+pop
+push 1927
+pop
+push -1017
+push 9746
+push 5391
+min
+push -574
+push -7709
+push 2520
+push -1818
+push -2888
+push 520227613
+push 2189
+min
+push 361
+push -1
+push 3568
+push -5184
+push 7830
+pop
+push 4169
+pop
+push 8749
+push 8015
+min
+push 769
+pop
+min
+push 5264
+pop
+push 282030549
+push 2104
+min
+push 1769
+push -5950
+push -7843
+push 1069
+push -1720
+min
+push -8672
+push 4709
+push 8096
+push -3355
+push 4570
+push -231
+push 3404
+push 9870
+pop
+push 582
+min
+push -4376
+push -698
+push -1068
+push -3474
+push -5887
+pop
+min
+push 4670
+push 6473
+push -9719
+pop
+push -8795
+min
+push 7302
+push 8909
+push 9992
+push 7755
+push 595
+push 31718153
+push -2244
+push -8268
+min
+push -5521
+push 6993
+min
+min
+push 621
+push 9955
+push 3804
+push 4830
+push 5944
+pop
+push -4212
+push 7080
+min
+push 9470
+pop
+pop
+push 5538
+pop
+push 4865
+push 38225726
+push 7016
+push -4401
+pop
+min
+pop
+min
+min
+push 3595
+push 73
+pop
+min
+push -2857
+pop
+min
+push 9040
+push 3721
+push 7189
+min
+push -6861
+push -9363
+push 5645
+pop
+min
+push 1745
+push 6371
+push -275
+push 1946
+push -6763
+push 7047
+push 8256
+push 5203
+push -9182
+pop
+min
+push -8173
+push -9174
+pop
+push 8002
+min
+push -2603
+push -9271
+pop
+push -6923
+push 4471
+push -8975
+min
+push -5114
+push 6017
+push 8544
+pop
+push 9269
+min
+push 3637
+min
+push -4897
+push 997
+push 899203766
+min
+min
+push 1802
+push 8713
+push -9297
+push -6887
+push 5862
+push -3143
+min
+push 2402
+min
+push 9341
+pop
+pop
+push 5587
+push 4815
+push 297066304
+push -1915
+push 760
+push 5261
+push -6603
+push -8593
+min
+min
+push -1328
+push 6433
+pop
+min
+push -817129618
+push 5471
+push 870
+push 4379
+pop
+pop
+min
+push 1363
+push -5917
+push 363
+push 7248
+push 9063
+push -7100
+push -6196
+push 9095
+push -5390
+push 9693
+min
+min
+push -166
+push -8941
+push -8067
+push -2112
+push -9073
+min
+min
+pop
+min
+push -5127
+push -5600
+min
+push -8325
+push -6625
+push -385
+pop
+push -244
+push -4757
+min
+push 8412
+push -98
+pop
+push 2009
+min
+push 1678
+push 468
+pop
+push -8305
+push 1228
+push 6928
+push 4925
+push 730
+push 2822
+push -520
+push 8595
+push 3397
+push -4083
+pop
+push -4152
+push -8083
+push -13
+pop
+pop
+push 4239
+push 5005
+push 2412
+pop
+min
+push 6088
+push 2163
+push -5493
+min
+push 2721
+min
+pop
+push -4842
+min
+push -3139
+push 262324656
+push 8449
+push 6353
+push 1691
+push 4602
+push -5957
+min
+pop
+push 9586
+push -5450
+push -1070
+push -3759
+push -3825
+push -5708
+push -670923872
+push 2883
+push -880432340
+push 6486
+push 3784
+push 9061
+pop
+push -6859
+push -2376
+push -1153
+push -6786
+push 7751
+push 4903
+push 4020
+push -6522
+push 4138
+min
+push -5956
+push -4562
+push -9494
+min
+min
+min
+min
+min
+min
+push -2838
+push -6188
+pop
+push 6422
+push 5233
+push 2663
+push -5584
+push 8470
+push -915
+min
+push 5988
+push 1397
+push -934
+pop
+push 8160
+pop
+push 2786
+push 7826
+push -2312
+push 3008
+push -633
+push 4335
+pop
+min
+min
+push -169818651
+push 4388
+push -5013
+push -354109683
+push 9758
+push 6242
+push -7167
+push 277432387
+push 4055
+push -2389
+push -8151
+push 1128
+min
+push 4449
+push -9710
+push 394580912
+push -8673
+push 8599
+push -8249
+pop
+min
+push 2175
+pop
+push -3620
+push -7114
+min
+pop
+push 5195
+push 5940
+pop
+min
+push 6270
+push 6297
+push 3567
+push -6330
+pop
+push -1170
+min
+push -2875
+min
+push 3486
+pop
+push 25
+push 4769
+pop
+push -4958
+push -9558
+push -5181
+push 1293
+min
+min
+push 9515
+push -2298
+push -4524
+push -6894
+pop
+push 2332
+push -467049108
+push 9775
+push -5796
+push -3268
+pop
+push -9903
+push 874
+push 5556
+push 9012
+push 92
+push -359
+push 8549
+push 2104
+push 5836
+push 4723
+push 5523
+push -3186
+push -9367
+push 445
+pop
+push -4420
+min
+push 764
+push 5266
+min
+push -9203
+push 8152
+pop
+push -5854
+push -7389
+push 9504
+push -697
+min
+push 2243
+push 7768
+push 3636
+push -2910
+push 6911
+min
+push 5630
+push 6746
+push -2461
+push -1841
+push 8908
+push 7806
+push -9622
+push -643
+push -566
+push -8817
+push 3297
+pop
+push -6255
+push -1487
+push -4876
+push 9805
+push 2517
+pop
+min
+push -9246
+pop
+push -112
+push -7546
+push 4293
+pop
+push -2479
+push -174
+push -8664
+push -4398
+push 3363
+min
+push -269
+push -2086
+push -7487
+min
+push -7123
+push 7148
+push 404
+push -9603
+min
+push -3002
+push -3793
+push -7770
+push 5143
+push 1540
+push -8748
+push -3368
+push 7065
+pop
+push -9643
+min
+pop
+push 7013
+push -1755
+push 1644
+pop
+push 3753
+pop
+push -9479
+push 7154
+push -574
+push 7635
+push 9271
+push -6105
+min
+push -6717
+push 1078
+push 4472
+push -3674
+push 4144
+push -467
+pop
+push 5451
+push -3654
+push -5656
+push -5581
+push -2193
+min
+push -9894
+push -6050
+push 7854
+push -8934
+push -62
+min
+pop
+min
+push 7293
+push 6018
+push -2324
+pop
+min
+push -2178
+push -5640
+pop
+push -4931
+push -3812
+min
+push 2533
+push -3124
+push -9684
+push 8050
+push -5552
+push 422
+push -129007296
+push 6396
+push -3664
+push -604
+push 7456
+push -7815
+push 3730
+push 52389626
+push -3463
+push -345
+push 2967
+min
+push -3827
+push -8061
+push 5084
+push -4610
+min
+push -606
+pop
+min
+push 4976
+push 5679
+push -8715
+push 9402
+push 3982
+push -6872
+push -3323
+push -994
+push -7543
+push 8990
+push 1474
+push 6017
+push -2504
+push 5699
+push 1840
+push 3993
+min
+push -8555
+push -5836
+push 723599841
+push 1557
+push -4644
+push 5885
+min
+min
+pop
+pop
+push 1902
+push 9249
+push -9626
+pop
+push -9922
+pop
+push -3501
+min
+push 7809
+min
+push 6632
+pop
+push -630
+push -9886
+push 1429
+push 4003
+push 4495
+push -7763
+push 476
+pop
+push 8649
+push 2013
+push 2694
+push -1293
+pop
+push 106
+min
+pop
+push -2554
+min
+push -105
+push 7088
+min
+min
+push -3165
+push -1239
+push 4886
+push -9218
+push 3245
+push -27368471
+min
+push -4200
+push 3664
+push -1516
+push -6389
+push -6469
+push 5268
+push 7298
+min
+push 5646
+pop
+push 237
+push 2676
+push -8790
+min
+push 1709
+min
+push 9664
+push 7496
+push 5693
+push -1301
+push -134
+push -5463
+pop
+min
+push -1583
+push -1807
+push -1339
+push 7972
+push 9448
+min
+push -5834
+push -3556
+pop
+push -8356
+push -3625
+push 6550
+push 6188
+push -1072
+push -1956
+push -7163
+min
+push 9161
+pop
+push 6052
+push 9548
+push 5249
+push 1182
+push 957
+push 2141
+push -8071
+push 5680
+push -3689
+min
+push -2041
+push 9374
+pop
+push -549
+push 9375
+min
+push -4949
+push -541
+push -1253
+push 2891
+push -8745
+push -8927
+push 3847
+push -6661
+push 3884
+push -1775
+push -6793
+push -788
+push -8465
+push -2053
+push -5861
+push -5242
+pop
+push -3375
+push 6747
+push 2984
+push -4098
+push -6907
+push 5017
+push -709124436
+min
+push 5141
+push 9222
+push -5053
+push -2601
+push 1365
+push 9380
+push -9135
+push -4188
+min
+min
+push -1683
+push -6428
+pop
+push -1866
+push 5814
+push 6136
+push 9506
+min
+push -3374
+min
+push -5749
+push 8549
+push 9103
+push 492
+push -6171
+push 3090
+push 4602
+push -6329
+min
+push 4073
+push -1508
+pop
+push -2009
+push 258
+push -3539
+pop
+pop
+push 6533
+pop
+push -1635
+push 9935
+push 491
+push 692
+min
+push -4633
+pop
+push 6477
+pop
+push 3978
+pop
+push 7667
+push -1999
+push 8023
+min
+push 9334
+push 1623
+push -2400
+min
+push 5368
+push -198
+min
+push -8995
+min
+push -1730
+push 7685
+push -5927
+push 2053
+push -291
+push -1251
+push -867
+min
+pop
+push -7027
+push -5702
+push -5919
+push 2217
+push -835
+push 8714
+push -4831
+push -3537
+pop
+push -400
+push 995270859
+push 6961
+push -3878
+min
+push -6981
+push 7876
+push 1921
+push -4879
+pop
+push -1921
+push -6330
+push 4615
+min
+push -6996
+push -6435
+push 7604
+push 4498
+push 3978
+push -6335
+push 3571
+push -3865
+push -1624
+push 6630
+push -4291
+push 8435
+pop
+push -5080
+pop
+min
+push -8004
+push -998
+push -3164
+pop
+push -1445
+push -248
+push -5019
+min
+push -1924
+pop
+pop
+push 3099
+min
+push 1969
+push -9492
+min
+push -1311
+push -3574
+push -416
+push -8307
+push -4987
+min
+push 7530
+push -4836
+pop
+push -5838
+push 1277
+pop
+push -4343
+pop
+push 5790
+push -724349171
+pop
+push -8132
+min
+push 1121
+push -1651
+push 9524
+push 400
+push -28
+push -6502
+push -4427
+min
+push -7120
+push 5945
+push -6591
+push 8509
+push 9714
+pop
+push -3679
+push 8045
+push 9795
+push -7027
+push -5719
+push -2442
+push -7822
+push 4000
+push 1697
+pop
+pop
+push -7366
+push 2523
+push 398
+push -4361
+push 6969
+push 8007
+push -3148
+push -720
+push 7809
+push 2186
+min
+push -5683
+push -3110
+push -9473
+push -8864
+push 6305
+push -1020
+push 7602
+push -9446
+push 958
+push 5370
+push -6056
+pop
+push -5947
+push 1221
+min
+min
+min
+push -7054
+push -9043
+push -7430
+pop
+push -6697
+pop
+push -3160
+push 4074
+push 5043
+push -9795
+min
+push -2109
+push 6279
+min
+push 8044
+min
+push -6972
+pop
+push -5116
+push 3927
+min
+push 7359
+push 9201
+push 6802
+push 933
+push -5405
+push 3844
+push -9474
+push 8657
+push 256
+push 4129
+push -6021
+pop
+push -200
+push -756
+push -8539
+push -2780
+push -2648
+pop
+push -7284
+pop
+push 5348
+push -2148
+min
+push -228
+push 5399
+push 4998
+push -5198
+pop
+push 2457
+push -2479
+push 8132
+push -8549
+push -7240
+push 6036
+push 8972
+push 601
+push 376
+push 7152
+push -85444937
+pop
+push -9802
+push 1221
+push 4342
+pop
+min
+pop
+push 2892
+push 9831
+push -61
+push -5957
+push 9012
+push -9092
+min
+push -9778
+pop
+push -5530
+push 8751
+push -4652
+push -8503
+push -1275
+push 2782
+push -7794
+push -756
+push -7091
+push 9886
+push -99
+push 4955
+push 5520
+push 7107
+push -7708
+push 1578
+min
+push -6441
+push -7354
+push 6598
+push -4655
+push -9417
+push 9872
+push -6806
+push -9410
+push 9088
+pop
+push 2287
+min
+min
+push 4301
+push -4904
+min
+push 2017
+push 4626
+push 5919
+push 5394
+push -1480
+push 9641
+push 8079
+push -4335
+push 1212
+min
+push 5913
+push 6353
+push 9638
+push -6438
+push 8624
+push -214
+push 8680
+push 278
+push 9418
+push -1707
+push -5331
+push 7081
+min
+push -1911
+min
+min
+pop
+push -3246
+push -1053
+push 2891
+push 8988
+push -3092
+push 1937
+pop
+push -2208
+push 62
+push -417
+push -9640
+push 616
+push 7520
+pop
+push -3975
+pop
+push 8133
+push 4709
+push 9519
+push -4613
+push 3803
+push 5021
+push -1660
+push -4898
+push 2375
+push 6699
+push -4064
+push -2199
+push 489
+push 9852
+push -7777
+push -2717
+push 8660
+push -8744
+push 7361
+push -7895
+push -7879
+push -9561
+push -9851
+push 5052
+push 1749
+pop
+pop
+pop
+pop
+push 9742
+push 2312
+push 9957
+push -2779
+push -642
+min
+min
+push -2559
+push 8021
+pop
+push 5632
+push -6531
+push 6390
+push -441
+pop
+push -7551
+pop
+push -4370
+push -9226
+push 5278
+push 4351
+push -918
+push -5738
+push 433
+push 4861
+min
+push -122
+pop
+pop
+push -2175
+pop
+push 529
+push -5403
+push -7993
+pop
+push -999
+push 4381
+pop
+push -9473
+push 1932
+min
+push -1599
+pop
+pop
+push -1399
+push -1405
+push 9152
+push 5055
+push 8548
+push -100991863
+push -2295
+min
+push -5594
+push -5750
+push 7365
+pop
+push -3963
+push -3472
+push 9784
+push 8878
+push -2469
+pop
+min
+push -1271
+push 5062
+pop
+push -4050
+push -7666
+min
+push 1668
+push -852
+pop
+pop
+min
+pop
+push 9179
+push -5649
+push 6879
+push 3964
+push -618
+push 9068
+push -8019
+push 805
+pop
+push 4335
+push -2595
+push -1297
+push -9637
+push 2269
+push 3159
+push 8149
+min
+min
+push -8209
+push 2558
+push -5723
+push -8199
+push -2127
+push -566
+push 8503
+push 2069
+push -8928
+push -2024
+push -2357
+push 5942
+push -3980
+push -9371
+push -7344
+push 6519
+push 7536
+push 8739
+push -1461
+pop
+push -8205
+push 4574
+push 3065
+push 6917
+push -4834
+push 6925
+push -6173
+push -627336770
+push 7667
+min
+push 8535
+push -9722
+push 7229
+pop
+push 9643
+push 8742
+push 5418
+push 8881
+push 6248
+pop
+min
+push -8969
+push -2569
+push 251730054
+push -4444
+push -3893
+push 7643
+push 4690
+push -2056
+push -7363
+push 4322
+push -5864
+push -6821
+push 5285
+pop
+push 5061
+push 8777
+push -2241
+push 6456
+push -2137
+push -3096
+push 7392
+push -2826
+push 4301
+push -9418
+push -8008
+min
+min
+pop
+push 5623
+push -9700
+push 6081
+push -7160
+push -2464
+push -8221
+push -5744
+pop
+pop
+push 8702
+pop
+push 7577
+min
+push 5757
+push 10
+push -8464
+pop
+push -3268
+push 3617
+push -2083
+push 6403
+push 7932
+push 583484806
+push 1331
+push 3871
+push -3865
+push 5533
+min
+min
+push 3563
+push 6477
+push -2471
+push 6579
+push 7726
+pop
+push -3721
+push 8138
+push 3894
+push 2582
+pop
+push -7501
+push -3285
+push 4894
+pop
+push 4681
+push -987
+push 29
+push 9581
+push -8122
+push -2190
+push -5579
+push -3457
+push -5748
+push 2024
+push 122
+push -6382
+min
+push -9066
+push 8380
+pop
+pop
+push 187
+min
+min
+push 1227
+pop
+push -185
+push -3343
+min
+push -4369
+push 9905
+push 4762
+push -8451
+push 7999
+push 3607
+push 46972659
+push 9437
+push 6078
+min
+push 3704
+push -302
+push -7545
+push 2720
+min
+push 5808
+push 512938064
+pop
+push 1402
+pop
+push -4643
+min
+pop
+push 9877
+pop
+pop
+push 1646
+push 3564
+min
+push -878
+push 2212
+push -2568
+push 1191
+pop
+push 8014
+pop
+push -9601
+push -5199
+pop
+push -591
+min
+push 9938
+push 1897
+push -66
+pop
+push -5923
+pop
+push 2040
+push 8460
+push 1013
+push -6544
+push -5825
+min
+push -9039
+push 166
+push 8678
+push -4805
+push -4743
+push 3861
+push -2028
+min
+push 9771
+push -2506
+push -5341
+push -5084
+push 9902
+push -8782
+pop
+min
+push -7681
+push -4814
+push 8913
+push 7520
+push -624
+min
+push -5907
+push -7762
+push -8481
+push -1600
+push 7732
+push -166
+push 5015
+push -5216
+push -3325
+push -3059
+pop
+push -4116
+pop
+push -4264
+push 5782
+push -6440
+min
+min
+push 8481
+push -4620
+push 5682
+push -1230
+push -3311
+push -5859
+push -4990
+push -2587
+push -6063
+push 8254
+push -4012
+push 6528
+min
+push -6579
+push -4735
+push 2724
+push 4935
+push 3567
+push 6058
+push -6508
+push 5250
+min
+push 5610
+push 1560
+push 6648
+push 7963
+push -2171
+min
+push -503182394
+push -1217
+min
+push 7440
+push 9185
+push 3695
+push -7737
+push -226
+push -8825
+push -455
+push 7890
+push -8470
+push -4613
+push -6827
+push 7556
+push -5187
+push 216
+push 2389
+push 4079
+push -3560
+pop
+push 3777
+push 7004
+push -3201
+pop
+push -997
+push -8332
+pop
+push -5328
+push -1514
+push -582
+push -168
+push -5191
+push 4531
+push -3755
+push -8974
+push 3582
+pop
+push -1798
+min
+push -7013
+push 4684
+pop
+push -183
+push 4153
+push 1879
+push -3684
+pop
+pop
+push -5025
+push -2720
+push 2511
+push 903
+push 4243
+pop
+push 2192
+pop
+pop
+push 7693
+push -9643
+push 4762
+push -8594
+push 5268
+push 2432
+push 9408
+push -7164
+pop
+push 6601
+push -1333
+push 5856
+push 9076
+push -8030
+push -2951
+push 7170
+pop
+push -1715
+push 2582
+push 8068
+pop
+min
+push -8350
+push -7992
+push 2168
+min
+push 478
+push 9684
+push 8251
+push 8855
+push 7815
+push 67
+pop
+push 4765
+pop
+push -8677
+push 9590
+push -7598
+push -1947
+push -9137
+pop
+push 8711
+push -8844
+push 471
+pop
+push -7374
+push -5747
+pop
+pop
+push -9596
+push 8674
+push -1826
+push -263850598
+push 1746
+push 2951
+push -1439
+push -5892
+push -1796
+push 7636
+push -2286
+min
+push 9148
+push -1503
+push -9973
+push 907
+pop
+push -1404
+push 7525
+push 7084
+min
+push 7980
+push -2673
+push -8503
+min
+push -1427
+push 90
+push -4465
+pop
+push 180
+push 9185
+push -8545
+push -1242
+push 9420
+pop
+min
+push -9583
+push -9714
+push 3428
+push 1451
+min
+push -7093
+push -4250
+push 2899
+push 1254
+push 6717
+push -7261
+push -2669
+push 827
+push -650
+min
+push 124706286
+push 5005
+min
+push 8670
+push -1171
+pop
+push 6704
+push 8392
+push -6293
+push -294
+push -9274
+min
+push -5579
+min
+push -7113
+pop
+push -7243
+pop
+pop
+pop
+push 8630
+push 7513
+push -5242
+push -6828
+push 8274
+push -2683
+push 9116
+push 5216
+push -8963
+push 2610
+push -2703
+push 3561
+push -3758
+push 1706
+push -6074
+push -1542
+push -633440181
+push 2594
+push -298
+push 3741
+push -2267
+push 4868
+pop
+push 2008
+push 1215
+push -5383
+push 3360
+push 5029
+push 5870
+min
+pop
+push -6980
+push 2789
+push -3498
+min
+push 2176
+push 5607
+min
+push 7354
+push -6329
+push 909076992
+push -2670
+push 9715
+push -980735346
+min
+pop
+min
+push 4620
+push -2907
+push -9224
+min
+push 7156
+push 2902
+min
+push 5829
+push -5985
+push -160
+push 2893
+push 3189
+pop
+pop
+push -6698
+push -9399
+pop
+push -3171
+push -8321
+pop
+push 1862
+push 9212
+min
+push 1276
+push 207
+push -7319
+push -1510
+push 6149
+push 7174
+push -8292
+min
+push 3878
+push 3794
+pop
+min
+push -378152934
+push 4230
+pop
+pop
+push 3800
+push -674
+push 5848
+pop
+push 2938
+push 365452036
+push 8549
+push 8112
+pop
+push -7040
+push 9856
+push -4379
+push -8566
+pop
+push -9612
+push -5457
+push 5173
+push 524
+push -3857
+pop
+push -981
+min
+push -8862
+pop
+push 7473
+push 4736
+pop
+push -24
+push -5742
+push -5645
+push -9527
+push -9943
+pop
+min
+push 5259
+push 466
+push 3715
+push -7103
+pop
+push -7335
+push 1604
+push 444
+push -1835
+min
+push 3947
+push -1835
+push -9035
+push 2533
+push -3582
+pop
+push 6570
+push -6037
+push 8702
+push -1387
+push 1862
+min
+pop
+push 4843
+push 1738
+push -8678
+push -1050
+push 309
+pop
+push 6293
+push 530
+push 4233
+pop
+push -2245
+pop
+pop
+push -3349
 push 2808
-push -5343
+push 9096
+push -8767
+push 6316
+push -7837
+min
+push 2812
+push -2231
+push 1786
+push -5073
+push -7685
+push 3604
+push 3081
+push -9813
+push -5577
+push 8822
+push 9360
+push 9372
+push -6242
+push 8407
 pop
+push -3444
+push 3764
 pop
-push -6537
-push 6970
+push 811
+min
+push -9263
+push -702229320
+push -6190
+push -5562
+push -489
+push -2344
+push 7825
+min
+push -9013
+push -4237
+push 9538
+push -6474
+push 8869
+push -9949
+push 345
+push -921258348
+push -3138
+push 6288
+min
+push -7346
+push 3911
+push -2868
+min
+push 7035
 min
 min
 pop
-push 4613
+push 7629
+push 3481
+push -4680
+push 9655
+push 7873
 pop
 min
-push -7768
+push -3931
 min
-push -1045
+push 8274
+min
+min
+push 1480
+push 7392
+push 7747
+push 8504
+push -8079
+push 3342
+push -8528
+min
+pop
+pop
+push 5230
+push -7430
+push -6072
+push -1970
+pop
+push -6140
+push 6046
+min
+push 2585
+pop
+push -873
+pop
+push -7420
+push -3239
+push 8249
+push 7335
+push -6852
+push 3236
+push 9514
+push -1842
+push -2248
+pop
+push 3800
 push 6421
 min
+push 3574
+push 7743
+push -8948
+push -8844
+push 1467
+push -6934
+push 7252
+push -6652
+push 869
+push -3708
+push 4247
+push 3506
+push -7848
+push 7633
+push -9111
+push -7493
+push 5070
+push 587
+push -5483
+min
+push 6457
+push -1492
+push -555
+push -3500
+push -4568
+push -9193
+pop
+push 4643
+push 7657
+min
+push -6712
+push 5645
+push -2362
+min
+push -5534
+push 433859615
+min
+push -952
+push 83
+push 6895
+push -9157
+min
+push 8861
+push 7389
+push -9809
+push -7672
+push -9224
+push -1400
+push -5019
+push -1245
+push 9404
+push 8111
+push -4033
+push -5261
+min
+push -3142
+push 8496
+push -7604
+push 8128
+pop
+push -8867
+push -429
+push -610
+push 9864
+push 397
+push 9093
+push 7469
+push 2233
+push -7559
+pop
+push -1423
+pop
+push 2109
+push -449
+push -8274
+push -4264
+push -8213
+push -5522
+push 6308
+push -1425
+min
+pop
+push -3671
+push 2719
+push 5847
+push -4845
+min
+push 2773
+push -9179
+push 5296
+min
+push -3816
+pop
+push -2203
+push -1919
+push -214
+push -2271
+push -1191
+pop
+push -9100
+push -4028
+push -7546
+push -3890
+min
+push -2564
+push 6878
+push -7354
+push -9395
+push 5712
+push -1943
+push 9301
+push 6808
+push -8746
+min
+push -3039
+push -5541
+push 5415
+push -2895
+push 2496
+pop
+push 809
+push -1451
+push -7317
+push 6887
+min
+push 6840
+push -8869
+push -9300
+push -9180
+push 3598
+push 7594
+push -4443
+push 4666
+pop
+push -1948
+push -997
+pop
+push 6745
+pop
+push 733
+push -6236
+min
+push -180
+push 4580
+min
+push 8831
+push -4055
+push 9205
+push 8432
+push 7917
+push -3107
+push -5824
+pop
+push 7395
+push 2232
+min
+push -7336
+push 2473
+push 5874
+push -1571
+pop
+pop
+min
+push 1337
+push 4980
+push 959
+push 9603
+push 7136
+push -919
+push -136258121
+push -1618
+push 1848
+push -1738
+push 9104
+push 101824471
+push 4390
+min
+push -4046
+pop
+push 5960
+push 9210
+push 9460
+pop
+push 8205
+push -1003
+push 4411
+min
+push -4242
+push 915
+push -3340
+push 7714
+pop
+min
+push 9339
+min
+push 5533
+push 3695
+push 7177
+push -8307
+min
+push 1599
+push 8452
+pop
+push 1226
+push -3465
+min
+push -941
+push 1866
+pop
+push 3348
+min
+push 9230
+push -4577
+push 436
+push 950
+push 120
+push -4632
+push 7671
+push 2729
+push -7712
+push 9253
+push 3478
+min
+push 4148
+push 3460
+pop
+min
+pop
+push 2157
+min
+push -6190
+push -6754
+min
+pop
+pop
+pop
+push 2266
+push 6545
+pop
+push 9602
+push 674
+push -2695
+push -7593
+push -764065380
+push -7527
+push -9826
+push 7709
+min
+push -6180
+push 3486
+push -2315
+push -8800
+pop
+min
+pop
+push 4665
+push -2817
+push -9798
+push -7959
+push -7374
+min
+push -584
+push 6619
+push 9002
+pop
+min
+push 5152
+push -6364
+push 1040
+min
+pop
+push -7787
+push -4712
+push 3286
+push -4476
+push 2403
+push -5989
+push -6322
+push 1515
+push -4012
+push 8759
+push 8515
+min
+push -6779
+push 1407
+pop
+push -9340
+push 9021
+push -804421102
+push -4280
+push 7192
+push -8894
 min
 min
-push -6345
-push -1913
-pop
-push 9273
-pop
+push -1576
+push -2615
+push 5294
 min
 pop
 pop
+push 5533
+push 187389245
+push -3194
+push -2298
+push 4779
+push -2271
+push 5267
+push -6535
+min
+push 8593
+push -1274
+push 4145
+push -2183
 pop
-min
-push 1265
-pop
-min
-push -4874
-min
-min
-min
-push 1230
-push -2465
-pop
-push 5300
-push 2681
-push -8015
-push 3711
-pop
-push -8517
-push -4929
-push -2120
-push 3976
-push -8150
-push -8964
-push 5151
-min
-push 1310
+push 3798
+push -4771
+push -2886
+push 6123
+push 8517
+push 8260
+push -2572
 min
 min
-push 7365
-push 7865
-push -5597
-push 2410
+push -2398
+push -2938
+push 5656
+push 3753
+push 8625
 pop
-push 4182
-push 9452
+push -8612
+push -9240
+push 152832077
 pop
-push -1568
-push 2950
+pop
+push 9169
+push -5171
+push -2187
+push 2885
+push -9254
+push -8523
+push -9401
+push 1117
 min
-push 9211
+push 6868
+push -9523
 pop
-push 1132
-pop
-pop
-push -7015
-pop
+push 1559
+push -6376
+push -5599
+push -8004
 min
-push -2148
+push 9227
+push -604512971
+push -7613
 pop
-pop
-push 7238
-push -2245
-min
-push 4204
-push 8312
-push 5970
-min
-pop
-push -8195
-push 4697
-push 1240
-pop
-min
-push 5798
-push 1200
-push -4009
-min
-push 8027
-min
-min
-pop
-push 1098
-push -4131
-pop
-push 7247
-push -8873
-push 4632
-push 2271
-push 101
-push -1931
-push -5813
-pop
-push 5063
-push 4116
-pop
-push 239
-min
-push -7268
-push -6232
-pop
-push -4104
-push -2854
+push -8135
 pop
 min
-push 4904
-push 3922
-push 5407
+push -3129
+push 90
+push -9791
 pop
-push 601
-push -8980
+push -7362
+push -717
+push -5035
+push 141
+push -7060
+push -2177
+push 7956
+push -4830
+push -7557
+push -668
+push 5907
+push -3295
+push 3218
 pop
-push 4063
+pop
+push -6261
+pop
+push -2007
+push -2643
+min
+push 4785
+push -4241
+push -9856
+push 8828
+push 6768
+push 2
+push -4532
+pop
+push -8726
+pop
+push -4349
+min
+pop
+push -6445
+push -8730
+push 3289
+push -6901
+pop
+push 684126848
+pop
+push 1441
+min
+pop
+push 5757
+pop
+push -8407
+push -4413
+push -3647
+pop
+push 1417
+push 2434
+min
+pop
+push -6698
+pop
+push -902
+push 2457
+push 7227
+push -7092
+pop
+push 9574
+push 3746
+push -6974
+min
+push -2029
+min
+push -2099
+push -9627
+push 9140
+pop
+push -4203
+push -8221
+min
+push -5013
+push 1253
+push 129
+push 9195
+push -6727
+push 7333
+pop
+push 7826
+push -530756565
+push 3885
+push 9710
+push -8153
+push 6688
+min
+push 7801
+push -3214
+push 735
+push 7611
+push -7069
+pop
+push -9318
+min
+push -5492
+push -4147
+push -2959
+push 2378
+pop
+push -7671
+min
+push -4868
+push -4744
+push -4503
+push -4722
+push -347571812
+push -6281
+push 283
+push 7943
+push 85
+push 8390
+min
+push 3742
+push -3669
+push 211
+push 1891
+pop
+push -837
+push 6774
+pop
+push 1891
+push 8744
+push -7665
+push 7077
+push -5531
+push -9177
+push 88
+push 5901
+push 8173
+push -2542
+push -783
+pop
+pop
+push -635221995
+push -8842
+push -4216
+push -3217
+push 4698
+min
+push -937
+push -4339
+push 528
+push 3608
+push 4558
+push 4998
+push 5638
+push 2902
+push -7729
+pop
+push 6271
+push -9284
+push -4944
+push 9635
+push 5758
+push -3594
+min
+pop
+push -148106179
+push -8751
+push 8583
+push -1748
+push 6976
+push 6275
+push -8131
+push -1547
+push 276
+min
+push 6957
+push -1608
+push -4340
+push 1852
+push -2942
+min
+push 8954
+push 988
+pop
+push -9421
+push 255
+min
+push 8945
+push 9054
+push 8409
+min
+pop
+push 1162
+min
+push 9753
+push 6644
+push 1740
+push -2525
+push -6283
+push 4061
+pop
+pop
+push -9288
+push 9814
+push 4067
+push -1616
+push -1935
+push 5727
+pop
+push -4367
+min
+push 1470
+push 8888
+pop
+min
+push -4301
+pop
+push 9559
+push -9598
+push -8645
+push -737
+push 3774
+push 7703
+push -961135645
+push -7708
+min
+push 3937
+push -2770
+push 2229
+push 7555
+push -5445
+push -130
+push 3423
+push -7043
+min
+pop
+min
+min
+push 7060
+push -8552
+push 9526
+push 4134
+pop
+push 5523
+min
+push 9210
+push -681
+push 3384
+push 2044
+push -974
+pop
+push 4841
+push 5404
+push -9323
+push -631
+push 2807
+pop
+push 9761
+push -7475
+push 1951
+min
+push -5179
+min
+push -7744
+push 7341
+push 2543
+push -9002
+push 7435
+pop
+push 6531
+min
+pop
+push 1866
+pop
+push -339
+push -3051
+push 19
+pop
+push 548
+push 5514
+min
+pop
+push -1793
+min
+push -7940
+min
+push -6196
+push 8032
+push 9834
+push -964
+pop
+push -4973
+push -2690
+min
+push -851
+push -3291
+min
+push 6332
+push -3970
+min
+pop
+push -1610
+min
+push -6423
+push -6196
+push 5271
+push -7096
+pop
+push -3651
+push -452940126
+push 7654
+push -4295
+push 1533
+min
+push -6895
+push 1040
+min
+push 3954
+min
+push 7830
+pop
+push -4427
+push 9912
+push -777
+pop
+push 1198
+pop
+push -2234
+push 6463
+min
+push -2614
+min
+push 9084
+push -3602
+push -7393
+push -2443
+min
+push 2388
+push 6179
+push 8710
+pop
+push -1074
+push 3050
+push 3138
+min
+push 6050
+push 7611
+push 4955
+push 3073
+push 9915
+push 6780
+push 5659
+push -9012
+min
+pop
+push -9335
+pop
+push -2375
+push -2836
+pop
+min
+push 6400
+push 213
+push 8435
+push -8104
+push 6370
+push 4229
+pop
+min
+push -7652
+push 3733
+pop
+push 4509
+push -8454
+push 1650
+push -2689
+push 3180
+push -3948
+pop
+push 1110
+push 5064
+push -8765
+push 5904
+push 6617
+push -5863
+push 5433
+push -1266
+push -6422
+push 8520
+min
+push -7923
+push 3606
+push 3442
+push -537297600
+push 8935
+push -8279
+push 6412
+pop
+push 4721
+pop
+push 1356
+push -458
+push 887
+push -6643
+pop
+push 1417
+push -5793
+push 7562
+push 9557
+push 1484
+push -4945
+push 9146
+push 3249
+min
+push 9761
+pop
+push 928
+push -2096
+push 9233
+push -5892
+pop
+pop
+push 736
+push 2393
+min
+push 8524
+push -2615
+push 685388436
+push -4411
+pop
+push 65020253
+push -2947
+push 646617880
+push -3767
+push 386
+push -3059
+push 7224
+pop
+push -4751
+push -9953
+push 5371
+push -8229
+min
+push -7966
+pop
+push -9483
+push 4610
+push 3970
+push 3753
+min
+pop
+push -600
+push -8136
+min
+push 1275
+pop
+push 2266
+push -3602
+push -516
+push 3673
+push -7682
+push -2163
+min
+push -2751
+push 985195044
+push -859719673
+pop
+push 822
+pop
+push 6119
+push 2675
+push -9560
+pop
+push 8557
+pop
+min
+push -4904
+push -4596
+push -9192
+push 744015917
+push 8890
+push 571342409
+min
+push -3349
+push -2461
+pop
+push -9428
+push 3529
+push -3217
+pop
+push 2211
+push -2583
+push 6992
+push 211
+push 8581
+push -430
+push 2002
+min
+pop
+push -7849
+min
+min
+min
+push -4954
+push -899
+pop
+min
+push 7443
+push 3152
+push -1398
+pop
+push 5084
+push -8478
+min
+push -1349
+push -8890
+push 3070
+push 5425
+push 7264
+push -727
+min
+push -8586
+push -9302
+min
+push -2397
+push 7145
+push 5716
+push -5436
+push -1689
+push 50
+push 8346
+push 1366
+push -8636
+push -5875
+push -3261
+min
+push 5337
+push -3284
+pop
+push 4132
+push -6314
+push 1807
+push 6231
+pop
+push -6561
+push 8122
+min
+push 4425
+push -7687
+push -626
+push -4482
+push -5943
+push 9016
+push -7137
+push 6262
+push -569
+push -4894
+push -3812
 push -4187
+push 30
+push -2368
+push -7156
+min
+push 1627
+push -6503
+push -7010
+push 7686
+push -8100
+push 6139
+push 8557
+pop
+pop
+push 421
+push -9670
+push 395435516
+min
+min
+push 81
+pop
+push -5606
+pop
+push 6424
+pop
+push -5718
+push -8706
+pop
+min
+push -1598
+push 4197
+push 5655
+push -3868
+push 3003
+pop
+push 382
+min
+min
+push 1948
+push -8811
+push -4357
+pop
+push -5229
+push -3900
+min
+push -2038
+push 5706
+pop
+push -7202
+push 3912
+pop
+min
+push -9738
+push -2750
+push -1954
+push 4169
+push -4556
+push -6955
+push 2845
+push 8740
+push -9934
+push -20
+push -1781
+push -7783
+push 4535
+push -6629
+push 1638
+push -738055956
+push -9464
+pop
+push 6684
+min
+push -8810
+min
+push -9840
+push -523126763
+push 4802
+push 9044
+push -1637
+push -7942
+push -2620
+push -1167
+pop
+min
+pop
+pop
+push 9503
+push 5211
+push 9816
+push -5400
+push -4773
+push -189
+pop
+push -941
+push -3013
+push -7413
+push -6576
+pop
+push 8204
+push 366
+push 6158
+push 832
+min
+push -8256
+min
+pop
+push 9355
+push 5653
+min
+push 4060
+push 9378
+push 1333
+push 23
+push -5924
+pop
+pop
+min
+push 5898
+push 7091
+push 6368
+push -239
+push -6745
+push -1271
+push -7704
+push -8492
+push 712
+min
+push -4937
+push 9358
+push -7277
+push 8948
+push 3038
+push -5599
+pop
+push 6969
+push -7220
+push -9627
+push 5061
+min
+push 7053
+push 4776
+push -7045
+push 2367
+push 8350
+push -2349
+push 4753
+push 8580
+push -4880
+push -973
+min
+push 4957
+push -3478
+push 2022
+pop
+pop
+min
+push -1171
+push 3395
+push -1830
+push 931
+push -3123
+pop
+push -3926
+push -1190
+push 8034
+push 799
+push 3429
+push 6618
+push -1253
+push -6351
+push -5173
+push -2901
+push 2451
+push 5043
+push -7816
+push 2752
+pop
+min
+push -1649
+push -4449
+push -2246
+push -7191
+min
+push -84
+push -3149
+push -7197
+push -8570
+push 5771
+push -9539
+push -241901837
+push 3023
+push 2757
+push -5295
+push 5807
+push -2501
+push -9949
+push -4702
+push -192
+pop
+push 2651
+pop
+push 4082
+pop
+min
+push 5784
+push -4197
+min
+push -1850
+push 660
+push 5531
+push -4801
+min
+push 4258
+push 6612
+min
+pop
+push -1285
+push -8987
+min
+push 4012
+push 824
+pop
+push 752
+push -6592
+push -7270
+push -7746
+push 4203
+push 7773
+push 3444
+push 2020
+push 317
+push 9658
+pop
+push 2693
+push 7834
+pop
+push 2057
+push -9202
+min
+push 5206
+push -2455
+push -4015
+push -4037
+push -6755
+push 4493
+push -8582
+push -1875
+push -9305
+push 6303
+push -8279
+push -5495
+push -1725
+push 8559
+push 3234
+pop
+push 8078
+push 5452
+push -8489
+push 3947
+push -4848
+push 6147
+push -5358
+min
+push -1820
+push -9223
+push -8232
+push -3584
+push -1797
+push 16441964
+pop
+push 1457
+push 3024
+min
+min
+push -8081
+push -2707
+push 671
+min
+push 8664
+push 1226
+pop
+push 655807177
+push -9504
+push 2977
+push -4594
+push -1082
+push 3981
+push 3636
+push -3932
+min
+push 3888
+push -6874
+push -5869
+push -8151
+min
+push -9984
+push 8372
+push 4230
+min
+push 864
+push -461
+push -7709
+push 4471
+pop
+push -5620
+push -9427
+push 7390
+push 8469
+pop
+push 2723
+push -5096
+push 6769
+push -1274
+push -4825
+push -9191
+push -4085
+push -8047
+push 8839
+push -2856
+min
+push -9589
+push 2025
+push 4698
+push 2577
+push 5177
+push 6535
+push -2656
+push -5236
+push 4635
+push -642
+pop
+pop
+push 9362
+pop
+push -5367
+push -2605
+pop
+min
+push -8656
+push 6081
+push 7435
+push 3604
+push -9351
+push -1676
+push 1152
+push -3505
+push -5186
+push -1465
+push 423
+push 9536
+push -7513
+min
+push 2188
+min
+push -2101
+push -9195
+push 7233
+push 4210
+push -9395
+push 2789
+push -6251
+push 7892
+min
+push 4722
+push -3577
+pop
+pop
+push -4466
+push -2692
+push -5252
+push -2511
+push 8867
+push -6247
+push 4679
+push 9710
+push -532
+pop
+push -56
+push -2826
+push 2209
+min
+push 9290
+push -7703
+push 3064
+push 6007
+push 4256
+push 6513
+push -4133
+push 688838409
+push -8564
+min
+push -6205
+push 4738
+push -8824
+push -807659429
+push 1843
+push 5709
+pop
+min
+pop
+pop
+push 8711
+push 5486
+push 5637
+push 1986
+push -4274
+push 4915
+push 8587
+push 4991
+min
+min
+push -5873
+push -6122
+push 5579
+min
+push -8392
+pop
+push 190
+pop
+push -6710
+push 9539
+push -5969
+push 4130
+push 4059
+push 2582
+push 8960
+push -4659
+push -2537
+push 2186
+push -2876
+min
+push -2046
+push 1998
+push 6775
+push -8006
+min
+push -8810
+push -8810
+min
+pop
+pop
+push -1927
+push -1321
+push -2058
+push -3234
+push 7720
+push -1528
+min
+min
+min
+push -703
+pop
+push -3387
+push -6501
+push 9298
+push 2809
+push -6471
+push -7054
+push 4246
+push 7431
+push 4485
+push -7429
+push 3952
+pop
+push 3736
+min
+push 3177
+push -9467
+pop
+min
+push -4880
+pop
 min
 min
 pop
-push -4000
+push 3343
+push -6887
 pop
+min
+push 526
+push -9818
+push 857
+pop
+push 3260
+push 4824
+push -3381
+push -1018
+push -6694
+push -910
+push -9874
+push 4107
+pop
+push -5277
+min
+push -314
+push -5084
+push -1133
+push 989
+push -3384
+push 6763
+push -8870
+push 2417
+push -2025
+push 3334
+min
+push 891
+push -3591
+push -2064
+push 2220
+push 4109
+push -9686
+pop
+push 2620
+min
+push 9616
+push 7668
+push 3905
+push -5336
+push 4237
+push 2095
+pop
+push -3006
+push -6865
+push 5395
+pop
+push 2821
+push 5170
+push 339
+pop
+push -3987
+push 9660
+push 6257
+push -8917
+push 4859
+push 7716
+push 5920
+push -8094
+push 8363
+pop
+push -7221
+push 3736
+pop
+pop
+pop
+push 3008
+push 7903
+push -7648
+push -4638
+push -9220
+push -8977
+push -5289
+pop
+push 5202
+push 4112
+pop
+push 6436
+push 3364
+push 8376
+push 3085
+push 8363
+push -8952
+push -1600
+push -8287
+push -99793329
+push 8753
+push -1908
+push -2601
+push -7661
+push 6564
+pop
+min
+pop
+pop
+push 7517
+push -6764
+pop
+min
+push -8357
+push -9584
+push 700375963
+push 9767
+push 4694
+pop
+push -7159
+push 4267
+min
+push 6490
+push -4424
+push 4384
+pop
+push -9479
+push -767
+push 3101
+push -4267
+push 1691
+pop
+push 1080
+min
+min
+pop
+push 4300
+min
+push 9843
+push 1272
+push 2663
+push -4082
+push -3486
+push 732385899
+push -4622
+push 974
+push 1540
+min
+pop
+push 455
+push 6198
+min
+push 3608
+push -5460
+push 5000
+push -7334
+push -6201
+push 4615
+push 4447
+min
+pop
+pop
+push 1704
+push 2947
+push -8837
+pop
+pop
+push 1714
+pop
+push -8373
+push 476
+push -4632
+push 5528
+push -7661
+push -7091
+push -4091
+push 4971
+push 6588
+push 4541
+push -5063
+push 810
+push 8886
+push 7939
+push -5587
+min
+min
+push 7173
+push -5180
+pop
+push 3766
+push 4018
+push -6194
+push -2899
+push -9726
+push 5256
+push -4336
+push -6253
+push -929
+min
+min
+push -604
+min
+push -1336
+push 4062
+push 7978
+push 9812
+push 1999
+push -5544
+push 6207
+push 6225
+pop
+push -5992
+push 9151
+min
+push 3168
+push -3290
+push 249153148
+push -1229
+push 9773
+push -6117
+push -2797
+push -9867
+min
+push -9756
+push -6230
+push 442263155
+push -4700
+push 3875
+push -1160
+min
+push 2016
+push -6901
+push 8656
+pop
+push 1872
+push 7455
+push 3632
+push 8128
+min
+push 4271
+push 727
+push -8178
+pop
+push 403
+push 175
+push 1076
+push 521
+push -5328
+push 2847
+push -3640
+push -7891
+push 7561
+push -2971
+push 1010
+pop
+push 5654
+pop
+push -785901925
+push 2662
+push 8437
+push -2136
+pop
+push 1645
+min
+push 5286
+push 289
+min
+min
+pop
+push 4224
+push 4288
+push -6611
+min
+push 339
+push -9819
+push -3138
+push 5415
+pop
+push 2944
+push 8867
+push 5302
+push -3350
+push 3792
+push -3114
+push 6511
+push -3367
+push 3732
+push 8366
+push -8716
+push 4943
+pop
+push -2646
+push 6472
+min
+push -551
+push 4035
+push 4447
+push 6342
+push -9815
+push -7042
+push -5622
+pop
+push -8107
+min
+push -9147
+pop
+push 9346
+push -8073
+min
+push -2697
+min
+pop
+pop
+push -8031
+push -5211
+push 6682
+push -550
+push 8766
+push -2513
+push 2766
+push -4353
+push -4342
+push 5049
+push 6237
+push 1116
+pop
+push -1439
+push -2499
+push -2075
+push -9330
+min
+push -2317
+push -3251
+push 1411
+push 8163
+min
+pop
+push 344336339
+pop
+push 8088
+push 4468
+push 5064
+push 1480
+push 7674
+push -6792
+push 1436
+pop
+pop
+push 2375
+push -180
+push -8172
+push 5269
+min
+push -4948
+push -4145
+push 797
+push -2538
+push 4731
+pop
+min
+push -5702
+push 6323
+push -4888
+push -3441
+push -8559
+push -7005
+push -4033
+push 1513
+push 9333
+push -3533
+push -4063
+push -1558
+push -3703
+push 9540
+push 7418
+push 8062
+push -9226
+push 4187
+min
+push 3850
+min
+push -9529
+push -4741
+push -8684
+push -144
+push -9364
+min
+push -7911
+push 5538
+push -5907
+push -815
+push -4022
+min
+push -8943
+push -2410
+pop
+push 9802
+pop
+push 2589
+push 8596
+push -960838937
+push 2140
+push -7454
+push -275
+push -1003
+push -3322
+push -8482
+push 4716
+push -8789
+push 6340
+push 3582
+min
+push 8841
+push 1419
+push 8526
+pop
+push -1764
+push 758
+push -3429
+pop
+push -7952
+push -7184
+push 6527
+push -9080
+push -2864
+push 3961
+push 9144
+min
+push 9103
+push -6563
+push -792
+push 6452
+min
+pop
+push 4457
+min
+pop
+push -4327
+push 8362
+push 6770
+min
+push -567
+push -4051
+push 5864
+push -7948
+push 351
+pop
+min
+push -6413
+push -1013
+push -383
+push 6588
+push -175359975
+push 9199
+pop
+push -3983
+push 1213
+push -4081
+push 9604
+push -886
+pop
+pop
+push -2762
+push -7890
+push -7440
+push -5075
+pop
+push 405
+pop
+pop
+push -7806
+push -7140
+push 6903
+pop
+pop
+push -5950
+min
+push 7738
+pop
+push -539
+push 2072
+push -9114
+min
+push -7153
+push 2035
+push -3956
+push 2997
+push -8699
+push -3282
+min
+push 7217
+push 7521
+min
+pop
+pop
+push -4124
+push 1206
+push -5590
+push -9422
+min
+push -4538
+push -7664
+push 3837
+push -3052
+push -5718
+push -4433
+push -7393
+push 8699
+push -9785
+push -9049
+push 5520
+push 6059
+push -9775
+push 3481
+push 3725
+push -8628
+push -689672202
+push -1240
+min
+min
+pop
+min
+push -6640
+push -5531
+push -2270
+pop
+push 9826
+push -6386
+pop
+push 4580
+push -7885
+push -878
+push -4076
+push -7124
+push 8460
+pop
+min
+min
+push -1829
+push 9695
+push 1336
+push -8934
+min
+push -1616
+push 8303
+push -9264
+push 2727
+pop
+push 5341
+push 6538
+push 8444
+push 5097
+push -9604
+pop
+push -3101
+push 3740
+push -987
+push 2618
+push -2245
+push 268812702
+push -1143
+pop
+push 9597
+push -7175
+min
+push -1855
+min
+push -5896
+push -3661
+push -7918
+push -6926
+push 946104907
+push -6862
+push -6081
+push 3281
+min
+push -521
+push 1926
+push 9203
+pop
+pop
+min
+push 7287
+push -1908
+push -5907
+pop
+pop
+push 6325
+push 9163
+push -1477
+push 9345
+push -8113
+push 2168
+push 3916
+push -7878
+push -7262
+push -2394
+push -1615
+pop
+push -3317
+push -2271
+push -881
+pop
+push 7401
+push -8438
+pop
+push 8278
+push 6322
+push -398
+min
+min
+push -9527
+pop
+push 3854
+pop
+push 4337
+push 2768
+min
+push -7333
+push 6405
+push 6623
+min
+push 3547
+pop
+min
+push 2176
+push -324
+push -6993
+push 2379
+push -3563
+pop
+push 636
+push 408
+push -8373
+pop
+min
+push 8504
+pop
+min
+push 549
+push -567
+min
+push 4644
+push 1671
+push 7847
+push -9558
+push -3316
+min
+push 3465
+push -8124
+push -8620
+push -3888
+push -9100
+push -5895
+pop
+push -7727
+push 9483
+push 345603378
+pop
+push 7037
+push 402
+push -997
+push 7052
+push 969
+push -3436
+pop
+push 3781
+push -1853
+push 2091
+push 5851
+push -228
+pop
+push -363
+pop
+push -1331
+pop
+push -7325
+push 2546
+push 7199
+push -3388
+pop
+pop
+push -396
+push -3225
+min
+push -653
+push 6522
+push -5947
+push 4418
+push 736
+pop
+push 3886
+push -8548
+pop
+push -8178
+push 8056
+push 4144
+push 3515
+push 1028
+push 9328
+pop
+push 7548
+push 3312
+push 8330
+pop
+pop
+push 1317
+push -6821
+push -9007
+push 5593
+push -3083
+push -5238
+push 4348
+min
+push 1454
+push -5548
+push -3955
+push 2333
+push -6737
+push -5626
+push -601
+pop
+min
+min
+min
+push -1748
+push 7223
+pop
+push -1857
+push -3003
+push 2392
+push 5516
+push 7949
+pop
+push 9661
+min
+min
+pop
+push -6168
+push -971
+push -1202
+push -2850
+min
+push 6013
+push -6679
+push 645
+push 3482
+push -7241
+push 7001
+push -2074
+push -5600
+push -7161
+pop
+min
+push -218
+push -9786
+pop
+push 7654
+push 529897635
+push -1092
+push 3698
+push -297636606
+push -155
+pop
+push -3834
+push 235
+push -3543
 push -8141
 min
-push 6472
-push -6586
+push 3222
+push 6280
+push 4606
 pop
-push 5698
-push 6385
+push 294962712
+push -2782
+push -472765300
+push 4860
+push 757
+push 4540
+push 1764
+push 7467
+push 958
+push 117
+push 701
+push 447
+push -281
+push -489
+min
 pop
-push 1627
-push -565
+push 4777
+push -5057
 pop
-push -8929
+push 5572
+min
+push -1110
+push -5722
+push 404710269
+pop
+push -9601
+push -9874
+pop
+push -1280
+push -2041
+pop
+push -6122
+push 8890
+push 6161
+pop
+push -1822
+push 243519988
+min
+push 608
+push 7008
+push -6036
+push 9971
+push 1949
+push -6732
+push 5770
+min
+push -5522
+push -5244
+push 4616
+pop
+min
+push -3598
+push 6788
+push 1447
+min
+push 8134
+push -2755
+push -9411
+push -6736
+push 4282
+push -621
+push 2884
+pop
+push 870
+min
+push -2967
+push -3175
+push -3311
+min
+push -3202
+push -5888
+push -8815
+push 2229
+pop
+push -613
+push 3732
+push 2874
+push -192751667
+push 3710
+push -5971
+pop
+push 930308268
+min
+min
+min
+min
+push -6259
+pop
+push -2559
+pop
+push -2913
+push -7308
+push 3745
+push 7444
+push 1447
+push 2933
+push -836
+min
+min
+push -8247
+push -4833
+min
+min
+pop
+push 9266
+push -4371
+push 9641
+push 176237031
+push -3396
+push -4231
+pop
+push 4122
+push -1595
+push -5913
+push -7915
+push -2285
+push -6434
+push 8345
+push -4862
+min
+push 8507
+pop
+push -2298
+pop
+push -206
+push -7239
+push 1799
+min
+pop
+min
+push -6029
+push -9003
+push -3037
+push -9340
+push -3558
+push 9202
+push 3132
+push -9981
+push -3494
+pop
+push 261
+push -5
+push 465
+push 2796
+push -4795
+push 9555
+push 1452
+push 96
+min
+push -4601
+push -7226
+push 8184
+min
+push -2879
+push 1923
+push -5798
+push 4366
+min
+push 1670
+min
+min
+push -8877
+push 8089
+push 210
+push 5491
+pop
+push -1704
+push 1014
+min
+push -75
+push -6100
+push 7109
+min
+push -447
+pop
+push -8479
+push -504
+min
+push 6791
+pop
+push 2441
+push 4432
+push -7001
+push -9697
+push 9984
+push 4355
+push -3069
+push 2710
+pop
+push -5627
+push -7925
+push -6673
+push -9398
+push 7509
+push 1157
+push -1805
+pop
+push 2749
+push 5990
+min
+push 4387
+push 5362
+pop
+push -4271
+push -6480
+push -7107
+min
+push 582889874
+push -7332
+push -3907
+push -105
+push 8090
+min
+push 7067
+pop
+push 1874
+push 6474
+push 3411
+min
+push -8528
+push -7017
+pop
+push 1163
+push -6263
+push 1037
+push 5675
+push -5042
+push 7774
+push -7154
+pop
+push 3284
+min
+push -4463
+min
+push -4060
+push 3429
+push 2195
+push 3007
+push 9130
+push 2517
+push -1986
+min
+min
+push -5393
+push 6532
+push -319
+pop
+push -3493
+push -7599
+push 7671
+push -533660351
+pop
+push 797623560
+push 9821
+push -9650
+min
+push 5033
+push 9230
+push -3063
+push -8489
+push 4511
+push -4806
+push -4913
+push 6545
+push -5212
+push -5565
+pop
+min
+pop
+pop
+push -4098
+push 8685
+push -4575
+push -3592
+push 191
+push -879
+push 6401
+push -911
+push 9913
+push 3919
+push -5720
+push -1406
+pop
+push -5433
+push -4522
+push -9733
+push -6950
+min
+push 123
+push 5997
+push -814867742
+pop
+push 801
+min
+push -1454
+pop
+push 3555
+push 1404
+push -123
+push -6399
+pop
+push 7792
+push 1527
+min
+push -3437
+push -42
+pop
+push 5451
+push 8715
+push 8855
+push -8424
+min
+push 2579
+push -8990
+push -4380
+push 2503
+pop
+push -8201
+push 5356
+push 4291
+push -9394
+push -9155
+push 3865
+push -9294
+min
+push -8382
+push -8608
+push -1344
+push 5093
+push -2097
+min
+push 3650
+push -5116
+pop
+push -1686
+pop
+pop
+push 1921
+push -5542
+push 2253
+push 5085
+push -9701
+push -5341
+push 9940
+pop
+pop
+push 6677
+push -8014
+pop
+push -472
+push 8265
+push -2741
+push 2156
+push 9388
+push 8751
+push -7610
+pop
+push -3291
+push 7889
+pop
+push 8020
+push -551
+push 3142
+push 8859
+push -5777
+push 6837
+push 4593
+push -5561
+push -3576
+min
+push -2610
+min
+push -510
+push -4863
+push 3059
+push -1529
+pop
+push 3172
+push -8808
+push 9486
+min
+push -2895
+push 1849
+push 5742
+push -929152781
+push -7213
+min
+push 9707
+push -1194
+min
+push 1307
+min
+push 941126310
+push 1072
+push 5707
+push 8073
+push 4435
+push -812
+push 3870
+push -7662
+push -8228
+push -1087
+push 2894
+push 7480
+push -33
+push -3437
+push -879
+min
+push 7169
+push -1864
+pop
+push -3558
+push -6401
+push 419
+push 8659
+push 5549
+push -8744
+push -6246
+push 3575
+push -2331
+pop
+push -3957
+push 7120
+min
+pop
+push 8545
+push 3210
+push 9082
+pop
+push 3509
+push 5930
+push 4491
+push 5425
+push -5409
+push -1751
+push -5867
+push 6587
+push -9507
+push 7706
+push -5483
+push 1993
+pop
+push -260
+push 6043
+push 5178
+push 6046
+pop
+push 6055
+push -3180
+push -1228
+push -4113
+pop
+push 7991
+push 3656
+push 3072
+min
+min
+push 2365
+push -8988
+push -4184
+min
+min
+push 9050
+min
+push 6866
+push -9848
+push 1702
+push 8144
+push 8939
+pop
+push 5287
+pop
+pop
+push -8011
+push 6997
+push 487
+push -3290
+push 2130
+push 5693
+min
+push 497908982
+push 9541
+min
+push -3971
+min
+push -5586
+push -8162
+pop
+push -1024
+min
+push -5110
+push 1616
+pop
+pop
+push 4555
+push 5679
+push 7301
+push 9326
+push 8808
+push 3086
+push -4027
+push 157875993
+push 77573694
+push -4696
+push -6510
+push 5977
+push -291076421
+min
+push -7717
+push 1272
+push -154
+push 9768
+push -1343
+push 276
+push 706484486
+push 6072
+push -7134
+push -9120
+push 2944
+min
+push -6927
+push -7939
+push 5540
+push -7473
+push -9180
+push 2048
+push 8691
+min
+push 7854
+min
+push -4283
+push -3852
+min
+pop
+push -8072
+push -4750
+min
+push 9464
+min
+push -9139
+push 3725
+push 1532
+push -514139718
+push -9618
+min
+push 1699
+pop
+push -4124
+push -812272038
+min
+pop
+pop
+push 7505
+min
+min
+min
+min
+push -5679
+push -7595
+push -7167
+push 7391
+push -9082
+push -139
+push -7436
+push -8174
+push -6668
+push -51
+push 9990
+min
+push 3034
+push 3854
+min
+pop
+push -4793
+push 2522
+push -892
+push -897686113
+push -9375
+push -1457
+push 7195
+push 786
+pop
+push 1569
+push 7537
+pop
+pop
+push -3727
+min
+push 4114
+pop
+push 6365
+min
+push -2019
+push -1231
+push -5535
+push -119
+push -875
+push 2597
+push -4490
+pop
+pop
+min
+push 7842
+pop
+pop
+push 6271
+push -724
+push -8193
+push -2504
+push -7130
+pop
+push 8078
+push -3993
+push 4431
+push -3023
+min
+push -2593
+pop
+push 9856
+pop
+push -616
+push 6364
+pop
+pop
+push -9713
+push 3913
+min
+push -8088
+push -9117
+pop
+push 7855
+push 7657
+push 2984
+push -3079
+push -4894
+push 5426
+push -5501
+min
+push -219
+min
+push 1331
+push -7042
+push -7943
+push 6241
+push -9369
+push -2235
+pop
+push -5958
+min
+push 4729
+pop
+push 7208
+pop
+push 8209
+push -2166
+push 2093
+push -9088
+push 7716
+min
+push 673
+push -5567
+push -8918
+push 8344
+push 9543
+push -1375
+push 4818
+push -3174
+push 2059
+push 1538
+push 9556
+pop
+push 1456
+push 623
+push -2430
+push 2397
+min
+push 7822
+push 6852
+push 7908
+push -4070
+push -3987
+push -3747
+push -1213
+min
+pop
+push -9484
+push -932690778
+push 4817
+pop
+pop
+push -1069
+push 5642
+push -3617
+push 3254
+push -8708
+pop
+push -4928
+pop
+pop
+push -7812
+push 5627
+push -1022
+push -1716
+push -1462
+push 5242
+push 5427
+min
+pop
+push -5053
+push 9705
+push -8048
+pop
 pop
 push 1541
 pop
 pop
-push 8555
-pop
-pop
-push 3286
-push 7497
-push 9291
-push 7077
-push -7947
-pop
-push -5613
-min
-push -6069
-push 9029
-push -2683
-min
-pop
-push 1000
-push 3699
-pop
-pop
-push 85
-push -8499
-push 4448
-push 8361
-pop
-min
-push 6196
-push 4972
-push 4295
-push -5840
-push 7590
-push 7904
-min
-min
-pop
-pop
-min
-min
-pop
-min
-pop
-push 2086
-push -9596
-min
-push -8409
-min
-pop
-push -982
-push -3348
-push -2700
-push 6272
-push -4398
-pop
-min
-push -7927
-push 1690
-pop
-push 5348
-min
-push -6252
-min
-push 8511
-push 9121
-min
-min
-min
-push 4176
-pop
-min
-push 4159
-push 5447
-min
-push 3184
-push 325
-pop
-min
-push 6022
-pop
-pop
-push 8256
-push 6317
-push -3787
-min
-pop
-min
-push -4664
-push -5444
-pop
-min
-pop
-push -5714
-pop
-push -5232
-push -9898
-min
-min
-min
-min
-min
-min
-push 1361
-push -6568
-pop
-push -1097
-push 5578
-push 3015
-min
-push 2594
-pop
-min
-push -6061
-pop
-push 102
-push -8294
-min
-push -8150
-pop
-push 610
-min
-min
-push -6390
-pop
-pop
-min
-push -4078
-min
-push 9253
-pop
-push 2706
-min
-push 7459
-push 1809
-push 4932
-pop
-push 6307
-push 2689
-push -7070
-push 4026
-push -1196
-min
-push -4065
-min
-push 2444
-push -9244
-min
-push -233
-pop
-push 6973
-push 348
-push 8492
-push 8242
-push -761
-push -9766
-min
-push -7082
-pop
-pop
-pop
-min
-min
-push -2476
-min
-pop
-min
-pop
-push 5858
-push -7424
-min
-push -8061
-min
-push 1068
-pop
-push 7921
-push 9850
-push 6873
-push 2717
-push -4563
-push 9674
-push 6834
-min
-push -3502
-push -8717
-pop
-push -5423
-push -3654
-push -2292
-push 1204
-push 3798
-push 8302
-pop
-push 7199
-push 2186
-min
-push 9622
-pop
-pop
-pop
-push 4078
-min
-push 9963
-min
-push 8252
-push -4386
-pop
-push -902
-min
-push -4459
-pop
-pop
-pop
-pop
-min
-push 6920
-push 1641
-push -6899
-pop
-min
-min
-min
-min
-push 7401
-push -8840
-min
-min
-pop
-pop
-push 3013
-min
-push 121
-min
-push 3536
-push 6555
-min
-min
-min
-push -6545
-push -9615
-pop
-push 3413
-push 9392
-pop
-min
-min
-push 934
-pop
-pop
-push 347
-min
-pop
-pop
-push -903
-push 7614
-push 9380
-push -3177
-min
-push -2147
-push 6709
-pop
-push 1921
-push -8955
-pop
-pop
-min
-min
-push 5992
-min
-push -3066
-push 7874
-push 6325
-pop
-push 9268
-pop
-min
-pop
-push -3127
-pop
-push -952
-push -2486
-min
-push -5056
-push 8044
-pop
-pop
-min
-pop
-pop
-push 9821
-push 3466
-push -412
-push -4913
-min
-pop
-pop
-push 913
-pop
-push -20
-pop
-min
-push 7621
-push -595
-min
-min
-pop
-push -2417
-push -1762
-pop
-pop
-push 5154
-push -8907
-pop
-pop
-pop
-push 60
-pop
-push -660
-push -2751
-push 6089
-push -2901
-push -8869
-min
-min
-min
-push 1815
-push -5516
-push 4674
-push -6593
-pop
-min
-min
-min
-min
-pop
-pop
-push 8917
-min
-pop
-min
-push -6521
-push 8786
-push -9664
-push -287
-min
-push -4137
-pop
-pop
-push 5884
-push 4300
-push 2102
-min
-push -9533
-min
-pop
-push -9808
-min
-push -5442
-min
-push -8124
-min
-pop
-push -5051
-min
-push 5052
-pop
-push -6111
-pop
-push 3422
-push 5983
-push -299
-pop
-pop
-min
-min
-push 597
-push 1406
-push 5933
-pop
-push 4839
-pop
-push -6589
-pop
-push -2259
-push -6932
-pop
-pop
-pop
-min
-push -2881
-push 9361
-push 3235
-min
-min
-min
-pop
-pop
-pop
-pop
-pop
-min
-pop
-push -2837
-push 3560
-push -2492
-min
-min
-push -3267
-push 8373
-push 1781
-min
-push 403
-pop
-pop
-pop
-push 2140
-push 1430
-push 8044
-push -6176
-min
-min
-min
-min
-push -1776
-min
-pop
-min
-min
-min
-min
-push 7333
-min
-push 7709
-min
-push -4829
-min
-push -6560
-push 607
-push -4294
-pop
-push -8640
-push -9540
-min
-pop
-push -1834
-push 3671
-push -8137
-pop
-pop
-pop
-pop
-pop
-push -5283
-pop
-push 3355
-min
-min
-push 7413
-push -2276
-pop
-pop
-pop
-push 9417
-push 2752
-pop
-min
-pop
-min
-pop
-push 2008
-push -4901
-pop
-push 4217
-pop
-min
-push 460
-push 2179
-min
-push 4112
-push 9923
-push 7819
-min
-pop
-min
-push -3414
-push -2115
-pop
-push -1246
-push 8340
-push 8542
-push 9512
-push 7558
-push 9160
-min
-push 4277
-pop
-min
-push 783
-min
-pop
-min
-push 8790
-push 5529
-push 6331
-pop
-min
-push -3560
-push -4326
-push 3421
-pop
-push 6006
-push 6157
-push 7042
-push 487
-pop
-pop
-min
-push -4459
-pop
-pop
-min
-push -2477
-push 3517
-push -9821
-push 5271
-min
-push 8755
-push 8156
-pop
-min
-push -4345
-push -7887
-push -48
-push -610
-push 8399
-push -2668
-push -8965
-pop
-push -9365
-pop
-push 8464
-min
-pop
-push -4175
-min
-pop
-min
-min
-pop
-push -6983
-pop
-push 4139
-push 7217
-push 5540
-min
-push -2374
-push -3057
-push -9830
-push 6742
-push 4480
-pop
-push -54
-push -3893
-pop
-push 5136
-min
-min
-pop
-min
-push -2553
-min
-push -9325
-push 5515
-push -8033
-min
-min
-push 2574
-push 9132
-pop
-min
-pop
-push -6241
-min
-pop
-push 6172
-pop
-pop
-min
-push -4309
-push 4998
-min
-pop
-pop
-pop
-pop
-min
-push -7683
-min
-pop
-push 5796
-min
-pop
-min
-pop
-push 3686
-pop
-min
-min
-push 2588
-pop
-push -5571
-min
-push -1308
-pop
-min
-min
-min
-pop
-push -8535
-min
-min
-min
-push 7408
-pop
-push -7734
-push -8920
-push 9266
-push 483
-push 6473
-min
-pop
-pop
-min
-min
-min
-min
-min
-push 1441
-push -5541
-push 707
-min
-pop
-min
-pop
-push -4467
-push 2969
-min
-push -7658
-min
-pop
-min
-min
-pop
-min
-push 4222
-pop
-pop
-push 9915
-pop
-push -1401
-push -3782
-pop
-pop
-min
-push -6033
-min
-push -8449
-push 5533
-push 7507
-min
-push 2648
-push -8036
-push 6600
-push -5061
-min
-pop
-min
-push -2516
-push 3860
-min
-push 4932
-push -7223
-push -3415
-push 8139
-push 7508
-push 1043
-min
-pop
-push 1483
-pop
-push -6854
-push 2304
-push -3117
-min
-push 1428
-min
-pop
-pop
-min
-push 239
-push -633
-pop
-push 7478
-min
-push 7256
-push 9009
-push 8940
-push -3685
-min
-min
-min
-min
-min
-push 7387
-min
-pop
-push -3036
-min
-push -2906
-push 1104
-push -897
-min
-min
-push 473
-push -4645
-push 1886
-pop
-push 4155
-min
-push -2891
-push 3014
-push -7356
-push 2265
-pop
-push 7983
-min
-push -8787
-pop
-push 305
-pop
-min
-min
-pop
-push 6917
-push 5296
-min
-pop
-push -224
-push -6110
-pop
-min
-min
-min
-push 4714
-pop
-push -2253
-min
-min
-min
-push 6449
-pop
-pop
-min
-push -1002
-min
-push 988
-pop
-push -1357
-pop
-push -8125
-push -5859
-push 1053
-pop
-push 558
-pop
-min
-push -5713
-push 6943
-pop
-pop
-push -8059
-push -2680
-pop
-pop
-push -1727
-push 4053
-pop
-pop
-min
-min
-push -4706
-push 1033
-push 5049
-pop
-push -5934
-push -6642
-pop
-push 3281
-push -760
-push 7034
-push 126
-min
-pop
-min
-push 1179
-min
-push 86
-push 8043
-push -4813
-push -3508
-pop
-min
-push -6033
-min
-min
-min
-min
-push 3152
-push -8591
-pop
-min
-push 3410
-min
-min
-push -3776
-push -4123
-push 8443
-pop
-push -8086
-pop
-push -4004
-push -4632
-push 6842
-push -8670
-push 7478
-pop
-push -500
-push -4239
-pop
-min
-push 2382
-push -7476
-push 1377
-push 4569
-pop
-min
-push 3142
-min
-push -7446
-pop
-pop
-min
-pop
-min
-min
-push -4367
-pop
-min
-min
-pop
-pop
-pop
-pop
-min
-push -2796
-push -9619
-push -2272
-push -7765
-min
-pop
-push -2058
-min
-push -3782
-pop
-push 3627
-push 5184
-push -8840
-push 5425
-min
-pop
-push -86
-push -9606
-min
-push -1800
-pop
-push 4055
-push 4555
-pop
-min
-pop
-push 5493
-push 3714
-pop
-pop
-pop
-min
-min
-min
-min
-push -1552
-push -2085
-pop
-pop
-push -4025
-min
-push 8131
-min
-min
-push 4910
-push 6897
-pop
-push 1110
-push -6269
-push 3513
-push 8315
-pop
-min
-pop
-push 2927
-pop
-min
-push -294
-push 8118
-push 7796
-pop
-push -6928
-push -3437
-min
-pop
-push -3227
-pop
-push 6123
-push -297
-min
-pop
-pop
-min
-push -8029
-push -4415
-push -2842
-push 9411
-push -2237
-push -5752
-push -2271
-min
-min
-pop
-push -7072
-push -2709
-push -7713
-min
-pop
-pop
-pop
-push 2688
-min
-push -3500
-min
-pop
-min
-push -8895
-push 5035
-pop
-min
-pop
-push 6764
-pop
-push 6939
-push -3116
-pop
-push 3311
-push -93
-pop
-pop
-min
-push 1638
-push 1470
-push -7989
-push -7131
-min
-pop
-push -284
-push -2782
-pop
-push 142
-push 8291
-min
-pop
-min
-pop
-min
-pop
-push -7516
-min
-push 3710
-pop
-pop
-pop
-min
-min
-push -8528
-push -8293
-pop
-pop
-min
-pop
-push 5049
-push -5497
-min
-pop
-push 5056
-pop
-min
-push -3081
-min
-min
-push 9993
-push 2873
-push -5959
-push 5763
-push 3319
-push 1710
-min
-push -6364
-pop
-pop
-pop
-push -5661
-push 1421
-push -4234
-pop
-min
-pop
-pop
-pop
-pop
-push -8573
-push 2601
-push 616
-push 1393
-min
-push 6768
-min
-push 2636
-pop
-pop
-push -4608
-push 4774
-push -6264
-push 3952
-min
-pop
-push 1367
-pop
-min
-pop
-push 2093
-min
-pop
-pop
-push 3229
-push 6142
-pop
-pop
-push -1385
-push -1904
-push -3628
-push 7196
-push 1168
-push 261
-push -3702
-push -6449
-push -4474
-push 3364
-min
-min
-min
-push 9161
-push -2596
-min
-push -3449
-min
-push 6342
-pop
-min
-pop
-pop
-pop
-pop
-push -6168
-pop
-min
-min
-push 4084
-push -5559
-push -2010
-pop
-push -6855
-min
-min
-min
-push 8100
-push 3774
-push -555
-pop
-pop
-min
-push 7877
-min
-push -7477
-pop
-min
-pop
-pop
-push -5791
-push 7877
-min
-min
-push -5978
-min
-min
-push -1347
-pop
-pop
-pop
-push 2833
-min
-pop
-push 1211
-push 3075
-push -4205
-pop
-push 5303
-push -2419
-push -7516
-push 3964
-min
-pop
-push -3021
-push -1292
-pop
-min
-push 8046
-pop
-pop
-pop
-push 2139
-push 6346
-min
-push 4123
-min
-push 5058
-push 441
-push 7813
-push 484
-min
-push 1698
-push -3638
-push -6504
-push 2088
-push -350
-push 3057
-pop
-push -703
-min
-push -2575
-push -3864
-push 8531
-min
-min
-push -7477
-push -674
-push 4541
-push 7166
-push 5642
-push 9940
-min
-pop
-push 8213
-push -1031
-push -4102
-pop
-push 751
-pop
-pop
-push -5813
-push -3979
-push 5671
-push -2772
-min
-push -758
-min
-push -2753
-pop
-pop
-pop
-min
-pop
-push -8278
-push -5170
-pop
-push 2485
-pop
-pop
-min
-push 7107
-push -3533
-min
-push -7933
-min
-push -4406
-push -1231
-push -1075
-push 283
-push -1468
-push 2374
-pop
-push 5799
-push 4511
-push -1334
-min
-push 4845
-push 920
-min
-push -6196
-pop
-min
-push -9657
-push 881
-pop
-pop
-push -7690
-push 7821
-push 5772
-push 6345
-min
-push 8056
-push 6917
-push -3590
-pop
-push -4402
-push -9201
-push 1416
-push -8169
-min
-pop
-pop
-pop
-pop
-min
-pop
-pop
-push 5784
-pop
-pop
-push -5256
-pop
-min
-push -754
-push -7299
-min
-min
-push -630
-pop
-push 196
-push -1721
-push 6292
-push 9680
-push -8912
-push 3058
-min
-push 1494
-push 158
-push 1852
-min
-push 1818
-push -5848
-push -1645
-min
-pop
-pop
-pop
-pop
-pop
-push -3971
-pop
-push 7013
-push -6449
-min
-push -2814
-pop
-min
-push -1380
-min
-pop
-pop
-push -1234
-pop
-push 8867
-push 6909
-pop
-min
-push 5796
-push 9576
-pop
-min
-pop
-min
-push -2178
-pop
-pop
-push 5004
-pop
-pop
-pop
-min
-min
-push 1596
-push 4244
-push 1200
-pop
-push 5726
-pop
-push 5629
-push 4560
-push -6400
-min
-min
-push -6574
-push -38
-push -5009
-push -3102
-pop
-min
-push -3059
-min
-pop
-pop
-pop
-min
-pop
-min
-min
-min
-push -5086
-push -2339
-pop
-push 1776
-min
-min
-pop
-push 333
-min
-push 3750
-push -3806
-push 7614
-push 95
-push -4274
-push 1302
-push -4775
-pop
-min
-push 2840
-push -2847
-push 4422
-pop
-push 1008
-min
-push 102
-push -987
-pop
-push 1319
-push -2566
-min
-min
-pop
-min
-push -7303
-push 1786
-min
-pop
-min
-pop
-push 5977
-pop
-min
-pop
-pop
-push -4257
-pop
-push 6388
-min
-push -8204
-push -8505
-pop
-push -9286
-pop
-push 6023
-min
-push 1068
-push -8366
-push -4370
-push -7712
-pop
-push -5206
-push -308
-min
-push 7164
-push 9089
-min
-pop
-push 1578
-min
-push 619
-push 4111
-push 4763
-pop
-push 9482
-push -4024
-min
-min
-min
-pop
-pop
-min
-min
-push -4299
-pop
-push -2137
-min
-push 4779
-push 4974
-push -2505
-push -1339
-pop
-min
-min
-push -9133
-min
-push -57
-pop
-push 8897
-pop
-push 5380
-min
-push -3882
-push 5267
-push -1992
-pop
-push 3383
-push -9948
-min
-push 8309
-pop
-push -8625
-min
-min
-pop
-pop
-min
-push 6189
-push 7279
-push 9334
-push -8218
-min
-push 3354
-pop
-min
-pop
-push 7596
-min
-min
-min
-push -5074
-min
-pop
-push -6022
-pop
-push -6970
-push 9150
-push 696
-pop
-push -6349
-min
-pop
-pop
-push -792
-push -4808
-pop
-push 7504
-min
-min
-push 5631
-push -8729
-push -7484
-pop
-push 7524
-push 4269
-min
-min
-pop
-min
-push 5865
-push -435
-min
-pop
-push 6206
-push 7776
-pop
-push -2732
-push -1919
-push 3153
-push -3233
-push -8531
-push -8916
-pop
-push -2749
-pop
-min
-min
-push -6084
-push 9976
-push 5351
-push 7767
-push 6585
-push -7870
-min
-push -6453
-push -9270
-push 6740
-push 8141
-pop
-push -3864
-push -6961
-min
-push -521
-min
-pop
-push 2948
-push 1963
-min
-min
-push -1622
-min
-pop
-min
-push -3247
-min
-push 9812
-pop
-push 3746
-push 9406
-push 1211
-push 2392
-pop
-pop
-min
-push 4440
-push 9779
-pop
-push 1613
-push -6974
-min
-push 6504
-pop
-push -8156
-pop
-push 8179
-push -8569
-pop
-min
-push 1861
-push 8290
 push -4771
-push 7780
-push 9013
-pop
-pop
-push -9932
-min
-push 7336
-min
-push -2035
-min
-push 9512
-push -8639
-push 2018
-push -8492
-push 989
-push 3950
-min
-min
-min
-min
-push 975
-min
-push -9934
-pop
-pop
-pop
-push -3514
-pop
-pop
-push 2654
-pop
-push 6385
-min
-push 7515
-push 9688
-min
-push -3172
-min
-pop
-push 6324
-push 4131
-push 910
-min
-pop
+push 3264
 pop
 min
-push -810
-min
-min
-push 7311
+push -3697
+push -8022
+push -5633
+push -8422
 pop
 min
-push 9558
-push 9256
+push 343
+push 9830
+pop
+push 6775
+push 4492
+push -2576
+push -6515
+pop
+push -9472
+min
+min
+push 2926
+push 8972
+push 9058
+pop
+push -937
+min
+push -5632
+push -9683
+push 9253
+push 1147
+push -9950
+push -2723
+push -3129
+pop
+push -3101
+push 3960
+push 9673
+push -2453
+push -3706
+push 1675
+push 528
+push -3909
+min
+push -409151662
+pop
+pop
+push -7225
+push 2399
+min
+min
+push -2629
+push -9774
+push -665
+push -7467
+pop
+push -7256
+min
+push 398
+pop
+push -9436
+push 82
+push 8022
+pop
+push 3927
+push -3451
+pop
+push 2019
+push -3297
+push 519826163
+push 955619618
+push -648
+push 2651
+push 2292
+push -5089
+push -5973
+pop
 pop
 min
-push -7561
+push -6212
+push -594
+push 9082
+push 6063
+push 6312
+push -9713
 pop
 pop
-push 4604
+push 7401
 min
-min
-pop
-pop
-pop
-push -4857
-min
-push 3978
-push 7409
-push 9603
-min
-pop
+push -7078
+push 6765
+push -8745
 pop
 min
+push 2154
+min
+push -3897
+push -4475
+push 4364
+push 1098
+push -6710
+pop
+push 6149
+push 1271
+pop
+push 6277
+push 2834
+push -3228
+push 9623
+push -1088
+push 8885
+push -5433
+push -6662
+push 9293
+push 2102
+push 5505
+min
+push 2087
+push -5033
+push 8700
+push -9572
+push 7101
+push 6670
+push -752951036
+push 5345
+pop
+push -3926
+push 1571
+min
+pop
+push -7806
+push 6459
+push 7075
+push -6256
+push -1809
+push -3742
+push 606979027
+push -2955
+min
+push -8453
+min
+push -2977
+push -2751
+push 1477
+pop
+push -568
+push 5072
+min
+push -4553
+push -682803485
+min
+push -8170
+push -975
+push 481717878
+min
+push -5663
+push 3732
+push 4382
+push -1928
+push -2847
+push 2640
+push 9645
+push 4051
+push 7709
+pop
+push 8535
+min
+pop
+push -5254
+push -8486
+push 1395
+pop
+min
+push 4988
+push 227
+push 5022
+push -3512
+push -6063
+min
+push -3017
+push 4850
+pop
+min
+pop
+push -38
+push 6529
+push 9421
+min
+push -9090
+push -7187
+push 3586
+push -5606
+min
+push 5073
+push 2634
+push -7243
+push 7446
+push 3025
+push 5570
+push -3623
+push 602
+push -8630
+push -9117
+push 5794
+push 4626
+min
+push 1126
+push -733
+min
+push -6331
+push 7488
+push -833
+push -609340476
+pop
+push -5925
+pop
+push 7754
+push 1975
+push -4314
+push 8314
+push -532105619
+push -1588
+push 8742
+pop
+push 2374
+push 9024
+push 7254
+push -6115
+min
+push -4085
+push -42
+push 9079
+min
+push 4602
+pop
+push 9057
+push 3974
+push 530
+min
+min
+push -88918514
+push -3990
+push -5942
+push -124
+push -124
+push -3299
+push 3060
+push -3488
+pop
+push 3929
+push 3405
+push 1874
+push -8181
+push -7071
+push -1579
+push -6855
+pop
+push 8598
+pop
+push 2310
+push -2115
+push 176
+push 618
+push -5224
 pop
 pop
 min
-push 8717
-push 6363
+push -7930
+push -6920
+push 4110
+min
+push 6437
+push 6671
+push -9613
 pop
 min
 pop
-pop
-pop
-pop
-pop
-pop
-pop
-pop
-push -1492
-pop
-pop
-push -2894
-push 4580
+push 273
+push 2432
+push 7925
+push 6666
 min
-push 218
 pop
+push 1118
+push 3346
+push 3052
+push 8272
+push 5243
+push -4621
+push 6954
+push -2652
+push -3685
+push 4779
+push -2318
+push -1129
+push 5020
+push -3729
+push -1859
 min
-push -8251
+push -6280
+push 7600
 pop
+pop
+pop
+push -9452
+push 8022
+push -8539
+push 1491
+push -6909
+push 5144
 min
-push 2826
+push 2241
+pop
+push -1054
+push 5890
+pop
+push -513870014
+push -9262
+push 2586
+push -3924
 min
-push 4987
-pop
-pop
-pop
-push -9940
-pop
-pop
-push 3764
+push 9801
+push 7063
 min
-push -1311
-push 8186
-min
-push 3401
+push 6537
+push -6183
+push -2878
+push 5031
+push -5916
+push 7181
+pop
+push 745
+push -7564
 pop
 push -8214
+min
+push 6731
 pop
-push 6366
+push -9585
+push -2265
+pop
+min
+push -8218
+push 6190
+min
+push 1098
+push -3430
+push -857977764
+push 9083
+push -291066678
+pop
+push 6547
+push 4949
+push 9039
+push -9914
+min
+push 3911
+push -7663
+min
+push -3592
+push -6321
+push 2070
+push -9538
+push 1112
+min
+push 7942
+push -1048
+push 9018
 min
 min
-push -4863
+push -5649
+push -1398
 pop
-push -6905
+push 3724
+push -2588
+push 5754
+push 8131
+push -7385
+push 9403
+pop
+min
+push 9556
+push -3951
+push 4358
+push -7934
+push -3364
+pop
+push -1488
+pop
+pop
+pop
+min
+push 4346
+push 5529
+push -4171
+push 6094
+push -4005
+push -5617
+push -1168
+push -1596
+push -9352
+push 6998
+push 1488
+push -4961
+min
+push -6130
+push -9292
+push 9111
+pop
+min
+push -678
+push -4687
+push 4685
+push 3743
+push 125
+push 3909
+push 1372
+push -5500
+min
+push -4016
+push 1215
+min
+push -5029
+push -427
+push 5502
+min
+push 989
+push 2066
+push 8036
+pop
+push -4131
+push 779
+push 3555
+push -4541
+push -6339
+push 149
+push 7393
+push -82
+push -874963715
+push -122
+push -3095
+min
+pop
+push 2514
 push 9355
-push 5404
+push 3316
+pop
+push 7588
+min
+push 9094
+min
+push 6258
+push -8294
+min
+push -708
+push 5610
+push -9799
 min
 min
-push -7760
-push -2803
+push -6051
+pop
+push -5953
+push -2294
+push 1883
+push 8744
+push 4363
+push 8068
+push 3239
+push 161
+push 8479
+pop
+push 6575
+min
+push -6410
+push -7672
+push -8942
+push -4163
+push 2816
+push -8611
+min
+push 6651
+push 8495
+push -6175
 min
 pop
-push 6951
-pop
-push -8242
-pop
-push -6035
+push 7020
+push 8523
+push -2595
 min
-push -5227
+push -2237
+push -6365
+push 5906
 min
-push 2885
-pop
+push -185
+push 2711
+push 4815
+push -2127
+push -5577
+push 556
+push -1845
+push -4723
 min
-push -4568
-push 9080
-push 6020
-min
-push -2353
-min
+push 8798
 pop
+push -8366
+push 6267
+push -700
 pop
-push -9048
-min
-push -3601
-push -5955
+push 7690
 pop
-pop
-push 307
-pop
-pop
-min
-push -5715
-push 4571
-pop
-pop
-push -2400
-pop
+push -2621
+push -7103
 min
 min
+push 4329
 min
 min
+push 283110356
+pop
+pop
+push 9612
+pop
+push -1154
+push 6284
+push -3686
+push -845
+push -9770
+push -1052
+push -3989
+push 20
+push 9653
+push 8072
+push 6266
+pop
+push 1006
+push 5197
+push -7604
+push 4409
+push 1183
+push 6176
+pop
+push -6345
+push 1558
+push -4043
+push 6938
+push -8662
+push 269
 min
+push 4002
+push -9406
 min
-push 5262
+push -8968
+push 9075
+push 4388
+push -703
+push 5462
+push -374
 pop
-pop
-pop
-pop
-push 1627
-push -2025
-pop
-min
-pop
-pop
-pop
-push 8833
-min
-push -2747
-min
-min
-push 6856
-push -1226
-push -2338
-push 9521
-push 55
-push 2800
-pop
-min
-pop
-push -48
-pop
-min
-push 1563
-push 6913
-push 5426
-push 8506
-min
-min
-pop
-min
-min
-push 5555
-push 4952
-push -3368
-pop
-push 8839
-push 7712
-push -8890
-push -6669
-push -7273
-pop
-pop
-push 4969
-push 5840
-pop
+push 4900
+push -5137
+push -2293
+push -4579
 min
 pop
-push -4712
-push 8345
-push -3018
-push 7346
-push -6012
-push -5561
 min
-push -7520
+min
+push -4730
+push -6901
+push 4085
+push -8420
+push -4546
+push 6500
+push 2044
+push 5416
+push -1294
+min
+push -3437
+pop
+pop
+push -6801
 pop
 min
-push -1789
-push 7988
-push 3421
-push -555
-push 6088
-min
-push -4912
-min
 pop
-push -348
+push -3670
+push -9594
+push -4188
+pop
+push 4833
+push -9791
+push -4310
+push -9800
+push -3613
+min
+push 729
+push -70
+pop
+push -6940
 push -1672
-min
-min
-push -9407
-pop
-push -546
-pop
-min
-push 1971
-min
-min
-push 1977
-pop
-min
-min
-push 323
-min
-push 4710
-min
-push 3918
-push 5852
-push 6992
-push -7280
-push 3459
-push 4184
-push 4072
-push -767
-pop
-push -2244
-min
-push 3078
-pop
-min
-push 9255
-push 5335
-push -686
-push -9633
-push -2765
-pop
-min
-push -7048
-push 4587
-push -932
-min
-min
-push -1794
+push 330
+push -996
+push 6029
 pop
 pop
-push 7134
-push -1692
-push 3471
-push 8352
+push 7001
+push -8956
+push -6169
+push -9974
+push -9091
+push -2253
+push 9984
 min
-push 284
+push 142
+push 1417
+push 9907
 min
-push 5299
-push 3112
-push -665
-push -5264
+push -138
 min
-min
-push -3781
-push 5050
-min
-pop
-push 2315
-min
-push -9108
-min
-min
-min
-pop
-min
-push -6784
-push -7942
-push -4305
-push -6383
-push -4711
-pop
-push -1188
+push -848
+push -9798
+push 6626
+push -1934
+push -5439
+push 5212
+push -7690
+push 831
 pop
 pop
-push -3340
-push 2312
-push -7050
-push 8115
+push -1562
+push 461
+push 1748
+push 671
+push 8798
+push -1452
+push 1304
+push 9849
+push -8101
+pop
+push 2111
+push 1477
 pop
 min
-push -16
-push 8911
-push 2716
+pop
+push 8663
+push 5773
+pop
+push -2212
+push -9938
+push 768361791
+min
+push -500
+push 234
+push 9151
+push 9053
+pop
+push 8159
+push -5459
+push 9106
+min
+push 5077
+pop
+push -6166
+push 1497
+push 3388
+pop
+push 461
+push 9313
+push -2649
+push 7426
+push 8924
+push -5248
+push 750
+push -4040
+push 6042
+push -7537
+push -1655
+push 4302
+min
+push -35
+push 7366
+push 2034
+push 135
+pop
+push -1996
+push -1327
+push 2902
+push -6977
+push -3962
+push 9496
+push 9014
+push -3807
+push 6999
+push 6260
+min
+push 4977
+push -3896
+pop
+push 2417
+push 8713
+push -3505
+push -923398618
+pop
+min
+push 6876
+push -3687
+min
+push -8204
+pop
+push 4360
+push -1081
+push 2863
+push -222
+pop
+push 4420
+min
+push 3786
+push 4799
+push -537
+push 780
+push -4496
+pop
+push -8076
+push 7856
+pop
+push 7652
+pop
+push 2913
+pop
+push 8117
+push 1901
+push 3575
+push 3029
+push 345
+push -7611
+push 38
+push -6956
+push 5188
 pop
 pop
-push -4397
-min
-min
-push 1785
-push -8881
-push -89
-min
-push 9023
-min
-push -49
-min
-push -6342
-push 6399
 pop
+push 8577
+push 2919
+push 8241
+push -867
+push 9415
 min
 min
-push 5617
+push -7159
+push -3631
+push 229
+push 543
 pop
 pop
+push 6972
+push 7651
+push -8235
+push 2866
+min
+min
+push -211
+min
+push -9338
+push 914802514
+push -6669
+push 5340
+push -9380
+push -1311
+push -7545
+push 3201
+push 9158
+min
+push -355
+push -359
+push 6087
+push -7640
+push -6617
+min
+push 4275
+min
+push -7414
+push 1664
+push 2764
+push -5755
+push -4131
+push -3209
+push -8425
+push 7920
+push -1
+pop
+push -6838
+push 6959
+push -8752
+min
+push 9673
+min
+push 8021
+push 6595
+push -6232
+push -1516
+min
+push 6335
+pop
+pop
+push -8592
+push 2501
+push 4047
+push 1985
+push 990
+push 83
+push -7639
+min
+push -6498
+min
+push -6995
+push -860
+push 421
+pop
 pop
 min
-push 8535
-pop
-min
-min
-push 9444
-min
-push 8166
-push 1062
-push 5487
-push -3627
-push 7166
-pop
-push 2802
+push 5762
 push 8119
+push 6161
+push 1422
+push -9903
+pop
+push -7666
+push 6970
+push 4122
 min
-push 7977
-push 1463
+push 9649
+push -9613
+push -8494
+push 7279
+push 8001
 pop
-push -2575
+push 1291
+push 6846
+push -4010
+push 6732
+push -6573
+push -1693
+push -117891596
+push 6049
 pop
+push -5711
+push 3172
+pop
+push 6287
+push -1060
+pop
+push -4443
+push 586831215
+push -1230
+push 422
+push 5788
+push -539
+push 7869
 min
-push -3889
+push -4585
+pop
+push 4507
+push 3949
+push -4077
 min
+push -6180
+push -7843
+push -9238
+push 578
+push -2348
+push -170119666
+push -2035
 pop
-push -8675
-push 2737
-min
-min
+push 8398
+push -2448
+push 6995
 pop
-push -8524
-min
-pop
-push -5527
-push -4736
-pop
-min
-pop
-pop
-push -8449
-push -6528
-push -343
-min
-pop
-pop
-push 6763
-pop
-min
-push 2343
-pop
-push 6366
-push 8268
-pop
-min
-min
-push 3123
-push 5938
-pop
-push 4902
-push -473
-push 1614
-min
-push -4955
-push 8921
-pop
-pop
-push 7052
-min
-pop
-push -764
-pop
-push 9721
-push 3865
-min
-pop
-push 1253
-min
-push 561
-push 5105
-min
-min
-min
-push -9970
-pop
-pop
-push -1300
-min
-push 6785
-pop
-push 3452
-pop
-min
-push 6528
-push -5774
-push 3559
-min
-min
-push -582
-pop
-pop
-pop
-push -2862
-push -5525
-push 3811
-pop
-push -2679
-pop
-push 4548
-min
-min
-pop
-push 3652
-pop
-push 6770
-push -9351
-push -9481
-push -3724
-pop
-min
-pop
-push -8765
-min
-pop
-pop
-push -9921
-push 4969
 pop
 min
 pop
 pop
+push -5014
+push 6460
 pop
-push 9439
-pop
-push -1511
-push -7374
-push -514
-push -4894
-min
-pop
-min
-pop
-pop
-push -9330
-pop
-push -7826
-push -6002
-min
-push -8603
-min
-pop
-push -5886
-push 2262
-min
-push 8060
-push 4097
-min
-pop
-min
-push -6125
-min
-push 3591
-push 823
-pop
-min
-pop
-min
-pop
-push 7940
+push -5807
+push -546
+push 4028
+push -9567
+push -5809
+push -8294
 min
 min
-push -748
-push -7840
-push 8016
+push 5256
+push 9722
 min
-pop
-pop
-pop
-pop
-push 5611
+push 4965
+push -8840
+push -2870
+push 2820
+push -694
+push -1141
 pop
 min
-push 1286
-push 7514
+push -5602
+min
+push 1419
+push 7411
+push -1021
+push -2822
+push 324795246
+min
+push -2392
+push 3761
+push 1531
+push 661239818
+push 2213
+push 6993
+push 8865
+push -9700
+push -9063
+pop
+pop
+push 5982
 min
 push -7918
 min
-min
-push 4458
-push 1965
+push -5724
+push -2746
+push -1116
+push -738148529
 pop
-min
+push -9012
+push -9598
 pop
-min
-push 5060
+push 5098
+push -8360
+push 2654
 pop
+push 1709
+push 6964
 pop
-min
-pop
-min
-push 8118
-min
-push -7624
-min
-push -5092
-push 8066
-min
-push -1822
-min
-push -9711
-push 9494
-push -8594
-push -9576
-push 4172
-pop
-pop
-pop
-push 1766
-pop
-pop
-push -6377
-min
-pop
-pop
-push 8280
-push -4915
-push -3933
-pop
-push 4502
-pop
-pop
-pop
-push -3924
-pop
-push -5147
-min
-push 1222
-push -8744
-pop
-push -3270
-min
-push -9242
-min
-min
-pop
-push 4961
-min
-push 7762
-push -2942
-min
-min
-push -3781
-push 430
-push 8904
-push 6809
-min
-pop
-min
-push -5791
-min
-pop
-push 1390
-push 9938
-push 6301
-min
-push -3417
-min
-push -441
-push -2288
-min
-push 2600
-min
-push 2469
-push -7741
-push -7694
-pop
-pop
-push 7147
-min
-push -2964
-min
-min
-min
-min
-push 3974
-push 8805
-min
-pop
-push -9095
-push -1466
-push 9910
-min
-push -5882
-push -8727
-min
-push 602
-pop
-min
-push 6423
-push 9505
-push 6129
-pop
-push 263
-pop
-min
-push 4727
-push -599
-min
-pop
-pop
-pop
-pop
-min
-pop
-push -2389
-pop
-push -6833
-push -3756
-push -9341
-min
-push -9650
-min
-min
-push -1262
-push -6431
-pop
-push 7573
-min
-pop
-pop
-min
-push 7408
-pop
-min
-pop
-push -5706
-min
-push 8256
-min
-push 514
-pop
-pop
-push 325
-pop
-push 213
-min
-pop
-min
-min
-push -4233
-pop
-push 9779
-push 7584
-push -437
-push -9434
-push -6195
-push -4194
-min
-push -1031
-push 1246
-push -5259
-push 5671
-min
-pop
-push 3994
-push 2479
-push -5730
-pop
-pop
-push -9866
-push 1200
-pop
-min
-min
-pop
-push 435
-pop
-push -3214
-min
-min
-push 1871
-min
-push -8216
-pop
-min
-pop
-push 6396
-pop
-push -3234
-min
-min
-pop
-pop
-push -5786
-push 47
-push 8850
-pop
-push 9863
-pop
-push 296
-push -4839
-min
-push 1304
-pop
-min
-pop
-push 1101
-push 9495
-push 2677
-pop
-push -9178
-min
-min
-push 3133
-push -6167
-push -4741
-push -9016
-push -7154
-push -4425
-push -7645
-pop
-min
-push 2200
-pop
-push 1641
-min
-push -3682
-push 5430
-push 1640
-pop
-min
-pop
-push 4040
-push -8823
-pop
-min
-min
-push -4420
-push -9693
-pop
-push -9236
-push -6187
-min
-pop
-push -6926
-push -602
-push 2844
-push -6020
-pop
-pop
-pop
-pop
-push 4887
-push -3513
-min
-min
-min
-pop
-min
-push -7238
-push 2890
-push 5621
-pop
-pop
-push -7713
-push -6702
-push -7577
-pop
-min
-pop
-pop
-min
-pop
-pop
-min
-push -7800
-push -2712
-min
-pop
-push -5707
-push -4268
-min
-pop
-push -517
-pop
-min
-pop
-min
-min
-min
-push -8568
-pop
-push -5887
-min
-push 3577
-push 5507
-pop
-push 9167
-push 8147
-min
-min
-pop
-pop
-push 8372
-pop
-min
-push -1539
-pop
-pop
-min
-min
-push 3717
-push -9245
-pop
-push 1654
-push -3403
-pop
-push 9481
-push 473
-push 5655
-pop
-push 1564
-push 6897
-push 7710
-pop
-pop
-min
-pop
-push 4278
-push 6203
-pop
-push 3432
-min
-pop
-push 6261
-pop
-min
-pop
-push -6032
-pop
-min
-pop
-push 8117
-push -3984
-pop
-push 277
-push -3412
-min
-push 9266
-push -8824
-push 2044
-push 1167
-push -3896
-pop
-push 9539
-min
-pop
-min
-push -1352
-push 150
-push 268
-min
-push 427
-pop
-push -7998
-pop
-pop
-push 1090
-push -4886
-pop
-pop
-min
-pop
-push 1599
-push 768
-pop
-min
-push -1240
-min
-push -354
-push -7128
-push 8372
-min
-pop
-pop
-push 1300
-pop
-min
-min
-push 2292
-push -6263
-min
-pop
-push -7449
-push -4119
-pop
-min
-min
-push -6544
-pop
-push 7084
-push -3135
-push 9859
-min
-push -8751
-push 9239
-pop
-push 5445
-pop
-min
-push 8748
-min
-push -4222
-push -2017
-push 8678
-pop
-push 6550
-push -185
-pop
-min
-min
-push -2713
-pop
-push -576
-push -1388
-push 9404
-push 4098
-push 86
-push -9978
-push -7642
-push 1091
-min
-push 2306
-push -7499
-push -8366
-push 6890
-min
-min
-min
-min
-pop
-min
-push -243
-push -8233
-min
-pop
-min
-push -2312
-pop
-min
-min
-min
-pop
-push 6022
-push 3835
-min
-push -799
-push 9734
-push -8604
-pop
-pop
-push -5606
-push -5142
-push 5176
-pop
-pop
-pop
-min
-push -6253
-pop
-push 225
-push 1564
-pop
-min
-push 3990
-min
-pop
-min
-push 4618
-push -9477
-push 5716
-push -9744
-push -571
-min
-push 6278
-min
-push 1350
-min
-push -660
-pop
-push -6163
-push -4824
-push 3709
-pop
-push 2608
-push -8711
-push -9087
-push -4778
-min
-pop
-min
-pop
-pop
-pop
-push 306
-pop
-push -1849
-min
-pop
-push 7881
-pop
-push 7062
-min
-pop
-min
-min
-pop
-push 8732
-push 9098
-pop
-min
-push -9474
-push 605
-push 9237
-pop
-min
-min
-push 7765
-min
-pop
-push 7988
-pop
-min
-min
-pop
-pop
-pop
-push -6004
-push -3936
-push -5505
-min
-push 571
-push 6236
-min
-pop
-min
-min
-pop
-push -196
-push -1043
-push 2674
-push 2235
-push -283
-push 7043
-min
-push 8525
-push 7218
-push 1054
-min
-min
-pop
-push -6867
-push -5525
-push 2199
-push -7835
-pop
-pop
-push -9934
-pop
-push -5508
-pop
-push 2800
-pop
-push -6713
-push 7132
-push 511
-push -2489
-pop
-pop
-push 2551
-pop
-min
-pop
-pop
-min
-push 9242
-push 5456
-push 5362
-push -2433
-push 7399
-pop
-push -2556
-min
-push -7068
-min
-push -4116
-pop
-push 6754
-pop
-push -3824
-push -7862
-push 6984
-min
-min
-min
-push -2298
-pop
-pop
-push 3925
-push -8993
-pop
-min
-min
-min
-min
-pop
-push -2463
-min
-min
-push -6009
-push -4940
-push -4078
-push -3352
-pop
-min
-min
-push 2361
-push -9451
-push 3018
-push 3357
-pop
-min
-push -1371
-push 6363
-push -6688
-min
-pop
-push 5110
-min
-push -8054
-push -2958
-push 3931
-push -6748
-pop
-push -7649
-push 7181
-push 2807
-min
-push -4030
-pop
-push 3390
-pop
-push 3558
-push -6745
-push -9170
-push 5720
-min
-push -2209
-push -7194
-push 3024
-min
-push -5686
-push 8515
-push -9205
-push -7573
-min
-pop
-push 4298
-push -228
-min
-push -5052
-push -6160
-pop
-pop
-push -3753
-push -2041
-push 5735
-min
-pop
-push 5187
-pop
-push -5325
-push 4889
-pop
-min
-min
-min
-min
-push -8973
-push 1604
-push -6202
-min
-min
-min
-min
-push -9998
-min
-push -7865
-push -2702
-min
-min
-pop
-push -3702
-push -4184
-pop
-min
-min
-min
-push 6903
-min
-push -4513
-push -9682
-push -7551
-push -438
-pop
-push -2523
-min
-push 3810
-push 6700
-push 3194
-push -5475
-min
-min
-min
-push -9034
-pop
-push 963
-min
-pop
-min
-pop
-push -1288
-push -813
-min
-pop
-pop
-push -3691
-push 4155
-min
-push 36
-pop
-min
-pop
-push -8993
-push -9879
-push 9990
-pop
-min
-push 6777
-push 4684
-pop
-min
-min
-push -2174
-push -2111
-push -2858
-pop
-pop
-push 6379
-min
-push 2577
-push 3318
-pop
-push -7028
-pop
-push 5853
-pop
-pop
-push -6570
-pop
-pop
-pop
-min
-push 368
-push 6898
-min
-push -5776
-push -1749
-pop
-pop
-push 3859
-min
-min
-push 4330
-push 8904
-pop
-push 529
-pop
-push -8610
-push 1464
-pop
-push 8096
-min
-min
-push -8347
-push 780
-min
-push 5703
-pop
-push -9110
-min
-pop
-pop
-push -7558
-push 5275
-min
-min
-min
-min
-push -6477
-push 7767
-pop
-min
-push 9364
-min
-pop
-pop
-push 8667
-push 5731
-push -2876
-pop
-push -7172
-push -2985
-pop
-push 101
-push 2023
-min
-pop
-push -3656
-push -9080
-push -7729
-push 5163
-push 5592
-push -4218
-push -8462
-pop
-pop
-push -5315
-push 3069
-pop
-pop
-min
-pop
-push -8863
-min
-push -1655
-min
-push -9916
-push 4501
-push -2563
-pop
-pop
-pop
-push -6267
-push -1900
-pop
-push -6425
-min
-min
-push 612
-pop
-push -7470
-push -1690
-min
-pop
-push 8164
-push 6659
-min
-push -6695
-min
-min
-pop
-push -9522
-pop
-push -3150
-min
-min
-push -3387
-pop
-min
-push -3190
-push 6487
-push -3608
-push 4670
-min
-pop
-push -2905
-push -8908
-pop
-push -2284
-pop
-push -4768
-pop
-push -6907
-push -2152
-min
-min
-min
-push 5149
-min
-min
-push 7111
-pop
-min
-push 5716
-pop
-push 3638
-min
-min
-pop
-push 9467
-pop
-min
-push 5249
-push -8918
-push 6004
-push 6451
-pop
-min
-min
-push -5605
-min
-pop
-push -5445
-pop
-pop
-min
-push 2429
-min
-push 1079
-min
-min
-push -489
-push 7906
-push 2241
-pop
-push -9010
-push -7250
-push -4985
-push 4692
-min
-push -6774
-pop
-min
-push -8741
-pop
-push -1348
-pop
-pop
-pop
-push 2574
-min
-push -8832
-pop
-push 4020
-push 4748
-push -453
-push -7213
-min
-push 963
-min
-pop
-push 6442
-min
-pop
-min
-pop
-pop
-pop
-pop
-pop
-min
-pop
-push -7770
-pop
-push 8638
-push -4041
-push -2109
-min
-push -9416
-push -6367
-push -2840
-push -5597
-push 363
-pop
-push -3032
-min
-min
-pop
-push -3433
-push -8823
-pop
-pop
-min
-min
-min
-push -456
-push 2415
-push -2422
-push -2036
-push 6405
-pop
-push -6056
-push 421
-push 4513
-push 2058
-min
-push 5351
-push -8085
-push 5983
-pop
-push -6780
-push 9914
-push -8733
-pop
-pop
-push 936
-push -5065
-min
-push -230
-min
-min
-min
-push 7145
-min
-min
-push -5229
-push 4152
-min
-push -1642
-push -3923
-push 3343
-pop
-push -941
-min
-push 3922
-min
-push 4005
-pop
-pop
-min
-push -5979
-push 9212
-push -761
-push 5954
-pop
-min
-push 6635
-pop
-push 1978
-push -6156
-push -6299
-min
-pop
-push 5667
-pop
-pop
-push 2618
-push -9800
-pop
-push 4222
-pop
-push 3778
-pop
-push 5301
-pop
-pop
-min
-min
-push -7413
-push 1338
-min
-pop
-pop
-pop
-min
-push -5538
-pop
-push -9150
-min
-push -2333
-push -6878
-min
-push 1974
-pop
-push -2414
-pop
-push -5157
-push -7178
-pop
-push 2573
-push 429
-push -7211
-push 8781
-push 9455
-push -7412
-min
-push 6752
-push -4915
-push -5147
-push -8619
-pop
-pop
-push -9867
-push -590
-push 3908
-push 1610
-push 9854
-push 6333
-pop
-push -7478
-pop
-push -7135
-pop
-push 5185
-pop
-pop
-min
-pop
-push -286
-push 5761
-push -315
-pop
-min
-push -5953
-pop
-push -414
-min
-min
-pop
-push 6736
-push -1028
-pop
-push 9167
-min
-pop
-push 6445
-push 5495
-push -7628
-min
-push 3072
-push 510
-pop
-push 7737
-pop
-min
-push 4347
-pop
-min
-pop
-min
-pop
-push 9175
-push -8654
-min
-push -7716
-push -5774
-min
-push -8470
-push -5228
-pop
-pop
-pop
-push 9500
-pop
-push -7116
-pop
-push 2337
-pop
-pop
-push 3434
-push 3672
-push -3368
-pop
-push -8926
-push -6990
-pop
-push 3787
-push 2576
-push -2533
-push 6641
-pop
-push -3009
-push 8426
-min
-min
-pop
-pop
-pop
-pop
-min
-min
-push 6847
-push 2682
-push -8112
-push -5124
-push 8725
-push 7184
-push 6701
-push -1492
-push -2703
-push -5213
-min
-min
-pop
-push -8377
-push 885
-min
-push 7348
-pop
-push -1985
-push -2728
-push -9836
-min
-pop
-push -8998
-push -2437
-push 5708
-push 6440
-push -4469
-push -9590
-push -3157
-min
-push -5052
-push 4123
-min
-push -309
-pop
-push 1659
-push 8315
-push -5559
-push -2741
-push -6156
-pop
-pop
-push 7954
-pop
-pop
-min
-push -1111
-min
-push -9302
-min
-push 3502
-pop
-min
-pop
-pop
-min
-push 7114
-push -9139
-pop
-pop
-min
-pop
-pop
-min
-min
-min
-push -9007
-push -1225
-min
-push 4900
-pop
-push -1445
-min
-pop
-pop
-min
-push 5553
-min
-pop
-push 8969
-min
-pop
-push 476
-push -277
-pop
-pop
-pop
-min
-min
-min
-push 622
-min
-push -6618
-push 8334
-push -8251
-push 2931
-pop
-push -3909
-min
-push 6479
-push -4484
-push 6216
-push -3459
-push 2647
-push 5893
-push 5824
-push -6090
-pop
-pop
-push 2657
-pop
-push 6063
-push -5236
-push 7354
-push -5737
-push 3370
-pop
-min
-pop
-push 4021
-push -7788
-push 1362
-push -6450
-push 3688
-min
-pop
-pop
-pop
-push -7457
-push -3121
-push -5435
-push 4288
-push 4589
-push -6872
-pop
-pop
-pop
-push -9730
-pop
-min
-min
-push -892
-pop
-pop
-push -5471
-push -2686
-push 355
-min
-push 5899
-push 4029
-pop
-push 3726
-min
-min
-pop
-pop
-push 7592
-push -724
-push -9661
-push -6407
-push -7996
-push 4801
-pop
-pop
-push 3537
-push -3992
-pop
-push -3713
-push -8667
-pop
-push -5566
-min
-min
-push -7917
-min
-push 5160
-pop
-push -6553
-min
-push -6052
-pop
-push -1479
-min
-push 5500
-push -7147
-push -7892
-min
-push 7065
-push 5733
-pop
-push 5697
-pop
-push -5484
-push -631
-push -5585
-min
-push -9902
-pop
-min
-min
-pop
-pop
-push -6947
-push 7016
-pop
-min
-pop
-push 5161
-push 940
-push 5469
-min
-pop
-push 7603
-pop
-pop
-min
-push -4783
-push -7854
-push -123
-push -9267
-min
-push -6630
-pop
-push -7686
-pop
-push -5058
-push 4594
-pop
-min
-pop
-pop
-pop
-min
-push -8489
-push 6526
-push -4518
-push 1175
-pop
-push 3581
-push -6994
-min
-pop
-pop
-min
-push 6247
-min
-push 2450
-push 3207
-min
-min
-push 5054
-push -8849
-push -2063
-min
-min
-pop
-pop
-push 3770
-push -3277
-push -3636
-pop
-pop
-min
-push -3218
-push -5090
-push -5995
-push 4213
-push -9239
-pop
-push 7119
-push 2230
-min
-pop
-min
-min
-push 8288
-push -6173
-push -973
-push 245
-push 4589
-push -9838
-pop
-push 9282
-push -5171
-min
-push -8679
-pop
-push 6218
-push -4694
-pop
-push -2694
-push 2763
-push 7412
-min
-pop
-push 547
-pop
-push -749
-min
-push -6799
-pop
-push 6833
-min
-push -8150
-min
-push 7791
-pop
-min
-pop
-push 4035
-push 5754
 push -6228
-push 8487
-push 2560
-push 4719
-push -7556
-min
-min
-push -9834
-push 2509
-push 7918
-min
+push -779
+push 9499
+push -2580
 pop
 min
+push 6011
+push -460
+push 5399
 pop
+push 5403
+push -4324
+push 4609
+pop
+push 3256
+push 2881
+push -2175
+push 3632
+push 1894
+push -7706
+push 4230
 min
-push -9262
-push -188
-push 5278
-pop
+push -48
+push 9344
+push -2651
+push 5685
+push 2940
+push -846
+push -4972
+push -5879
+push 5965
+push 1420
+push -9365
 min
-push -4520
-push -5670
-push -9588
-push 4854
-min
-min
-push -5257
-pop
-push 9239
-min
-push -2695
-push -495
-push -7859
-pop
-min
-pop
-push 2350
-pop
-min
-min
-push 7249
-pop
-push -802
-push 1257
-push -4388
-min
-min
-pop
-min
-min
-pop
-pop
-pop
-push -1078
-push 8401
-min
-pop
-push 5199
-push -3602
-pop
-pop
-min
-push 3259
-push 1490
-push -4091
-push 4245
-push 459
-push -3349
-min
-pop
-push -7574
-min
-pop
-min
-pop
-pop
-pop
-min
-pop
-pop
-pop
-push 1362
-pop
-pop
-min
-push 5402
-push 3656
-min
-push -9920
-push -7842
-min
-push 3720
-pop
-push 7422
-min
-min
-push 4721
-push -6579
-push 4787
-push 7798
-pop
-push 1676
-pop
-push 1972
-min
-push 5744
-push 1307
-push 3053
-pop
-push 7031
-push -4747
-push -1822
-min
-push -4524
-pop
-push -9462
-pop
-push -5998
-min
-pop
-pop
-push -5628
-pop
-push 5331
-push -4929
-push 5454
-min
-min
-push -8106
-push 3785
-pop
-min
-min
-push 2247
-min
-pop
-min
-pop
-min
-pop
-push -592
-push -796
-min
-pop
-push -8165
-push 4399
-push 3200
-push -3568
-min
-pop
-push -4158
-push -9364
-pop
-min
-push 7013
-pop
-push -3661
-min
-push 334
-pop
-push -1461
-push -5976
-push -8864
-min
-push 592
-push -6670
-push 6811
-push 7266
-min
-push 8343
-push 3524
-pop
-min
-pop
-pop
-pop
-min
-pop
-push -4128
-pop
-min
-push 2604
-push -141
-min
-push 9642
-min
-push 6898
-push 1500
-push 6981
-min
-pop
-push -67
-pop
-push 9940
-push 114
-push 2597
-pop
-pop
-push 8714
-pop
-min
-min
-push -3768
-push 6641
-push -3056
-push 5205
-pop
-push 5430
-min
-pop
-push 506
-pop
-push 6057
-min
+push 9644
 push -1172
-push 7315
+push 3692
 pop
-push -4244
+push 5488
+push -2333
+push 3337
+push 9302
+push -4158
+push -6307
+pop
+push -21491890
+pop
+push -9766
+pop
+push 868
+push -336
+push -6775
+pop
+push 3725
+push -3515
+push -776
+pop
+push 266
 min
-push 7592
+push -4327
+push -5139
+push 431
+push 2954
+pop
+push -4818
+push 9240
+pop
+pop
+push 263361833
+push 3169
+push 1115
+push 4739
 min
+push 9641
+push 6725
+push 1966
+push -1831
+push -4702
+push -3225
+pop
+push 399
+push 2340
 min
-push 9092
+push 8624
+push 5907
+push 8636
+push 6215
+push -4957
+push -4336
 pop
-pop
-push -8797
-pop
-push -4875
-push 7182
-push -9938
-pop
-pop
-pop
-min
-push 3063
-push -8820
-pop
-push -9916
-pop
-push -9580
-min
-push 4387
-pop
-min
-push 5427
-push 9994
-push 2701
-push 9073
-push 6994
-pop
-pop
-push -1194
-push -1745
-push 7936
-push 6965
+push -5223
+push 470
 min
 pop
-min
-push -1943
-push 8538
-push -7071
-push -7416
-pop
-min
-push -5847
-min
-push 8929
-min
-pop
-push 4227
-pop
-pop
-min
-push 1169
-pop
-push 7026
-push -6027
-push 77
-pop
-pop
-min
-push 3918
-push 9335
-pop
-pop
-push -625
-push 8959
+push 7359
+push 1779
+push 3840
+push 7713
 min
 pop
 pop
+push -9169
+push 7163
+push 5564
+push -1193
+push -5059
+push 2017
+push -582
+push 614
 pop
+push 5713
 min
-push 4185
-push 9483
-push 1683
-pop
-pop
-pop
-pop
-pop
-push 4782
+push 7987
 min
+push 8186
 min
-push -7200
+push -6713
+push -478
+push 1195
+push 1183
+push 8374
+push 1359
+push -9028
+push -4496
+pop
+push -5270
+push -5921
+push -3044
+push -8200
+push 6333
+push -4952
+pop
+push 9336
+push -3635
 min
-push 936
-push -2034
-push 1591
+push 3647
 min
-pop
-pop
-push 3321
-push 2076
-push -6767
-push 9636
-pop
-pop
-push -4856
-push -2531
-pop
-push 1573
-min
-min
-min
-push -238
-pop
-pop
-pop
-push 9699
-push -3000
-pop
-pop
-min
-pop
-push -4321
-pop
-min
-push -2695
-pop
-pop
-push 5318
-pop
-min
-push -7872
-pop
-push -3626
-push -7547
-min
-pop
-pop
-pop
-push 768
-push 9727
-push -4725
-pop
-pop
-push -728
-push -789
-pop
-push 9219
-push 4082
-push 2308
-pop
-push -1082
-push 4155
-min
-min
-push 3873
-min
-push 2717
-min
-push -5608
-pop
-min
-push 4798
-min
-min
-pop
-push -8451
-min
-push 4377
-push 4238
-push 105
-min
-pop
-min
-pop
-push 1672
-push 4800
-push -7014
-push -1799
-push -9446
-pop
-push -4376
-push 1428
-push 5602
-min
-push 7468
-push 9439
-push -7726
-push 3479
-push 2893
-push -4494
-push 1384
-pop
-pop
-push 9324
-min
-push 2835
-pop
-push 5226
-pop
-push 4852
-min
-push 9267
-pop
-min
-push 7352
-push 6746
-min
-push 4634
-push 1995
-pop
-push 4982
-push -4287
-push -89
-min
-push -5998
-push -3212
-push -8683
-push -8846
-pop
-pop
-push 8672
-min
-push -5459
-pop
-push -8279
-push 1624
-pop
-push -4708
-pop
-pop
-push 4065
-push -889
-pop
-pop
-pop
-min
-push -4394
-pop
-pop
-pop
-push 8982
-push -7913
-min
-pop
+push -7427
+push -6299
 push 9557
 min
+push -921
+min
+push -8097
 pop
 min
-push 3451
+push -1120
 pop
-push 7363
+push 9073
+push 9955
+push 5991
+push 8270
+push 9688
+push -5315
+push -4818
+push 1189
+push 4549
 min
-min
-min
-push -141
-push -2553
-push -178
-push 9143
-push -7175
-push -2650
-pop
-push -9128
-push -5277
-push 3371
-push 2251
-pop
-min
-push 7749
-push -1404
-min
-pop
-push -6521
-pop
-push 5222
-pop
-push 4512
+push 6162
+push 9046
+push 7059
+push 2189
+push -9189
+push -7177
+push 6578
 pop
 min
-min
-min
-min
-push 6299
-push 4643
-push -9533
-push 7965
+push 4772
+push 7257
+push 3487
 pop
-push -7774
-push -3105
-push -7476
+push -5335
+push -597
+push -642
+push -6182
+push 6827
+push -9435
+push -1303
+push 1370
+push 8326
 pop
-push -6473
-min
-min
-push 5806
-min
-push -5090
+push 5698
+push -3980
+push 4328
 pop
-push 6343
-push 7451
-push -7425
+push -569
+push 861910985
 pop
-pop
-pop
-min
-push -9293
-pop
-push 7493
+push 6449
+push 8670
 pop
 min
-push 4548
-push -1985
-pop
-push 6874
-push 7871
-push 5388
-push -806
-pop
+push 1797
+push -1854
+push 3760
+push 2636
+push 2466
+push -7100
+push 9979
+push -7295
+push -5386
 min
-push -8445
+push -3327
+push 8109
+push -537
 min
-push -5065
+push -4631
+push 4180
+push -5859
+push -9208
+push -2019
+push 6225
+push -5433
+push -9891
+push 632
+push -730
+push -3280
 min
-push 7537
-push 3586
-min
-min
-push -9129
-push -2758
-pop
-push -9136
-push -9995
-min
-push -5062
-push 5132
-pop
-pop
-push 2668
-push 212
-push 3093
-pop
-pop
-pop
-push 9365
-push -2134
-min
-push 4088
+push -3262
+push -1606
+push 6422
+push 932
+push -5228
+push 9113
 pop
 pop
-push -8572
+push 6461
+push -767
+push 994
 min
 pop
-push -9812
-push -8526
-push -3663
-push -5464
-push -6578
-pop
+push 8449
+push 5071
+push -7377
+push 8032
+push -9200
 min
-push 6943
-push 749
-push 4513
-push 8325
-pop
-push -1058
+push 3034
+push 4335
+push 816
+push 1428
+push 8480
+push 9777
+push -5629
+push -7761
 min
-push -7175
-push -1727
-push -874
-push 5776
-push 9151
-push 2887
-min
-min
-min
-push 1287
-pop
-push 8170
-pop
-push -8094
-push -2315
-push -4274
+push -3747
+push -5491
+push 650447300
+push 5472
+push -2017
+push 4690
+push 9648
+push 8615
+push 2892
+push 4516
+push 4022
+push 3496
 pop
 pop
-push 8612
-push -6970
+push -1696
+push -5653
+push 1875
 min
-push 7908
-min
-push -7912
-min
-push -3959
-push -6994
-push -9184
-min
+push -2233
+push -8994
+push 921
+push 2841
+push -1265
 pop
-push 6023
+push -3019
+push 8728
 pop
-push -7216
-push -9719
-push -1737
+push 1558
+push -1111
+push 2528
+push -1226
+push 5381
+push 5160
 min
-push -8678
-push 3004
-min
-push -2909
-pop
-push 3092
-push 4672
-push -770
-push 3103
-push 9633
-push -8631
-pop
-min
-min
-push -6554
+push -8999
 push -1991
-pop
-push 7881
+push 1964
+push 9107
+push -4145
+push -5191
 min
-push 7367
-push 992
-push -7671
-push 694
-push -3624
-push -8600
-push -2232
-push -955
-min
-pop
-push 6606
-push 6884
-push 4936
-push -2220
-pop
-push -357
-push 7043
+push 6753
+push 9355
+push 7674
+push -3550
+push -2215
+push 6583
 pop
 pop
-push 210
-push 4755
-pop
-pop
-min
-min
-min
-push -5048
-min
-push -9894
-push 978
-push -8394
-pop
-push -8381
-push 7586
-push 7754
-push 3613
-push -2162
-push -4522
-min
+push 2090
+push 811367653
 min
 pop
-push 6178
+push -2132
+push 212327626
+push 5545
+pop
+min
+push 7698
+push -3111
+push 8245
+push -2278
+push 4287
+pop
+push 6550
+push -2872
+push 3713
+min
+push -2575
+push -3313
+push 4640
+push -7328
+min
+push 6389
+push -9041
+push -2920
+push 2726
+min
+push -2856
+min
+push -1271
+push -8559
+min
+push -9938
+push -6962
+push -6637
+pop
+push -3033
+push -5021
+push -6313
+push 9158
+push 3298
+push -1628
+pop
+min
+push 2746
+push 7560
+pop
+push 4891
+push 6889
+push -9429
+pop
+push 9572
+push 6947
+push 5730
+push 1837
+push -6321
+push -3907
+push 2697
+push 847
+push 1359
+push -8713
+push 5045
+push -3631
+push -3552
+min
+push 5609
+push 9335
+push -4541
+push -2301
+push 9829
+push -5229
+push -8027
+push 6952
+push 7956
+push -3552
+push -4806
+push -4758
+push -33
+push -1503
 min
 pop
-push -4733
+push -5860
+push 9751
+min
+push 9766
+push -1432
+pop
+push -6185
+push -5226
+pop
+push 5448
+push -7561
+push -5213
+push -2988
+push 7607
+push -817
+push -6859
+push -457
+push -2230
+push 4830
+min
+push 8024
+push 9055
+push 4245
+pop
+push 4940
+min
+push -7602
+push 187
+push 4096
+push 9975
+min
+pop
+push -710
+push -7488
+pop
+push 2128
+min
+min
+push -108
+push 2032
+push -7607
+push 155
+push 8865
+min
+min
+min
+push -8497
+pop
+push -1969
+pop
+push -9456
+push 7352
+push -4359
+push 8277
+push -5898
+push 5067
+push 9335
+pop
+push 9109
+min
+push -2454
+push 6577
+push -4159
+min
+pop
+push -8077
+push 1062
+push 9150
+push 8308
+push -1912
+push -874
+push 9802
+push -4177
+push 6673
+push 62
+push -7474
+min
+push -3344
+push -2245
+push 9385
+push -7558
+push 4220
+push 2270
+min
 pop
 pop
+push -5490
+push -7723
+push 779
+push 3569
+push -9729
+push 7489
+push -5409
+push 2013
+push 565
+push -8200
+push 1844
+push 4251
+push 6124
+min
+min
+push -3633
+push -4066
+pop
+push 63482783
+push -8146
+push -3915
+pop
+push 5461
+push 6713
+push -3974
+push -4480
+push 4984
+push -9041
+min
+push -2997
+push -7877
+push -9096
+push 3685
+push -3494
+push 916
+push -4897
+push -5144
+pop
+push 1080
+min
+push 7803
+push -9196
+push 2689
+push -9480
+min
+push -7468
+push 88
+min
+push 2403
+push 2599
+push -6916
+push 7516
+push -9291
+push 1690
+push -2382
+push 3352
+pop
+push 5008
+push -1300
+push -8739
+min
+push 1825
+push -2786
+push 7142
+push 8606
+push 7932
+push 7863
+push 1118
+push -9389
+push -8616
+push 2500
+min
+push -5225
+push -6794
+push -7513
+push 3469
+push 4029
+push -7444
+pop
+push -1770
+push -7045
+min
+pop
+pop
+push 5567
+push 1451
+min
+min
+push 7932
+push -9763
+push 3539
+push 5443
+push -8068
+push 9575
+push -1827
+push -8392
+push 6685
+push 6584
+push -692
+push 7572
+min
+push -1894
+pop
+min
+push 5844
+push 6602
+push -6112
+push -3995
+min
+push -4500
+min
+push -5985
+push -2713
+min
+push 2683
+push -587
+push 7229
+pop
+push 6351
+push 360
+push 5815
+push -8088
+push -4509
+push 3902
+push 2491
+min
+push 3345
+push -1073
+push -5200
+push -6971
+push 647
+push 9166
+push 9219
+push 2307
+push -1504
+push 108
+pop
+min
+push -5707
+push 3736
+push 7135
+min
+push -5981
+push -2004
+push -2685
+push -935
+push -4091
+push 6507
+push 429
+min
+push -4578
+push 6841
+push -6804
+push -4933
+pop
+push -601
+pop
+push 1669
+min
+push 2116
+push -5315
+push 1367
+push 6365
+push 9948
+pop
+min
+push 5890
+min
+push 8735
+push -3210
+push 5260
+push 5196
+push 7546
+push -8366
+pop
+push -8856
+pop
+push 7659
+push 4688
+push 4323
+push 1378
+push 1274
+push 1832
+push -200210215
+pop
+push -6439
+push 8549
+push -5237
+min
+min
+min
+min
+push -8006
+pop
+push -777
+push -5355
+push 9721
+push 8363
+push -2446
+min
+min
+push -3122
+pop
+push 4313
+push -6297
+min
+push -2310
+pop
+push -3517
+pop
+min
+push -6337
+push -1206
+min
+push -2458
+push -8388
+push -5356
+push -5312
+push 3068
+pop
+push 1751
 push -877
-push 7975
+pop
+push 6637
+push 8990
+push -1276
 min
-push 1910
+push 1813
+push -3704
+pop
+push -671642354
+push -6104
+pop
+push -4388
+push -5187
+push 9578
+push -3898
+push -988
+push 3161
+push -2747
+push -4888
+min
+push -3977
+push 1378
+push 4844
+push -2740
+push -169
+push -803
+min
+min
+push 3879
+push 3358
+push 3209
+pop
+push -1800
+push 2436
+push 3244
+push 1582
+push 3944
+push 1077
 min
 pop
-min
-push 2170
-min
-min
+push -298
+push 195
+push 2281
+push -210
 pop
-push -8353
+push 1962
+push -6920
+min
+min
+push -6165
 pop
-push 1310
-pop
-push -7122
-pop
-push 7480
-push -1756
-min
-min
-pop
-pop
-push -3444
-push -1554
-pop
-push -2095
-min
-push -5769
-push -2394
-min
-push -8780
-push 3623
-min
-min
-min
-push 2870
-min
-push 6590
-min
-push -4484
-min
+push 205
+push 5873
+push 9666
+push 667
+push -8013
+push -5254
+push 816
+push -1218
 pop
 pop
+push 5285
+push -4952
+push 4356
+push 7065
+push 9468
+push 4379
+push 2488
+push -9101
 pop
-push -2761
+push 409
+push -2470
+push 5313
+push 102620606
+push -6090
+push 397
+push 6688
+push 1663
+push 585
+push 7428
+push 6405
+min
+push 112
+push 1161
+push 7373
+push 5391
+push 5085
+push -4969
+push 7672
+push 6707
+push 8
+push 439873151
+push 5068
+push -1186
+push 8448
+push -1656
+push -558
+min
+push 620
+push -5702
+push -9444
+push -3817
+push -2435
+push -8424
+push -1546
+min
+pop
+push 2935
+push -9212
+pop
+pop
+push 872
+push 1239
+min
+push 2408
+push 6667
+push 7397
+push -3588
+push -4326
+push 6446
+pop
+push 721
+push 2885
+push -374007328
+push -6636
+push 2709
+push 7832
+push 6201
+push 1296
+push -4357
+min
+push -8923
+pop
+push 9655
+pop
+push 263
+push 531
+min
+push 7194
+push -8816
+push -8380
+push 6453
+push -785
+push -8409
+min
+push -8301
+push 5676
+push 4764
+push 444
+push 4939
+push -6476
+min
+min
+push -4296
+push -8811
+push -69
+min
+pop
+pop
+push 5763
+min
+min
+push 9822
+pop
+push -6345
+push 7641
+pop
+push 3749
+push 1787
+push -8317
+push 7888
+push 9877
+push -6127
+min
+push -6956
+push -8843
+push 9641
+push 1438
+push -705166429
+push 2621
+push -3417
+min
+push 3508
+push 3204
+push -4834
+min
+min
+push -6904
+push 4967
+push -5249
+pop
+push -8084
+push -7220
+push -7872
+push -6893
+push 730
+push 5615
+push 9054
+push 4888
+push -1740
+min
+push -8044
+min
+push 3690
+push -730
+push 481
+min
+push 5368
+push 9842
+push -5406
+push 4730
+pop
+push 1273
+push 9669
+push 5748
+pop
+push 9698
+pop
+push 3697
+push -8611
+min
+push 6194
+push 6151
+push -9069
+pop
+push 9018
+push 3715
+push -6915
+push -427
+min
+push 7795
+push 4817
+push 1843
+push -6297
+min
+min
+push -8199
+push -9898
+push -4326
+push 2665
+push 8552
+push -3321
+push -3305
+push -9018
+min
+pop
+push -4831
+pop
+pop
+push -8473
+pop
+push -9414
+push -2038
+push 900
+min
+push 316122776
+push 251
+push -9172
+pop
+push 6067
+pop
+push 7756
+push -466
+push -2803
+push -6225
+pop
+push -146463526
+push 3806
+push -9517
+push 9821
+min
+push 2219
+min
+push 9512
+pop
+push 8732
+push -4239
+push -1353
+pop
+pop
+push -9967
+push 7000
+push -1976
+push -6382
+push -3222
+push -4831
+pop
+push -9608
+push 2975
+push 9777
+min
+pop
+push 8802
+push 1331
+push -9384
+push 6707
+push -3192
+push 7459
+push 4231
+push 4747
+push -7561
+push 6381
+pop
+push -9491
+push 8265
+min
+push 8266
+push 5763
+pop
+push 3828
+push 8618
+push -4117
+min
+push -9300
+min
+push -7309
+pop
+push -2440
+push 783
+push -5565
+push 3073
+push -8147
+push -5941
+push -1009
+pop
+push 6877
+push -4381
+push -880
+push -5000
+push 6977
+push 8418
+push 3414
+push 7688
+pop
+push 74861939
+push 2325
+push -6171
+push -8018
+push 572
+push 176503524
+push -437671218
+push 6199
+push 20
+push 4781
+push -5440
+push 1247
+min
+pop
+push -2322
+pop
+push -3230
+push 1397
+pop
+min
+push -9427
+push -5534
+push 2938
+push 9776
+push -2132
+min
+push -180
+push -3705
+push 1421
+push -9743
+pop
+push 699
+min
+push 4973
+push 5599
+push 7966
+push -930
+push 469
+push 9458
+min
+push 9977
+push -5432
+push 9021
+min
+pop
+push 7309
+push -6343
+push 5761
+push -5910
+pop
+push 5338
+min
+push -7315
+push -5480
+min
+push -8758
+push -7365
+push 9807
+push 1598
+push 148
+push -5120
+push -7628
+push -8072
+push 7719
+min
+pop
+push 6316
+push 3853
+min
+push 689
+push 6718
+push 9990
+pop
+push -3845
+min
+push -5766
+push -2984
+push 9090
+pop
+push -7255
+push -6169
+push 796
+push -9134
+push -4046
+min
+push -6960
+push -9125
+min
+push 9759
+pop
+push -5805
+push 3187
+push 755
+push -7926
+push -9233
+push 9492
+pop
+min
+push -3443
+push -2111
+push 9757
+push -9358
+pop
+min
+push -6613
+min
+pop
+push 6378
+min
+push 8255
+push 2118
+push 4561
+push -1831
+push 1286
+push -5882
+min
+push 7620
+push -7332
+push -3091
+push 8340
+push 9507
+push -2108
+pop
+push 3609
+push -9310
+push -1850
+push -6980
+push -7242
+push 3217
+push 9229
+push 1281
+push 4761
+push 6288
+push -7509
+push 6934
+push -9357
+pop
+push 7875
+pop
+push 3870
+push 3018
+push 5566
+push 7745
+push -3135
+push -586698402
+push -4245
+min
+push 2305
+push -6926
+pop
+pop
+push -5346
+min
+min
+push 8597
+push 7590
+push 9499
+push 8563
+push -6550
+push 1172
+push 1480
+push -8110
+push -3354
+pop
+push 6082
+push 1228
+push 9177
+push 3249
+push -169
+push 5251
+push -6024
+push -5557
+min
+min
+push -9760
+push 7583
+push 6303
+push 7642
+push 2474
+push -2595
+push -608544857
+push 7638
+push 224
+push -6350
+push 9817
+push 9038
+push 5414
+pop
+push 1334
+push 1899
+push 2811
+min
+push -251
+min
+min
+push 6279
+min
+push 7722
+push 6226
+push -2950
+push -2381
+push -704
+push -7616
+push -2292
+push 8772
+push -4435
+min
+push 7131
+push -589
+push -1893
+pop
+push 2145
+push -5475
+push -3659
+push -7098
+push 7312
+push 9655
+push 3596
+push 730
+push 6180
+min
+pop
+pop
+pop
+push -1829
+push 335497338
+push -2790
+push 9738
+push 8383
+push -6293
+push 7324
+push 8629
+push 3272
+push 8577
+pop
+push 101
+min
+push -7942
+pop
+push 2353
+min
+push 5804
+pop
+pop
+push 6198
+push 8040
+pop
+pop
+push -4635
+push 7459
+push -2292
+push 7053
+pop
+pop
+push 2032
+push -8390
+push -9251
+pop
+push -9694
+push 743764820
+push -2846
+push 5169
+push 5590
+push 1360
+push -5901
+push -4789
+push 3428
+push -3105
+push 5646
+push -4828
+push 1422
+min
+push 583
+push -6959
+push 9717
+push 1876
+push 6073
+min
+push -2258
+push -9913
+pop
+push 5360
+push -9492
+push 2668
+pop
+push 6039
+push 5682
+pop
+push 2117
+push 2637
+push 110
+min
+push -1778
+push 7462
+push -5603
+push -6390
+push -8274
+push 795
+push -6973
+min
 ```
 
 ```expected hidden
--5057
--8418
-7559
-9096
-6627
--7184
--7711
-8056
-8528
--2685
--5637
-9187
--5637
--2756
--7602
--5637
--7602
--5274
-8717
--7602
-7948
--7871
--7871
--7871
--7871
--7871
--7871
--7871
--7871
-7423
-293
-4849
--1860
-8822
-6223
--7602
-3701
--7871
--8278
-1208
-6022
--8278
--7457
--8278
--8278
-1474
--6934
--8278
--8278
--7871
--8278
-145
--8278
-2641
--8278
--8278
--8278
-5128
--9051
--9051
--6164
--9051
--9051
--9051
--9051
--9051
--9051
--9051
--2850
--9051
--9051
--9051
--1887
-6269
-4718
--9051
--9051
--9051
--896
--9051
-3608
--9051
--9051
--2439
--9051
--4226
--9051
--2355
-9304
--9051
--762
-3728
--9051
--9051
--5888
--9051
-8326
--9051
--9051
--9051
-3073
--9051
--9051
--9051
--9051
-5778
--7794
+empty
+empty
+empty
+empty
+-1479
+-4459
+6734
+-4459
 -9408
 -9408
--9408
--6398
--9408
--9408
--8278
-8572
--9408
--6676
--9449
--9449
--3186
--9449
--9449
--1735
--6221
-5854
--9449
--9449
--5278
-1227
--4710
-7309
--9449
--9449
--9449
--9449
--9449
--9449
-7798
--7018
--9449
--9449
-2016
--2700
--9449
--9449
--2692
--2156
-6961
--9051
--3655
--9449
--9449
-1453
--9449
--9449
--2776
--9449
-5403
--9449
--3304
-9997
-1272
--6071
--4151
-895
-2970
--7218
--9892
--9892
--5838
-9359
-9525
--9892
-7978
--9892
--6633
--9892
--9892
--3617
--1748
--9892
-6422
--9892
--9892
-9216
--9892
--9892
--9892
--9892
--9892
-7837
--9892
--9892
--5705
-1592
--5025
--9892
-4422
--5362
--9892
--9892
--6057
-6985
--6524
--9892
--3732
--9892
--9892
--9892
--9892
--9892
--9892
--9892
--6798
-6565
--9892
--918
-7474
--9892
--9892
-7144
-8334
-4664
--6015
-354
--9892
--2115
--9892
--3031
-1999
--5503
--9892
--6916
-5966
--2670
-4140
-3804
--9892
--9892
--9892
-437
--9892
--9892
-1991
--9892
--9892
-8155
--9408
-6955
--9892
--9892
--9892
--2511
--9892
--1298
--9892
--9892
--9892
--4051
--9892
--9892
--9892
--9892
--9892
--9892
--5755
-7583
--9892
--9892
--8115
--9892
--7628
--9449
--2713
--6013
--9892
--9892
--9892
--9892
-1113
--1223
--9892
--9892
--9892
--2187
--9892
--4065
-223
--9892
--9892
--9892
-4604
-1370
--9892
--9396
--9892
--9892
--9892
--9892
-5556
-4649
-4161
--9892
--2949
--5422
--9892
--9892
--9892
-1388
--1625
--8185
-2480
--2064
--3927
--9892
--9892
-4608
-1932
--9892
-143
--9892
--4005
--9892
--9892
-2505
--9892
--861
-6539
--7059
--9892
--9892
-9228
--9892
--9892
--9263
--9892
--2372
-7340
-9548
--9892
--9892
--9892
-686
--689
-6809
-7162
-9138
--9892
--8629
--9892
--9892
--9892
--9892
-1819
-4791
--9892
--7703
--9886
--9886
-5527
--7561
--3276
-5084
--9886
-2535
--586
--5170
--25
-5807
--9886
--9886
--9886
--9886
--1193
--2867
--9886
-6925
-5266
--6117
--7187
-5039
-6600
--9886
--9886
--9886
--1197
--9886
--9886
--3096
--7041
--9886
-7172
-1781
--9886
-6670
--9886
--6308
-5929
--9886
--9886
--4788
--9886
--9886
-6111
--5390
--9886
--9886
--9886
-2324
-856
--9886
-1084
--3586
-2196
-2784
-4026
--8309
--9886
--5121
--1293
--9886
--9886
-341
-2233
--9050
-3463
--9886
--5460
--8396
--9886
-3594
--243
--9886
--1475
--2180
-8262
--9886
--4703
-6403
--2791
--9886
--9886
-906
--5426
--4276
--7016
-2068
--9886
-8665
--9342
-3562
--1145
--7967
-8818
-6495
--1859
--9886
-4609
--9886
-224
--8944
--9886
--9886
-5508
--9886
--7604
--9886
-7296
--6427
--9886
--9886
--9886
--5018
-8071
--5883
--9886
--9886
--9886
--9886
--9886
--8769
--5807
--6326
--9886
--9886
--159
--2674
--9886
--9886
--9886
-7612
-5095
--9886
-366
--2308
--9886
--9886
--9886
-3494
--9886
--9287
--9886
--9886
-3763
--2535
--8883
--9886
--9886
-2987
--429
--3433
--3646
--2744
--336
-6245
--9886
--9886
--8152
--9886
-2892
--9226
--8302
--9886
--9886
-4733
--3922
--9886
-217
-2251
--6430
--832
--9886
-3768
--3204
--9886
--9886
-115
--8386
-7744
-1935
-3461
-3263
--9886
--9886
--8858
--7969
--7941
--9886
--1077
--9886
--8572
-370
--9886
-9515
--2337
--9886
--9886
--9945
--9945
--9945
--9945
--9945
-5261
--1774
--9945
-6270
--61
--9945
-470
-9520
--3535
--4760
--9945
--9945
--7879
--9945
--9945
--9945
--9945
-7845
--9945
-3977
--7245
-3797
--9945
-4646
--9945
--9945
--9945
--9945
--9945
--9945
--5645
--2302
--9945
--9945
--369
--9945
--9945
--9945
--9945
--9945
--9945
--9945
-8575
--1676
--1893
--2284
--9945
--9945
--9945
--9945
-8949
--9945
--9945
--7877
--9945
--1941
--6706
--9945
-5557
-4689
--377
--9945
--9945
--8349
--9945
--9945
--9945
-9110
--7539
--9945
--9945
--4176
--9945
--9945
--1483
--9945
--9945
--9945
-9534
--8773
--5368
--1647
--3334
--9945
-2183
-230
--9945
--9945
--8969
--9945
--6678
--9945
--9945
-7498
--4637
--9945
--9945
--9945
--1115
--9945
--9945
--9945
--9945
--717
--8318
--9945
--9945
--9945
--9945
--9945
-8563
--9404
--9945
--9945
--3539
-3270
--9808
--4870
--7035
-1951
--9945
--9945
--9945
--4674
--8307
--9945
-2151
--9945
-1401
--9945
-7077
--9945
--9945
--7802
-6073
--8575
--9945
--8252
--9945
--4749
-5497
--2853
-6970
-1770
--9945
--1905
--9945
--9945
--9945
--9945
-8426
--9945
-2774
--9945
-3764
--1833
-2040
-4363
--9886
--2292
-5017
--9945
--9945
--9945
--9945
--7801
-4109
-4482
--9945
--5732
-280
--9945
--9945
--9945
-6512
--9945
--7825
-6117
--4590
-1498
-611
--9945
-4955
--9945
--9945
-6456
--9945
-9394
--9945
-6580
-2198
--9945
--9945
--9945
--4034
--9945
--9945
--9945
--885
--1339
--9945
--9945
--9945
-7390
-1789
-7086
--9945
-7553
-2172
-2089
--9945
--9945
--7334
--4209
-6911
-9197
--9945
--466
--9945
-6799
--9945
--9945
--9945
--9945
--9945
--8435
--2554
--8218
-1631
-7140
--2652
--132
--9945
-5561
--9538
--5108
--7914
--9945
--9945
--9945
--1342
-8426
--9945
--4591
-7417
--9945
--3917
--8088
-8052
--9945
-3539
-9925
--9945
--9945
--4278
--8412
-7642
-4308
-4827
--6551
--9945
--8729
--9945
--9945
--1373
--9945
-8146
--9945
--9945
--2890
-6627
--9945
--1469
--9945
--9945
--4784
--9945
-2737
--2163
-7575
--9945
--9945
--9945
--9945
--9945
--9945
-7387
--9945
--2338
--3055
-9180
--9945
--4379
--9119
--4698
--9945
--9945
--5353
--5465
--9945
--9945
--9945
--9945
-9348
--9945
-7494
-2577
--3259
--9945
--8891
--9945
--7134
--6728
--3283
-1026
--9315
--740
--9945
-2059
--9945
--575
--9945
-3530
-6994
--9945
--8424
--9945
--9945
--7022
--9945
-4288
--3380
--9945
--8232
--9945
--9945
--9945
-6083
--3954
--2965
--4568
--9945
--7350
--9945
--9945
--9945
-8391
--9945
-3148
--9945
--9945
--9945
--9945
--9176
--67
-7856
--9945
--9945
--2347
--9945
-9467
-704
-8144
--9945
-4378
--2430
-5139
--9945
--4935
--9945
--9945
--9945
--9945
--2260
--3798
--9945
--6665
--6670
--5054
--3572
--6499
-2725
--9945
--9945
--9587
--9945
--9945
--9945
-4304
--5354
-3261
--9945
--2061
--9945
-8808
--9945
--9945
--4053
--9945
-256
--6794
--9945
-3111
-3879
--9945
--9356
--9945
--9945
--9945
--9945
--9945
--9945
--4002
--9945
--9652
--9945
-6051
--9945
--1768
--9945
--9945
--9945
--9945
--3453
--9945
-8827
--3284
-4972
--9945
--9945
--9945
--9945
--3978
--9945
--5990
-2512
--9945
--9564
-3780
--9945
--9945
--56
--9945
-2843
--9945
--9945
--4609
--7743
--9945
-8417
-3542
--355
--2449
--9945
-2325
--786
--110
--9945
--9945
--9945
--9945
--9945
-5889
--7201
--66
-8500
-1309
--9945
--9945
--9624
--7641
--9945
--9945
--9945
--6674
--9945
--9945
--9945
-4809
--9945
--4998
-3188
-9934
--9945
-7973
--9945
--9945
--9945
--9945
--3018
--9945
--9945
--9945
--6167
--2327
--9945
-8258
-5305
--4606
-508
-8434
--9945
--9945
--9945
--9945
--9945
--274
-3723
--9945
--9945
--9945
--9945
-1808
-9977
-828
-5865
--9945
--9945
--9945
--9945
--5266
-3618
-1998
-7220
-1205
--9945
--9945
--9945
-8154
--526
--9945
--9945
--9945
-6178
-6506
--3331
-390
--7131
--9945
--9945
--9945
-8163
--9945
--9945
--9945
--157
--9945
--9945
--8480
-5566
--9945
--9945
-5003
--9945
--9945
--9945
--9945
--4060
--6704
--5456
--103
--8878
--9945
--9945
-4112
--9945
--9945
--9945
-7109
--6106
-3259
--9537
--9945
-3514
--9945
-5472
--5027
--9695
--7112
--9945
--6024
--9418
--9945
--9945
-8644
--9945
--3859
--9945
--9945
--5256
--9945
-8267
--9945
--1676
--8953
--9945
--9518
--9945
-239
--9945
--9945
-5936
--9945
--9945
-8840
--9945
--9945
--4546
--6176
--9945
--9945
--9945
--9945
--4626
--9945
--9945
--9945
-2639
--9945
--9945
--1088
--9945
--8014
--9945
--9945
--5049
-4043
--9945
-2692
--9945
--9945
--9945
--9945
--9945
--9945
--9945
--9909
--1218
-9223
--9909
--5391
--9909
-7951
--7213
--9909
--9909
-2508
--9909
--2332
--8114
--9909
--9909
--9909
--3231
--9909
-2614
--9909
--7127
--9909
--7948
-8992
--9909
--9909
--9909
-7100
--9909
--9909
--9909
--9909
-6586
--3699
--9909
--9909
--504
--9909
--9909
--9909
--9909
--9909
-8495
--9909
--9909
-6948
-6163
--9909
--9909
--6523
-5185
--9909
--9909
-9569
--808
--8900
--9909
-8529
--9909
-8585
--9909
--831
--9909
--9909
-4642
--9909
--8760
--9909
--4078
--9909
--9099
-8264
-5016
--9909
--7897
--9909
--9909
-443
-4691
--9909
--2296
--8735
--9909
--9909
-8115
--9909
-6820
--5256
--9811
--9909
--9909
--9909
-9381
--9909
--6546
--9909
-2179
--9909
--9909
--5933
-2440
--2187
--3607
--2773
-2225
--9909
--9909
--9909
--9909
-4655
--9288
--9909
--9909
--9909
-1133
--2337
--9909
--9909
--9909
-1994
--2737
-4790
--5105
-3493
--9909
--9168
--283
--4502
--9909
--9909
--9909
--9909
--6421
-5808
--9909
--9970
-6824
--9970
--9970
--9970
--9970
--9970
--3081
--9970
--3394
--1431
--517
--9970
--4686
--382
--9475
--9970
--9970
-6639
--5408
-7255
--9970
-1799
--9970
--9970
--9970
-3400
--9970
-8721
--9970
--9970
--4098
--9970
--9970
--9970
--9970
--9970
--9970
--4246
--9970
--9970
--7403
--9970
--5510
--9970
--7848
--768
--9494
--9970
-5617
--9970
--9970
--1276
-8452
--4643
-4606
-1688
-2497
--6472
-6820
-7607
--2020
--4024
--9970
--9970
--9970
--9970
--9970
-220
--9970
--9015
--9970
--3608
--9970
--9970
--9970
--9970
--9970
--9970
-9641
--9970
--9970
--2190
--6923
--9970
--9970
--9970
--5968
-9198
--9970
--6002
--5513
--2561
-8770
--9970
--9970
-2996
--9394
--9970
-3778
--8298
--9970
--2124
--9970
--9970
--9970
-3126
--9970
-6953
-1580
--9970
-3832
--6428
-4189
--9995
--9995
--9318
-3786
--9995
--9995
--9995
--9995
--9995
--9995
--1292
--6707
-7049
--9995
--9995
--9995
--2246
-7
--4529
--9995
--9995
-9473
--9995
--9995
-9341
--9995
--5940
--7122
--9995
-4881
-2019
-7957
--9995
--9995
--9995
--9995
-5658
-174
-933
--9995
-6791
-1555
--9995
--9995
--2184
-665
--9995
--9995
--9995
--668
--9995
--8136
--9995
--7812
--9995
--7968
--9995
--9995
--9995
--9995
--9995
--6421
-1549
--3365
--9995
--9995
--9995
--9995
--5830
--9995
--9995
--6614
--9995
--9995
-8020
--9995
-8741
--9995
--848
--9995
--9995
-4820
--9995
-1554
-2801
--9995
-6369
--169
--38
-2353
-816
-9925
-3973
--1594
--9995
--9995
-7578
--9995
-1721
-1505
--9995
--9995
--9660
-2268
--3833
--9997
-4423
-1885
--9997
--9997
--9997
--9997
--9997
--7540
--9997
--9997
--337
--9997
--9997
--4876
--3837
--9997
--9997
--8029
--9997
--9997
--9997
--9997
--9997
--9997
--8614
--9997
--9909
-8118
--9997
--9997
--24
--9997
--6773
--9997
-6313
--3495
--9997
--9997
--9997
--6019
--9997
--9997
-6987
--9997
--6720
--9997
-7121
--9997
--9997
-5319
--9997
--9997
--9997
--9997
--9591
--2193
--9997
--4449
--9997
--6742
--3720
-2637
--9997
--9997
--9997
--2790
--9997
--2192
--8559
-9234
--9997
--9997
--9997
-4923
--9997
--9997
-9744
--9997
--9997
-6238
-2772
--9997
-3061
--2025
--4432
--9997
--3888
--9997
--475
-1892
-7489
--7856
--9997
--9997
--9997
--9997
-1509
--9997
--9997
-5303
--9997
--9997
--2229
--854
--9997
--4892
--5745
--9997
--9997
--1164
--9997
--9997
--2130
-1564
--9997
-3276
--9997
--9997
-9029
-5596
--9997
-4833
-2058
-6718
--9997
--5977
--9997
--9997
--1140
-8601
--9997
--9997
--9509
--9997
--9997
--9997
--9997
--7181
--9997
--9997
--3830
--9997
-8415
--9997
-199
--545
--9997
-3073
--9997
--9997
-3217
--5670
--9997
--9997
--9997
-2012
-3519
--9997
--9997
--9997
-5157
--9997
-3124
--9997
--6799
--9997
--9997
--9997
--6225
-9952
--9997
--9997
--8690
--69
--9997
--9997
--8715
--9997
--9997
-6314
--9997
-4251
--9997
--618
--9997
-438
-1326
--9997
-2898
--9997
-7279
--9997
-3892
--9997
--9997
-1150
--8221
--9997
-6773
--3798
-8321
--9997
--9997
--9997
-7904
--2267
--9997
--9997
--9997
--8055
-1378
--3401
--9997
-5939
--2080
-4582
--9997
-1516
--9997
--5351
--9997
--6135
--9997
--4928
-3307
--9997
--9997
--519
-5945
--8024
--9997
--6377
--9997
--6298
-4584
--9997
-1893
-8269
--9997
--9646
-5909
-869
--9997
-6019
-7795
--9997
--9997
--9997
-1773
--9997
--1940
--9997
--9094
-2952
--3914
-169
--9997
--3953
--9997
--2456
-8059
--8109
--9997
-8575
--9997
--8344
--9997
-6368
--9997
--2546
-4522
--8692
--2848
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
-6753
--9997
--9997
--9997
--719
--8188
-1097
--9712
--9997
--9997
--9997
--310
-8460
--9997
-7783
--9997
--9997
-5088
--9997
--9997
-7520
--9997
--9997
-863
-8714
--9997
-2079
--9997
--5516
-1252
-4658
-8975
--9997
-9030
--2128
--9997
--9997
--6257
--3354
--9997
--1694
--1758
-5012
--9997
-8766
-6486
-6880
--9997
-2843
-5568
--9997
--8115
--8453
--9503
--6051
--7127
-1186
--9997
--1624
-2222
--9997
--9997
-6023
-9785
--9997
-1656
--9997
--9997
--9997
--2056
--9997
--9997
--3671
--9997
-9050
--9997
--9997
--9314
--7584
-8161
--9997
--1195
--9997
-1218
-5858
--4027
--9997
--2490
-789
--5710
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--4439
--9997
--9997
--9997
-5348
-1589
-993
--9328
--9997
--9997
--9997
-9944
--9997
--9997
--5222
--9997
-2597
--9997
--9997
-6384
-8793
-8370
--3472
--774
--5376
-1190
-8046
-1049
--3271
--9997
--9997
-4848
-2978
--9997
--4465
--9997
--9997
-108
--9997
--9997
-8739
--3767
--9997
--4143
-1583
--9997
-4033
--4258
--9997
--1561
--9343
--9997
-3093
-9755
-6446
--8139
-8857
--5522
--1132
--9997
-706
-5935
-1068
--9997
-3574
--9997
-961
-5183
-383
--9997
-786
--9391
--9997
--9997
--9997
--5326
--9997
--9997
--9997
-1853
--9997
--9997
-7650
--9997
-9712
--1552
--9997
--9997
--9997
--9997
--8964
-8005
--9997
--9997
--882
-7355
--9997
--9997
--9704
--9997
--9997
-1878
--2524
--9997
--7054
-7801
--9997
--9997
-9859
--9997
--5108
--2051
-6349
--9997
--9997
-1279
--3051
--9133
--9495
--9997
--9997
--9997
--9997
--9997
-3167
--2526
-2306
--9997
--1745
-4214
--9997
--9997
-1609
--9997
-3946
-6338
-8662
--9997
--1242
--167
--9997
--9997
--9997
-863
--1817
--9997
--9997
-9996
--9997
--9997
--9997
--9997
-8980
--3125
--9997
-4387
--9997
--9997
--9997
--5420
--9997
--9997
--9997
--9200
--9997
--9692
--81
--9997
-1523
--9997
--4471
--9997
-3014
--9997
-1126
--9997
--9997
-999
--9997
--2313
--9497
--9997
-6540
-370
--6385
--9997
--9997
--9997
-5969
--2663
-7875
-1585
--9997
--9997
--2951
--7628
--4193
--1186
--8585
--8432
-8239
-672
-428
--5045
-2629
--9997
-6418
-2352
--9997
--9997
--9997
--8898
--9997
-8301
-4497
--9997
--9997
--9997
--9997
--9997
--9997
-8930
-5420
-2413
--7899
-7244
-555
-7795
--9997
--9997
-5508
--9997
-9316
--2751
-7326
--3288
--9997
--4353
--9997
-5083
--8583
-1854
--4959
--9997
--9997
--9997
--9997
-1952
--9997
-7124
--7117
--9997
--481
--9997
-5674
--9997
--9997
-6952
--5724
-7062
--9997
--9997
-8225
--9997
-8695
-9352
-7847
--9997
--9997
--9997
-617
--9997
--1304
-6167
--9997
-3865
-2177
--9997
--9997
--8632
-3366
--9997
--9997
--9997
-9904
-2627
--9997
--9997
--3722
--9997
--3344
--7681
-4598
--9997
-7229
--9162
--9997
-8464
-5144
-5519
--7867
-6097
--9689
--8671
--9997
-818
--9997
--9997
--9997
--2768
--9997
--9997
--9997
-6283
--2935
--3452
--8206
--9997
-3334
-955
--9997
--9803
-7658
--1404
-2573
--210
--8324
--9997
--9997
--9997
--9997
--9997
--1857
--3381
--9997
--9997
--9997
--3201
--9997
--9997
--9997
-5211
-1198
-8223
--9997
--9997
--9997
--9997
--9997
--7784
-8511
--2802
--9997
--9997
--3140
-4577
--3342
--9997
--9997
-4212
--9997
--5511
--9997
--9997
--9997
--9997
--9997
--9997
-9539
--9535
--337
--3221
--3394
--1560
--9997
-3912
--9997
--8144
--4753
--9997
--9997
--2376
--1545
--9997
--2969
--9997
--9997
--2437
--9997
--8921
--4889
--9997
-7882
--5121
-3152
-1528
--9997
--9997
--3104
--9997
--9997
--9997
--9997
-1401
--9997
--9997
-6270
--9997
--9997
--825
--5423
--2556
-9009
--9997
--5013
-916
-5762
-1929
--9997
--228
-8073
--4713
--8895
--9997
-8980
--5676
-1562
--9997
--4630
--7050
-5736
--9997
--1439
--9997
--2178
-6257
--9997
--9997
--9997
-7728
--9997
-5329
--9997
--9997
--9997
--9997
-8624
--9997
--9997
--9997
--3522
--9997
-8195
--9997
--9997
--9997
--9997
--5835
--9997
--6888
--9997
--9997
--9997
--9997
--8242
-8691
--9997
--2488
--9997
--4388
--9997
--9997
--1344
--9997
--9997
--9997
--9997
--9997
-6977
-8671
--9997
--9997
-8956
--9997
--2020
--1948
--9997
--9997
--9997
-1052
--4276
--9997
-5131
--9997
--9997
-403
--9997
-3340
--1978
-6757
--9997
-1282
--9997
--9997
--2803
--9997
--9997
--9997
--9907
--9997
-6296
--7738
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--8351
-1442
-6260
--73
-6808
--9997
-9450
--9997
--9997
--9997
--9997
--1743
--9997
-9255
--9997
--2246
--9997
-2937
--7146
-1127
--14
-6025
--9997
-3461
-990
--9997
--9997
-2906
--7118
--9997
-4484
-7634
--8640
--3968
-900
--2654
-9996
--9997
-436
--9997
--9997
--4685
--9704
--9997
--4255
--1944
--1782
--1699
-850
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--307
--9997
--9997
--9997
-2316
-6322
--9997
--9997
--9411
--6099
--9997
-6793
--9997
--9997
--9997
--9997
-656
--9997
--9997
--9997
--9769
-9252
--9997
-9319
--9997
--9997
--2079
-7835
--9997
-7963
-1804
--9997
--4696
--8417
--5417
--7980
--9997
--9997
-7056
-222
--9997
--3868
--9997
-5556
-515
--9997
--1474
--9997
-473
-5484
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--3317
--9997
--4763
--9997
--5017
--9997
--9997
--9997
--9997
-7553
-8308
--9997
--9997
--7495
-1886
--9997
--551
-4734
-8562
--9997
-9731
--9997
--2026
-9751
--9997
--6354
--9997
--9997
--4220
-1198
-6377
--3914
-7078
--9997
--539
--9997
-1099
--9997
--9899
-8799
--2720
-2593
--7795
-1788
--9997
--9997
--9997
-6949
--9997
--9997
-654
--9997
--9997
--9997
-4999
--9997
--9997
--9997
--987
-7624
--9997
--2645
-1144
-8238
-8924
--4330
--9997
-6537
-2268
--9997
--9997
--1031
-6780
--8207
--1751
--9997
--9997
-5659
--9997
-4898
--3777
--9997
--4575
--9997
--9997
--9997
--9997
--9997
--3637
--9997
--9997
--9997
-6915
--3522
--294
--9997
--9997
--9997
--3262
-7620
-1645
--9997
--9997
-1618
--8551
--9038
--9997
--9997
--9997
--6653
--4958
--9997
--9997
-5442
--7289
--9997
--9997
--5796
-2743
--1745
--9997
--881
-2587
-4309
--9997
--9579
--9997
--9997
-9180
--9997
--7181
--9997
--8583
--9997
--9997
--9997
--9997
-8770
-596
--9997
--9997
--9997
--9997
--9997
-8336
--9997
--3259
--3301
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--6592
--5864
-8745
--7787
--2143
--9997
-5457
-6317
--9997
--2182
--9997
-8549
--6927
--9970
--9997
--9997
--8405
--9997
--9997
--2805
--9997
-8225
--9997
--4973
-5690
--9997
--9997
--6836
-7337
-6781
-6705
--9997
--9997
--9997
--9027
--9997
--9997
--8223
--9997
--9997
--9750
--3861
--9997
--9997
--9997
--5998
-7028
--9997
--6919
--2171
-2045
--9997
-132
-9871
--9997
--3708
--9997
--9997
--7543
--9997
-9620
--9997
-2627
-3349
--9997
--7385
--9997
--5576
--9997
--8204
--387
--9997
--5605
--9997
--153
--9997
--9997
-2526
-4512
-5509
--9997
--1817
-7623
--2438
--9997
-771
--2176
--9997
--9997
-278
-1041
--9997
-7605
--9997
-5008
--9997
-7397
-7642
--9997
--9997
--9997
--9997
-3353
--9554
--6123
-4352
--684
--1575
--9997
--9997
--3145
--7726
--7905
--7560
--6302
--9997
--9997
--6721
--9997
-2936
--9997
--9997
--4324
--9997
--9997
--6893
-573
--2587
--9997
--9997
--9997
--3156
--9997
--9679
--7068
--9997
--9997
--9997
--9997
-9234
--9997
--1381
--9997
--5293
--9997
--8125
--7086
--9997
--9997
--7877
--1208
--9997
--9997
--9997
-1644
--9997
--4223
--9997
--9997
--1755
--9997
--9997
--9997
--4553
--1864
-2477
--3646
--9997
--9997
-5459
--9997
--9753
--9997
-2367
--9037
-5972
--9997
-5071
--9997
-3260
--9997
-5712
--9997
--9997
--9997
--9997
--9997
--9997
--9997
--8011
--7775
--9997
--9997
-4546
--9997
-1093
--2713
--2927
-4151
--9997
--4409
--6675
--9997
--1307
-5103
--9997
-4844
--9997
--805
--6078
--1569
--9644
--2330
-1943
--9997
-551
--4046
--9997
--9997
--9997
--9997
--9997
-5023
--2891
--9997
--5397
--9997
-289
--4588
--9997
--9997
-5866
-5632
--9997
-6125
--9997
--2910
--9997
-5415
-4961
--9997
--9997
-544
--9997
--9997
--4184
--9248
--9995
--9997
--9997
--1551
-7952
--9997
--9997
--2122
--9997
-3632
--5509
-525
--9997
--9997
--2323
--9997
--9997
--9997
--7372
-3399
--9997
-8683
--9997
-3361
--9997
--9997
-4273
--9997
--9997
--9427
--9997
--4260
-7346
--161
--2013
-7380
--7509
-2517
--9997
--9997
--1623
--9997
--9997
--9997
-7165
--9997
--7595
--9997
--9997
--9997
--9997
--9997
-5456
--9997
--9997
-751
-5576
--9997
--4094
-625
--9997
-4111
--3213
--9997
--9997
--5612
--9997
-1785
-6198
--2707
-6707
-3308
-4880
--9997
-4326
--9997
--9997
-5784
--9997
--6162
--142
--7879
--9997
--9509
--9997
--9997
-8371
--9997
--7705
--1844
--9997
--2465
--9997
--2255
--9997
--9997
--9997
--9997
--6257
--7101
-988
--9997
-1433
--9997
-3676
--7250
--9997
--1299
--9997
--9997
--8286
--9997
-769
-6115
-9830
--9997
--4957
--329
--7636
--9997
-9209
-4816
--9997
--6943
--9997
--9997
--9997
--9997
--9997
-4269
--3685
--9997
-4985
--9997
--1529
--9997
--9997
--9997
--8130
--9997
--9997
--9230
--471
--9997
--9997
--9997
--9997
-4884
--9997
-195
--7968
--9997
--9997
-1104
--9997
--9997
-336
--9997
--9997
--9997
-9962
--384
-6834
--4257
--3522
-6606
--9997
--9997
--9997
--9997
-183
--7705
--9997
--9997
--9997
--7815
--9997
--9997
-6828
-428
-2178
--9997
--9997
--9997
--8328
-4933
--872
-8269
--9997
-5265
--9997
--7755
--9997
--9997
-7032
--9997
-2906
--5575
-7427
--2147
--9997
--9997
--9997
-3952
--2044
-8085
--9997
--9997
--9997
--1495
--2579
--9997
-5244
--3386
--9997
--3655
--9997
--9997
--9997
-6811
--1877
-6804
--5134
--9997
-1193
--9997
--1667
-413
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
-1987
-1563
--696
--2557
--9996
--9996
-3453
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--4383
-679
--9996
--9996
-63
-7665
--4343
-7779
-7949
--9996
--9996
-5131
-1155
--9996
--7903
--9996
-719
--9996
-2125
--9996
--9996
--7783
--9996
--8279
--9996
-5141
--9996
--9996
-5618
-8897
--9996
--9996
-1303
--9996
-1543
--9996
-9250
-4618
--2559
--9996
-1873
-8652
--9996
--5708
--6975
--465
--2715
-2016
--9996
-2471
-3658
--9996
--9996
--9996
--112
--9996
-6394
--9996
--9996
--5306
--9996
-8386
--9425
--9996
--9996
--8184
--9233
-5152
--9996
-4361
--9996
--9996
--9996
--9996
--9996
-9730
--9996
--9996
--2908
--9996
--9996
--6974
--9996
--2233
--9996
--9996
--9996
--9996
--4251
--9996
--9996
--4270
-9186
--9996
--9996
--9996
--9996
--9996
--9996
-5150
--9996
-3907
--9944
--7171
--9996
-483
--9996
--9996
--2908
--1968
--9996
-3439
--9996
--9996
--9996
--9996
-4286
--9996
--4694
--5329
-347
--297
-5719
--921
--3514
-6678
--9996
--9996
--9996
--4456
-1527
-1602
--9996
-2842
-8762
--9996
-5623
-3161
--9996
--9872
-1988
--9996
--9996
--9996
-702
--4875
--4023
--5545
-591
--1000
--9351
-7431
-5627
--1659
--9996
-9960
-2704
-7660
--9996
-891
--9996
-6221
--9996
-2362
--9996
--9996
--3671
--9996
--9996
--5394
--2530
--9996
-4307
--6491
--9996
--9996
--5132
--3678
-6281
--9996
--6948
--9996
--5861
--8167
--8722
--9996
--4480
--4691
--9996
--3530
-4236
--9996
-3402
--2377
--9996
--9996
--9199
--9996
--4106
--9996
--9996
--9996
--8901
-4384
--9996
--9996
-2973
--9996
--8424
--4265
--9996
--9996
--9850
--3806
--9996
-5714
--9996
--9996
--9996
-2340
--3088
-8345
--9996
-1036
-7892
--986
--8479
--7293
--9996
--9996
--9857
--9996
--5623
--936
--1592
--9996
--9996
-4709
-6182
--7869
--9996
--9996
--9996
-2140
--9996
-6643
-8735
-410
-5491
--9996
--5253
-9723
-2337
--9996
-6593
--9996
-5660
--9996
--7320
--9996
-5222
--465
--9996
--9996
--9996
--9996
--9996
-9947
--9996
--5524
--9996
--4619
--9996
--9996
--9996
--2689
--9996
--2666
--9996
--9996
--8004
--9996
--107
--6778
--9996
-5389
--9996
-5182
-7367
--6077
--4504
--1224
--9996
--9996
--9996
--9996
-6301
--6876
--9996
--6323
-9080
-821
-7939
--9996
--9996
--9061
-5017
--9996
--9996
--9996
--687
--9996
--9996
-2106
--3519
-9818
--9996
--397
-9220
--9996
--9996
--9996
--9678
--9996
--7677
--9996
-6628
--9996
--9996
--9996
--9996
--9996
--6384
--9996
--9996
--8387
--809
-8627
-9316
-8779
--9996
--4127
--9996
--3101
-6893
--9119
-3908
--1140
--9996
--9277
-1975
--9996
--9996
-2126
--5358
--9996
--5031
--9996
-9285
-134
-7812
--5397
--9812
--9996
--9996
-1711
--6967
--9996
-5609
--9996
--8397
-6485
--9996
--8768
--9996
--9996
--7723
--9996
--9996
--9996
-867
--9996
--7417
-109
--9996
-4644
--4931
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
-4154
--6522
--4562
--4870
--9996
--9996
--9996
--9996
--8702
--9996
--6643
-3252
--9996
--9996
--3136
--9996
--9996
--9996
-4872
-5305
--9996
--9996
--2702
-3367
--574
--1277
--8759
--9996
-4113
--9996
--7221
--9996
--9996
--9996
--9996
-7793
--1378
--9996
-6459
--9996
--9996
--6750
--9996
-4676
--9996
-9310
--5370
-4330
--9996
--9996
--9176
--9996
--9996
--7546
--9996
-552
--9996
--9996
--2759
-2016
--926
-4345
--9883
-7822
--1459
-2471
--9996
--2759
--9996
--9996
--8614
-28
-8318
--9996
-6998
-1055
--9996
--9996
--9996
--9996
-1623
--9996
--9996
--9996
--910
--9267
--9996
--9996
-9588
-7426
--6104
-6738
--9996
--9996
--9996
--8957
--9996
--3024
--9996
--9996
--7176
--2339
--1618
--9996
--8006
-3422
--9996
--9996
--9996
--9996
--9996
-9934
-1040
--9996
--9996
--9996
--3905
--9996
-2100
-5964
--5703
-3802
--4957
--9996
--4830
--8013
--4330
--9996
--3699
--9996
-2276
--1100
-3024
--3911
--9637
-520
--9996
--9996
--9996
--8851
--9996
--9996
--9333
--9996
--6779
--9996
--2113
--9996
--9996
-9201
--9996
--9996
--9996
-8731
--9996
-9724
-5080
--3027
-3646
--2521
-3088
--9996
-3840
--9996
-9242
--9996
--8757
--9996
--9996
-5380
--9996
--9554
-2462
--9996
-9628
--6573
--9996
--3037
--9996
--9996
--7019
--9996
--9843
--9996
-6639
--9996
-1398
--9996
-6731
--9996
--9996
--9996
--490
--9996
-2698
-992
--9996
--7233
-7432
--9996
--9996
--9996
--6267
-3677
--9996
-1824
--9880
--9996
--9996
--9996
--3522
-3300
--4354
-2286
-2341
--9996
--9996
-510
--9996
-5477
--9996
--9996
--4283
--9996
-6441
--4376
--9996
--9996
--9996
--9996
--9996
-7504
--9996
-5839
--9996
--1031
--9996
--3410
-4500
--9996
--5863
--9996
--9996
-4695
--8054
--9996
--9996
--8913
--9996
--7700
-7062
--9996
--9996
--2471
-4874
--9996
-1102
-2213
--7636
--9996
--6042
--413
--7137
--9996
--795
--9996
--9996
--8070
--9996
--7003
--9996
--9996
-9682
-7786
-4940
--1129
-14
--2658
--9996
--9996
-4411
--9996
--9996
--9996
-6706
--9996
-5883
-1696
--4759
-3305
--9996
--4951
--9996
--9996
--3953
-6607
--3517
-8713
--9996
--958
--6029
--9996
-2349
--9938
--9996
--9996
--5484
--4432
--9996
--6867
-4312
--9996
--9996
--6700
--4354
--2753
--905
--9996
--9996
--4005
--9996
-9214
--9996
--9996
-6505
--6752
--3472
-8676
-4265
--9996
-40
--9996
--9996
--9996
--9996
--9996
--9996
--9996
-1362
--9996
-5726
--9996
-60
-8044
--9996
--9996
--9996
--9996
-8761
--9996
--9996
--9996
--1861
--1623
--9996
--7173
--4024
--9996
--9996
--166
--2049
--2678
--9996
--6457
-6066
--8799
-2721
-7481
--9996
--9996
--9996
--9996
-239
--9996
-6781
--9996
--9996
-3314
--9996
--9996
--9996
--8391
-8835
--9996
-2089
--9996
--9996
--9709
-5998
--5709
--9996
--3297
-2880
--9996
--9996
-4471
--7776
--9996
--7412
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--324
-7886
--9996
--9996
--9996
--6996
--203
-2081
--9996
--9996
-5203
-4546
-4264
--9996
--3451
-2409
--9996
-8224
--9996
--6411
--3348
--9996
--9996
-2771
--9996
--9996
--4999
--5129
--9996
-8377
--9996
--7322
--9996
--9996
--9996
--9996
-4560
--9996
--9996
--7934
--9996
--6423
--9996
-6584
--9996
--9996
--9996
-2303
-5511
--9113
--2711
--9996
--510
--9996
--9996
--9996
--9996
--1747
--8463
--8087
--9996
--7903
--897
--9996
-8822
--9996
--9996
--9996
--772
--9996
-660
--9996
--9996
--9996
--9996
--995
-6920
--2501
-374
-3508
--9996
--9996
-4228
--9996
--9996
--9996
--9996
--9996
--3316
-7944
--4251
--3644
--4299
--9996
--6577
--9996
--9996
-7323
--9996
--9996
--3738
--9996
--9996
--9996
-3920
-8407
--9996
-8662
-2966
--5385
--9996
--9996
--7327
--7507
-5047
--9996
-239
--9996
-7887
--9996
--9996
--4899
--6643
-8051
--9996
-783
--9996
--7309
-2937
--9996
--9996
-5281
-2293
--9996
--2515
--2120
--9996
--9996
--9996
--6739
-3746
--605
--9996
--8084
--9996
--9996
--9996
--8957
-9361
--9996
--9996
-9222
-7687
-1328
--3732
-8779
-4211
--9996
-6414
--6654
--9996
--9996
--9996
--1671
-5131
--9996
--9996
-8567
--9996
--9996
--6403
--9996
--9996
--6286
--5817
--9996
--3149
-955
-921
--9996
--9996
--9996
--9996
--9996
--8476
--8104
--7510
--8989
-5753
--9996
--2399
--12
--8124
--9996
--9996
--9996
-9884
--2742
--9606
--8183
--9996
-6156
--9996
-2567
--7855
-7268
--9996
-6121
--6652
-4163
--9996
-9632
--34
--9996
-3804
--9909
-8906
--6609
--9996
-9770
-7793
--9996
-8570
-8547
-8096
--9996
-5663
--9996
--9996
--9996
-7478
--9996
--514
-498
--9996
--4603
--9996
--9996
-2491
--9996
--9996
--9996
--9996
--9996
--9996
--6691
-6909
--9996
-4690
-8301
-2146
--1129
--9996
--5997
--9996
--9969
--9996
--9996
--9996
-7950
--9996
--7670
--5616
--6009
--5309
--9996
--6044
--9996
--4960
--9968
--9996
--9996
--1537
--4039
--5761
-2864
--1755
-2189
--9334
-35
--9996
--9996
--9996
--9996
--9996
--6784
--6957
--4107
--9996
--7595
--9996
-3147
--1912
--8274
--9996
--9996
--9996
-4732
-3005
--2069
-1364
--9996
--9996
--9996
-2617
--9996
-3716
--6158
-661
--3853
-2446
--6112
-8573
--9996
--9996
--9996
-4011
--9996
--9996
--1526
--9996
--9996
--2410
-4170
--9996
--9800
-2529
--9996
--9996
--5953
--9996
-2857
-6874
-632
-5339
--9996
-9317
--5448
--9996
--9996
--1679
--9181
-7571
--3000
--9339
-3471
--2749
--9996
--9996
--3355
--9996
-8890
--9996
-4199
--6480
-109
--9996
--9996
--9996
-3553
-9365
--9996
--9996
-2632
--9996
-6173
-6370
--8241
--235
--213
-7613
--7485
--9996
--9996
--7831
--9996
--9996
--9996
--3213
--9996
--9996
-7288
--7807
--9996
-639
--9996
--8564
-646
--9996
--9996
--9996
--9996
--9996
-3206
--9996
-4604
-5326
--9996
-4853
-2868
--9996
--9996
--9996
--9996
--9996
--50
--9996
-959
--9996
-450
-4569
-2182
--9996
--2388
--9996
--9996
--3170
--9996
--9996
--9996
--9996
-5652
--9674
-4263
--9996
--8801
--9996
--2853
--9996
--9982
--5513
--3250
-6113
-182
--9265
--9996
-1418
--9996
--5192
--9996
--648
-9298
--9996
--6841
--9996
-6875
-4909
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
-8387
--9570
--9996
--9996
--2483
--3497
--9996
-1213
-123
--9996
-6806
--3050
--9996
-2033
--9996
-6651
--1806
-4620
--9996
--9996
-1996
--1409
-799
--9996
--9996
--1546
--1883
-7152
-7550
--9996
-6329
--8106
--2443
-5603
--9996
-1261
--1017
--9996
--9996
--9996
-5905
--9996
-7309
-2321
--2875
--9996
--9996
--7412
-3041
--9996
-1267
--9996
--9996
-6102
--9996
-7884
--2654
--5098
--9996
-8307
--9996
--7439
--9996
-7721
--9996
--9996
--9996
--9996
-2597
--9996
--9996
--9996
--1147
--9996
--9996
-7862
--9996
--4181
--9996
--9996
--9996
--9996
--9996
--9996
-1280
--9996
--9996
--9996
--9996
--9996
--9996
--7919
--8564
--9996
--9996
-5998
--9996
--9996
-9497
--9996
--9043
-8533
--8653
-5116
--9996
--5200
--9996
-9104
-5948
--9893
--9996
--9996
--9996
--8132
-9152
--5543
--9996
--9996
-6097
-6784
--5693
--9996
--9996
--7215
--9996
-5065
--6791
--9996
--9996
--9996
--9996
--9996
--9457
--9996
--9996
--9996
--2420
--5938
--4060
--9996
-5648
--3088
--9996
--3248
-9507
--9996
-5408
--9996
-1274
--9996
-948
--3114
--6157
-3797
-3954
--2131
-2816
--1440
--9996
--9996
-9959
--9996
--9446
--6263
--9996
-4709
--6071
--2163
--8317
-5244
--2101
-5389
--9996
--9996
--6176
--9996
-1974
--9996
--9996
--9996
--9996
--9996
--9996
-9455
--2931
-4584
--5729
--9996
--9996
-9286
-3399
--6011
--9996
--9996
--2878
--9996
-4404
--9996
--9996
-9859
--9996
--1795
--4260
--8889
--9996
--9996
-552
--9996
-30
--9996
-6884
--9996
-9198
--9996
--9996
--9996
--9996
--4888
-4373
--9996
-9927
--9996
--3697
--9996
--9996
--9996
--2998
--9996
--9996
--9996
--9996
--9996
--8
-5567
-1963
--1787
-7214
--9996
--9996
--9996
--3222
--9996
--9996
--1102
--9996
-1782
-1018
-4192
--1484
--9996
--9996
--9996
--9996
--6426
--9996
--1855
--9996
-8541
--9996
--8542
-8557
--9996
-7311
-9193
-6016
--9996
--8494
--9996
--9996
--9996
--6158
-1679
--9996
--9996
--9996
--1018
--7158
--8579
-2512
--3883
--9996
--9996
--1182
--9996
--9996
--9996
--9996
--4607
-8917
--4296
--9996
-2051
--9996
--9996
--9996
--9996
--9996
-8140
--9996
-9012
--8626
--7178
--9996
--9996
-419
--8034
--355
-3387
--9996
--9996
--9996
--4244
--4603
--4090
-2619
--9996
--9996
-618
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--7122
--6898
--9996
--9996
--9996
--9996
--1632
--9996
-758
--9996
--9996
-3352
--9996
--9996
--9996
--6793
-3811
--9996
--9996
--5234
--9996
--5905
--9996
-1249
--9996
--9996
--9996
--9996
--9996
--8568
-524
--9996
-307
-7387
-1668
--9996
--1030
--7696
--7225
--8682
--9996
-8261
--1835
--9996
--9996
--9996
--5454
--9996
--9962
--9996
--9652
--5112
-7284
--9996
--2396
--9996
-5950
--9996
-4292
--9996
-8439
--9996
--9764
-5665
--9996
--9099
--9996
--9996
--5965
--7102
--1445
-7663
--9996
--9996
--9996
-105
--2879
--9996
--5948
--9996
--2183
--9996
--2732
--9996
-3150
--8149
-3714
-8384
--9996
--175
--9996
-4887
--9996
--630
--9996
--6805
--9996
--9996
-574
-6610
--4242
-2098
--9796
--6320
--9996
--9996
--9996
-789
--9242
--9996
--9996
--9996
-7790
--9996
--2800
--9996
--9996
-2230
--9996
--9996
-3405
--9163
--9996
--9996
-7476
--9996
--9996
--9996
-8371
-8211
--9398
--9197
-2032
--8076
-7337
-1085
--9996
--1652
--5296
--9996
--2264
--9996
--9996
--9996
--9996
--9996
--9996
-6991
--9996
--9996
-5541
--9996
--9996
--9996
--9996
-8314
--9996
--9194
-4397
-3378
--9996
-9378
--9996
--3691
--6973
-4512
--9830
-1944
--9996
--8026
--2230
--6531
--7542
--2457
-4391
--9996
--9996
--9996
--9996
--9996
-4249
--9996
-5570
--4839
-4678
--9996
--9996
--6673
--9996
--9996
--9996
-8386
--2122
--5796
-3508
-5483
--9996
--5517
--3903
--6880
--9996
--9996
--2702
--9996
-4606
--9996
--9996
-6206
--9996
--5313
-1322
--7672
-5613
-5148
--9996
--9996
--9996
--7663
--9996
-7235
--9996
--9996
--9996
--9996
--9996
--9996
-1275
--9996
--9996
--9996
--9996
--3137
--3686
--9996
--9869
--9996
--9996
--9996
--9996
--201
--6427
-2797
--9996
--9458
--9996
--9996
--8845
-5217
--9996
--9996
--9996
--1248
--582
-1432
--9996
--9996
--9996
--7622
--9996
-3680
--7010
--9996
--9562
-7411
--2739
--9996
--9996
-647
-7349
--2371
--9996
-636
--9996
--9996
--8024
--5803
--38
--9996
-3547
--9996
-4760
--9996
--9996
-1102
-8579
--9996
--9996
--7010
-201
--9996
--9996
--7132
--5899
-8501
--9996
--9996
--2166
--9996
--5132
-4983
--9996
--9996
--1344
--96
--9996
--9996
--2548
-8920
--9996
--2717
--9996
--9996
--4747
--1516
--3276
--9996
--1481
--9996
--1375
--9996
-619
--9996
--9996
-6555
--9908
--9996
--9996
-5458
--3272
--5552
-6418
--9996
--9996
--6156
--3964
--9996
--9996
--9996
--9996
--9996
--7745
-8806
--9996
--6215
-1346
-8467
--9996
--3536
--9996
--9996
--9996
--9996
-8814
-3645
--9996
--9996
--9996
-2508
-3917
--9996
--5544
--5345
-7520
--3943
--9996
--7477
-462
--9996
--9996
--2823
-7358
--9996
--9996
--9996
--9996
--6922
-2121
-9308
-1143
--9996
-2962
-7650
--9996
--198
-8628
--9996
--9996
--2423
-5380
--9996
--7639
-3988
--1207
-6237
-6302
--9152
-101
-6037
--7688
--9996
--9996
-1407
--922
--5624
-8330
--9996
--9996
--9996
-2015
-1526
--9996
--9996
-3504
--9996
--9829
--9996
--9996
--3245
-840
--9996
-8488
--9996
--9996
--9996
--9996
--9996
-8860
--9996
--9996
-9422
--9996
--8822
-9074
--9996
-3647
--9996
-6539
--9996
--970
-5875
--9996
--9996
--9996
--9996
--9996
--9996
-5955
--9996
--7538
--9996
--7679
--9996
--6708
--9996
--9996
--2648
-5661
--9996
--9996
--5063
--9996
--4626
--9996
--9996
--9996
-6297
--9996
-5738
--9801
--1368
--9996
--9996
--9996
-9971
--9996
--6518
--9996
--9996
--4604
--9996
--9689
-7612
--9996
--651
-2733
--4884
--9996
--9996
--6284
--9996
-6585
-4772
-289
-6960
--9996
--4052
--9996
--9996
--9996
--9996
--9996
--9996
--842
-5831
--9996
--9996
--9996
--9996
--9996
--7279
--4749
--9996
--9996
--6576
--8438
--9996
--7506
--8878
--9996
-6663
-9000
-734
--9996
--9996
--9996
--6523
--2288
--9996
-8221
-5489
--9996
-6022
--2926
--9996
--5606
--9680
--9996
--4249
--1343
--6352
-1020
--9996
--9996
--9996
-9877
-3806
--2706
--8375
--6500
-2409
--8936
--9996
--9996
--9996
-8529
--9996
--9996
--9996
--9996
--8105
-4238
--9996
-2481
--9996
--9996
-9072
--5073
--9996
--9996
-6633
--9996
--9996
--9996
-7489
--9996
--6963
--1612
--9047
-6369
--9996
--9996
-796
--136
--7667
--174
-4464
--233
--9996
--9996
--9996
--9996
-1960
--7078
--2886
-8768
-5887
--9996
-6959
--9996
--9996
--9996
--8963
-5981
-541
--9996
--9996
--9996
--9996
--9996
--3520
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9363
--9996
--1816
--8996
-2483
-4801
--5192
--5923
--4610
--9996
--9996
--7131
-3503
--5286
-9015
--9996
--7916
--9996
--6554
-877
--5333
--9996
--9996
--9996
-9063
--9996
--7337
--9996
--4324
--9996
--9996
-7709
--9996
--198
--9996
--971
-7667
--4828
--9996
-1907
--1105
--9996
--9996
--8055
--9996
-15
--6889
--9996
-509
--9996
-4039
--9996
--9996
--3185
-5431
--9996
-154
--6239
--9996
--9996
-2583
--9996
--9996
--9996
--9996
--1593
--9996
--2065
--9996
--6270
-7777
--9625
--9996
--9996
-1848
-4267
-1726
--5208
--9996
--9996
--1523
--9996
--9259
--9996
-6857
--6761
--9996
--9996
--7558
--9996
-5192
--9996
--9996
--9996
--950
--9996
--9996
--9996
--3008
--9996
-3934
-2114
--9996
--9996
--9996
--9996
--9996
--9996
--9715
--9996
--3826
--9996
--9996
-5490
--9996
--9996
-8897
--9996
-8388
-2117
-1087
-5773
-7637
--9996
--9996
--9996
--9996
--7980
--9996
--9996
--9996
--7470
-2722
--9996
--9996
--7734
-5078
--9996
-7353
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--8065
--9996
--9996
--9996
--5494
--9996
-5172
--9996
-3706
-7063
--9996
--9996
-6828
--9996
--5657
-1379
--9996
--9996
--9996
-1938
--9996
--9996
--9996
--166
-7581
--9996
--9996
-6117
-821
-4961
-4060
--9996
--308
--5193
--3991
--2334
-8953
--7601
--9996
--9996
-9916
-2237
--9996
--7569
--9996
--9996
--7952
--9996
--9996
--9996
--9996
--9996
-2190
--9996
--9996
--9996
--5787
-6690
-2277
--5753
--9996
-2280
--9996
--9996
-3920
--3369
--9996
-4045
--9996
--9996
-8899
--9996
--9996
--7565
--4891
--7379
-7137
--9996
--9996
-6793
--9996
--8409
--9996
--5468
--9996
--7309
-6852
--9996
-2817
-6560
-8992
--3871
--9996
--9996
--9996
--9996
--3439
--4669
--9996
--9996
--9996
--4621
--6310
--9996
-6017
-5595
--9996
--6002
--9996
--7539
--8605
--9996
-5780
--8567
--9996
--9996
--9996
-6398
--9996
--7958
--9493
-2949
--9996
--9996
-4163
--9996
--9562
--9996
-9832
--5821
-9331
--5609
-3447
--9996
--9996
-1799
-3494
--9996
--6346
--9996
--6931
--9996
--6801
--9996
-5299
-5378
-995
--9996
--9996
-3596
-6310
--9996
-3750
--9996
-5827
-5415
--9996
--9996
--9996
--9996
-6165
-1418
-7883
--4561
--9996
--7905
-1667
--7039
--1100
--9996
--9996
-39
-4567
--9996
-7038
-9624
--9996
-7974
--9996
-8023
--3922
--5063
-3661
--9996
--9996
--9996
--9996
--9996
-5315
--9996
-7304
-2292
--7537
--4724
-2017
--9996
--9996
--7592
--9996
--9996
--9996
--8145
--1356
--9996
--9996
--5940
--9996
-283
-5438
--9996
--9996
--9996
--9996
-4536
-6749
--7874
--9996
-517
--3576
--9996
--9207
-2088
--9996
--621
-3305
--2631
--9996
--9996
--9996
--9477
--9996
--9996
--9996
--9996
-7871
--7301
-5629
-9309
--9996
--9996
--4709
-1913
--1190
--9996
--9715
--519
--4425
--6359
--9996
--9996
--9996
--1625
--9996
--9996
-7694
--9996
-612
-6344
--9996
--4814
--9996
-4538
-4315
-5318
--647
--9996
--5085
-9545
-4248
-4757
--9649
--9996
--9996
--9996
--9844
--9996
--9996
--9996
--7442
--3716
--7199
--5816
--4192
--2112
--9996
-8247
--9996
--9996
-4740
--5782
-336
-7561
--9996
-9740
--9996
-156
--9996
-9300
-9598
-1677
-5675
--5696
--9996
--9996
--995
--2113
--9996
--9996
-1805
--9996
--9996
-7555
--7821
--9499
--9996
--6620
--9996
--9996
--9996
--2243
--9996
--9996
-3140
--9996
--8475
--9996
-1944
--9996
--8466
--9996
--9996
--5216
--9996
--9996
-5879
--9996
-5616
--4354
--9996
-6874
-9533
-8076
--9996
-6917
-2825
--9996
-6655
--9996
--9996
-6692
--9996
--9773
--9996
--9996
--9996
--1511
--619
--9996
--9996
-6094
--9996
--1972
--9996
--9996
--9996
-6400
--417
--9996
--6401
--9996
--5270
--9996
--9996
-9673
-1477
--9996
--9996
-3574
--9996
-2099
--9996
--9996
--9996
--9996
--8155
-1149
-3469
--9996
-427
--9218
--372
--9996
--9996
-3274
--9996
--9996
--9338
--9996
--9996
--718
--4834
--2095
-8068
--9996
--9996
--9996
--4296
--9996
--9996
--7131
--9996
--9996
--9996
--7804
--9996
--9996
--5396
--109
--9946
--9996
--8620
--9996
-8025
--849
--5881
--9996
-5285
-7643
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--9996
--8595
-1857
-8519
-7007
-3670
--8924
--9996
--9996
--9996
-6261
--9996
-982
-220
--9996
--9996
--9996
-4956
--9996
-6835
--9996
-6900
--6773
--9996
--9996
--4497
--6965
--6295
--9996
--9996
--4012
--35
--9996
--5255
--7015
--9996
-9627
--9996
-5952
-3130
--8182
-386
-3727
--7473
-3725
-1490
--9996
--8005
--9992
--5669
--9992
--179
--9992
--9992
--2146
--6381
--3660
--6978
-9313
--9992
--9992
-7680
--9192
--9992
--9992
-4308
--9992
--9992
--9992
-8100
-8487
-3784
--9992
--9992
--6543
--9992
--9992
--9992
-6578
-3017
--9992
--3459
--2432
--3691
--6108
--9992
--6996
-1484
--9065
--9992
--9992
--9992
--9992
--9992
--9992
-719
--7270
-2990
-8607
--2912
--9992
-935
-3706
-8679
--9992
--9992
--9992
--4312
--9992
-8012
--2014
--9992
--9992
--9992
-214
--9992
--9992
--8600
-1110
-7772
-7276
--9992
-7324
--9992
-5907
--9992
--9992
--9992
-3545
--9992
--9992
-5044
-2459
--9992
--9992
--9992
-9891
--9992
--9992
--9992
--9992
-9366
--9992
-641
--9992
-9072
--9992
--9992
--9992
-3807
-1526
--9992
--9992
--9992
--9992
--9992
-6039
--9992
--9992
--9992
--9992
-1146
--9992
--2481
-6364
--9576
-9596
--9992
-6253
-1702
--9992
--9992
--9992
--9992
--9992
--8605
--9992
--9992
--1051
--4216
--1267
--9992
-9631
--9992
--9992
--9992
--2204
--9992
-696
-8741
--9992
--9992
-5830
--9992
--9992
--4056
--9992
--2035
-8842
--9992
--5608
-5477
--9992
--5020
--1667
-5280
--9992
--9847
-5930
--9992
--9992
--4188
--9992
--8025
--6610
--9992
-1187
--8020
--9992
--7418
--9992
--9992
--9992
--9992
-5376
-8319
--9992
-4764
-1726
--9992
--9992
--9992
-4787
-1011
--2944
--4296
--7951
--9992
--9992
--5404
--5736
--1013
--9992
-7038
--9992
--8030
-4683
--5765
--9992
--1119
-7220
-5966
-9940
--9992
-8150
--9992
--6118
-3611
-7162
--9992
--9992
--8101
--9992
--9992
-8616
--9992
--9992
-1209
--9992
--169
--9992
-7241
--9992
--9992
--9992
--1155
-5438
--2450
--9107
-8727
--9992
--9992
--9992
--9992
--3271
--9992
--9057
--9992
-1051
--2536
--9992
--1130
--9992
--9992
--9992
--9992
--9992
-460
-5853
-2631
--9314
--9820
--9992
--4609
-4897
-5160
--1138
--731
--7690
--4837
--9992
--2630
--9992
--9992
--9992
-6487
--9992
--9992
--9992
--9992
--698
--9992
--9992
-4285
--9992
--9992
--9992
--9992
--5615
--2414
--9992
--9992
--9992
--9992
--9992
--9992
--7683
--9992
--9992
--5668
--9992
--5035
--4559
--9992
--9992
--8635
--330
--164
--9907
--9992
--6929
-779
--9992
--9992
--9992
-2877
--9992
--2759
-4010
--9992
--5070
--9992
--6887
--9992
--9992
-3830
-2249
--9771
--9992
-160
--9992
--9992
 -9989
--9992
--9992
--8781
--500
-1790
-1119
--9992
--9992
--7008
-8599
--9992
--9992
--9992
-8416
--9992
-3904
-5583
--9992
--9992
-9151
-2366
--6490
-1511
--9992
-6971
--9992
-8750
-1848
--9992
--9992
--6136
--9992
-7849
--9992
-6364
--9992
-1928
-5942
--9992
--9992
--8642
--9992
-9575
-9620
-6173
--2467
--9302
--9992
--9992
--9992
-2781
--9992
--1979
-3757
-1209
--9992
--3296
--7387
--9992
--5581
-6358
--9992
--9992
-7374
--9992
--3931
--8426
--9992
--1398
--9992
--9992
--9992
-2306
--9992
-9189
--9992
--9992
-3748
--2238
--4781
--9992
-8804
--2989
--9992
--9992
--1766
--6507
-387
--530
--7536
--9992
-7529
--8565
--9992
-6321
--8426
--9992
-994
--4893
--9992
-3419
-4854
--9992
-3031
--9992
+-2676
+-4459
+-9989
+-9989
+-3472
+-9989
+102041685
+-9989
+-1130
+-2133
+4713
+-4408
+-117778276
+-117778276
+-117778276
+-117778276
 1016
--9992
--9992
-3172
--3846
--6409
-5938
--2752
--9992
-8357
-758
--9992
--9992
--9992
-4982
-2921
-6842
--9992
--9992
--9992
-6347
--1779
--9992
--9992
--8387
--9992
-1840
-9532
--9992
--9992
-5398
--6666
--9992
--9992
-7580
--9992
--9992
--9992
--9992
--9992
--6670
--9992
--9992
-6542
--9992
-9120
--9992
--9992
--9992
--3813
--9992
--4792
--5921
-918
--9073
--4286
--9992
-1152
--9600
--9992
--9992
--8143
--9992
--9992
--9992
--9992
-3134
-6863
--9992
--7648
--9992
-5826
-836
-6769
--5653
--9992
--1637
--1633
--9992
--5394
--9992
--9992
--3135
--2477
--9992
--6546
--9992
--9992
--9992
--5308
-6495
--9992
--9992
--8446
--5630
-4062
--9992
--9992
-549
--9992
--9992
--6181
--9992
--9992
--9992
-3018
--6881
-24
-2493
-4034
-3977
-9771
--9234
--8724
--9992
--6905
--7007
--9992
--860
--9992
--9992
-9486
-5665
--9992
--9992
--9992
--2772
-3951
-1370
--9992
--9992
--9992
--9992
--9581
--9992
--9992
-7566
--9992
--9992
-9910
--9992
--9992
-4969
--9992
--592
--9992
-7564
-2205
--9992
--9992
--9992
--5766
--9992
--4542
--8717
--9992
--6489
-7281
-6999
--9992
--9992
--9992
--9992
--9992
--9992
--9992
--9992
--9998
--9998
--9998
-5624
--2014
--9998
--9998
--9998
--9998
--8262
--9998
--9998
--9998
--9998
-6152
--9998
--7338
--9998
-554
--9998
-403
--1501
--9998
-7073
--9998
-537
--5597
--9998
-2836
--9998
--9998
--8185
--3861
--9998
-995
-3689
-5120
--5241
--9171
-9231
-7331
--9998
--9998
-3796
--5018
--9998
--9998
-9770
--5085
-276
--9998
--9998
--9998
-2143
--9998
-804
--4026
--9998
--9998
--9998
--9998
-7066
--9998
--9998
--9560
-8671
-7885
--9306
--9998
--6463
-5872
-5966
-757
--1720
--9998
-2503
--9998
--9998
--6763
--9385
--86
--7900
--9998
--9998
--2635
--9998
--2930
--9998
--9998
--9998
--9625
--1595
--9998
--9998
--4339
--9998
--9998
--4070
-1636
--2231
-6534
--9998
--9998
--9998
--9998
--9998
--4183
--9998
-8685
--9998
--9998
-2702
--8824
--9998
--4009
--9998
--9998
--9998
--1293
-8152
--3389
--9998
--9998
--9998
--9998
--8032
--9998
--7574
--9998
-611
--41
-1246
-787
--9998
--7686
--9998
--9998
--3877
--9998
-7203
--9998
--7857
--4233
-4357
-4553
-3262
--9998
-7492
-8597
--9998
--4968
--9998
--9998
-9015
-4455
-3868
--9998
--9998
--9998
--2690
--9998
--9873
-6066
--6633
--9998
--9998
--9998
--9998
--9998
--9998
--9998
-1641
--9998
--9998
-2313
--7740
--9998
--2816
--9998
-2804
--9998
--5818
-3670
--8633
-8109
-2044
-4521
-5288
-4593
--9998
--9998
--9998
-2008
-2373
-8055
--9998
--2704
--9998
--9998
--8518
--2361
-6536
--9998
--9495
-6404
-2078
--5630
-3115
-1604
-3233
--9998
--6234
-4585
--9998
-4465
--9998
--9998
--6622
--8448
--9998
-5506
--9998
-6908
--230
--9998
--305
--9998
--2375
--9998
--9007
--9998
--9998
-5388
-9221
-5191
--7291
-6248
-5321
-3271
-5156
-6562
-7504
--9998
--9998
--5117
--4065
-9703
--509
--9998
--9998
--9998
--9998
--8835
--9998
-7799
--9998
--6916
--9998
--9998
-4359
--6484
-1856
--2743
--5942
--9998
--9998
--9998
--3759
--9998
--3440
--2763
--9998
-9097
--1250
--9998
--7992
-6773
--9998
--9998
--9998
--9998
-1293
--9998
--5417
-7871
--9998
--9998
--4907
--9998
-2695
-4225
--698
--2334
--9998
--9998
--9998
--9998
--1027
--9998
--1922
-2180
--9157
--1440
--9998
-2905
--9998
-1375
--3936
--6396
--4920
-4534
-4702
-7105
--9998
--9998
-1713
-8243
--9998
-8780
--9998
--9998
-340
-665
-5191
--9325
--5883
-4052
--9998
--9998
--9998
-1261
--9998
--2893
--9998
--9998
-6942
-9033
--9998
-4924
--9998
--9998
-8529
--756
-7345
--9998
--2037
--9998
-68
-6597
--7701
--9998
--9998
-1428
--336
-9318
--9998
-3986
--2159
-8135
--9998
--3099
--9998
-8199
-581
--9998
--9998
--9998
--9998
--9998
--9998
--2462
--3736
-4486
--2225
--9998
--9389
--9998
--3018
--9998
--9998
-3231
--9998
-5678
--5327
--9998
-602
--328
--9998
-3087
--9998
--9998
-3491
--9998
-3659
--9998
--9998
--9998
--8281
--9998
-3108
--9998
--9112
--9998
--9998
--9998
-9921
--9998
--8212
--9998
--4428
--4404
--9998
--9998
-4858
--9998
--9998
-9539
--9998
--9998
-4983
-8440
--1277
--9998
--6076
--5000
--4951
--9998
--9998
--1938
--9998
-8337
--9998
--5881
-7970
-4315
--9998
--4448
--2920
--8036
-3854
-201
--9998
--9998
--9998
-6391
--9998
--9998
-7480
-3651
--9998
--1730
--9998
-5395
--5733
--9998
--324
-8326
-5109
--9998
--9998
-3618
--9998
--9998
--9998
-9183
--9998
-9822
--9998
--8577
--9998
--5160
--9998
+-9408
+6317
+4653
+4844
+9744
+7663
+-117778276
+-117778276
+-9989
+-117778276
+-117778276
+8789
+-117778276
+-5005
+-3882
+4601
+-117778276
+9793
+-117778276
+-7217
+-244392270
+2042
+-7119
+2893
+-244392270
+8744
+-397116222
+-397116222
+7911
+-5785
+-397116222
+-5170
+-397116222
+-397116222
+-397116222
+-397116222
+7973
+-397116222
+-397116222
+-397116222
+5262
+-397116222
+-397116222
+-851
+-7236
+-397116222
+3540
+244
+-3989
+-1003
+-3940
+-6199
 -449
-8989
--9998
--4746
--9998
-3742
--9998
--9998
--9388
--9998
--2352
--3735
-722
--9998
-7070
-3714
--9998
--9998
--9998
--9998
-9480
--4119
--8492
-1517
-8986
--9998
--9998
-6079
--9998
--151
-4495
--9998
--6146
--9998
--9998
--9998
-7329
-8041
--9956
-1008
--2692
--7745
--9998
-5351
--9795
--9998
-9719
--9998
-7219
-9454
--9998
--2997
--9998
-8795
--9998
--9998
--9998
-4204
+6197
+150
+-2433
+-397116222
+-117778276
+-397116222
+7770
+527
+7958
+-933
+8263
+-5379
+-397116222
+87239916
+-397116222
+-397116222
+-397116222
+6092
+-397116222
+-397116222
+5750
+-8731
+-397116222
+678
+3121
+-397116222
+-930
+-78
+-397116222
+8968
+-397116222
+-214
+-397116222
+-397116222
+-397116222
+-397116222
+3889
+-397116222
+-397116222
+-397116222
+-3244
+-1964
+-397116222
+-3477
+-1234
+-397116222
+2503
+-397116222
+-7663
+5700
+1466
+-790810506
+-790810506
+-790810506
+-4235
 -1148
--1009
--9998
--4261
--9952
--552
--9998
-4427
--267
--9998
--6492
--6664
--3711
--9998
--2938
-3742
-5379
--9507
-4983
--9998
--9998
--9998
--9998
-7808
--7244
--2580
-7837
-1006
--9998
--9998
--9998
-2710
--1242
-9899
--5225
-436
--9998
-3836
--2379
--9998
--8692
--756
--7908
--9998
-3648
--9998
-7994
-5770
--3931
--7748
--8671
--6244
-6469
--9998
--9998
--9998
--9998
--9266
--9998
--9998
--9998
-0
--9998
--9998
-7983
--9998
-2697
--2659
--9998
-4676
--1762
--9998
-3454
-403
--9998
--7232
--9998
--9998
-729
--9998
--1183
--4789
--9998
--1217
-9239
-8258
--8158
--9192
-9983
-5923
--9998
-1077
--1773
-8108
--9998
-6129
--9998
-2
--9998
--2423
--9998
--9998
--9998
--4149
--5844
--9998
--9998
-5747
--3601
--4417
-6464
--9998
--9998
--9998
--9998
-9297
--8548
--9998
--9998
--9998
-6616
-8704
--1492
-7237
--9998
--7205
--2659
--9998
--1396
--9228
--9998
--9998
--9998
--9998
--9998
-2747
--9998
--617
--8597
--8968
-7569
-192
--9998
-3633
--4783
--9998
-5402
--6007
--9998
--6300
--9998
--9998
--9998
--9998
-6631
-2715
-4333
-6413
--9998
--9998
--9998
--9998
--910
-1781
--9998
--9998
+-790810506
+-5473
+-790810506
+-790810506
+6438
+-790810506
+-790810506
+-790810506
+2721
+-9696
+-832282521
+-2132
+-832282521
+-832282521
+-832282521
+2969
+-832282521
+-8283
+-832282521
+-2600
+-9263
+-832282521
+-832282521
+2087
+-593
+-4884
+4603
+6628
+-832282521
+9207
+-832282521
+-3352
+-832282521
+7278
+-941
+-832282521
 -3654
--370
--9998
--9998
-7052
--9998
--9998
-1266
-181
--2212
-9110
-5986
--7948
--9998
--9998
--9998
--9998
-5809
--9998
--9998
-7891
--9998
-8711
-1330
--8762
--9998
--9998
--5870
--9998
--9998
--9998
-4819
--2093
--1057
-3921
--9998
--9998
-7454
-9350
-6947
--9998
--9998
--9998
--9998
--9998
--9998
--9998
--9998
--2460
--876
--9231
+-832282521
+-832282521
+-6038
+2537
+1063
+5187
+-7230
+-832282521
+-3391
+-832282521
+8186
+-832282521
+-832282521
+1515
+-832282521
+-832282521
+-832282521
+-1184
+-8019
+-832282521
+-832282521
+-832282521
+-832282521
+-832282521
+-5483
+4020
+-9666
+-5295
+-832282521
+-832282521
+-832282521
+1869
+-832282521
+-6752
+-832282521
+-832282521
+-832282521
+-242
+9102
+-9293
+-832282521
+4813
+-9729
+-2947
+-189
+-832282521
+-832282521
+-832282521
+8204
+-832282521
+-832282521
+-832282521
+3275
+4417
+-832282521
+-832282521
+-832282521
+-8962
+-832282521
+-832282521
+-832282521
+-451
+-832282521
+-5794
+-5985
+-832282521
+-7223
+-832282521
+42
+-832282521
+-7659
+-832282521
+-8173
+7940
+-832282521
+-832282521
+-832282521
+5113
+8488
+-1001
+-2225
+-3888
+-832282521
+-832282521
+-832282521
+1837
+-95
+-832282521
+-832282521
+6095
+3009
+-832282521
+-2694
+-832282521
+2482
+-4346
+5276
+-832282521
+-3303
+-5385
+2881
+-6414
+605
+-832282521
+7089
+-2156
+-832282521
+-1569
+-832282521
+-832282521
+-244392270
+-832282521
+9158
+6161
+-832282521
+-832282521
+-832282521
+-832282521
+943118149
+-832282521
+-832282521
+-1517
+9758
+-3990
+8448
+-832282521
+8536
+170
+-832282521
+-832282521
+-832282521
+-832282521
+-9498
+2034
+6000
+-9315
+3032
+9918
+-832282521
+-328
+5052
+1065
+6063
+-832282521
+-2062
+-832282521
+8035
+-397116222
+5938
+-832282521
+-832282521
+-8519
+1507
+-832282521
+-832282521
+-832282521
+-6001
+8993
+4543
+6710
+-832282521
+5786
+2631
+-4649
+1750
+-832282521
+128
+2386
+4706
+1185
+-4518
+3368
+-832282521
+-832282521
+-832282521
+-4209
+755
+9220
+1338
+-2445
+-289357883
+-2283
+-9520
+9613
+-5742
+-2364
+-832282521
+-9658
+-4345
+-832282521
+-832282521
+-2939
+-832282521
+-832282521
+-4615
+-832282521
+-832282521
+3876
+552
+-2730
+-832282521
+1174
+-5962
+-832282521
+3089
+8316
+-4907
+3000
+-5502
+9933
+-832282521
+-832282521
+-832282521
+961741965
+-832282521
+4033
+-832282521
+-1770
+-832282521
+-832282521
+-7765
+5960
+3996
+-832282521
+-832282521
+-9512
+-7668
+2943
+-832282521
+-832282521
+-7781
+3651
+-3950
+-90
+5503
+-5356
+-832282521
+-1911
+-3997
+-1461
+-832282521
+-832282521
+9739
+-832282521
+-832282521
+-832282521
+-6370
+9582
+1879
+6431
+9272
+-832282521
+-8091
+-832282521
+-832282521
+6592
+-832282521
+2110
+7088
+-832282521
+-7753
+-832282521
+-8202
+-2976
+8914
+-5711
+-832282521
+-9826
+1641
+-832282521
+3076
+-832282521
+-1396
+7566
+-832282521
+5358
+-832282521
+6465
+-832282521
+-832282521
+-366948030
+-832282521
+2992
+-832282521
+-832282521
+-793
+-2406
+-9344
+-832282521
+-6170
+6901
+-832282521
+-832282521
+-6105
+726
+7963
+4892
+-832282521
+9854
+6437
+-5629
+9066
+-832282521
+-832282521
+-832282521
+-832282521
+4176
+-8637
+-832282521
+-832282521
+493
+2252
+-832282521
+-832282521
+-832282521
+4483
+-2528
+-8169
+-832282521
+-3361
+-981
+-832282521
+2073
+-832282521
+5102
+-832282521
+-6148
+-832282521
+-832282521
+-896
+-832282521
+-832282521
+7235
+8971
+-3431
+-832282521
+9038
+-832282521
+-9133
+-832282521
+-832282521
+7404
+-832282521
+-9060
+-832282521
+-175
+-1627
+-832282521
+5697
+-1731
+-2379
+3209
+643
+1606
+-930499158
+-930499158
+-930499158
+3125
+-930499158
+-3234
+-930499158
+-930499158
+-3252
+-930499158
+-930499158
+-930499158
+-930499158
+-930499158
+9490
+-930499158
+-930499158
+6820
+-930499158
+-930499158
+-930499158
+-2480
+9345
+-930499158
+-930499158
+346
+7106
+7652
+6472
+-930499158
+-8142
+-930499158
+-1588
+-930499158
+8740
+2277
+-930499158
+-930499158
+-4948
+3143
+-930499158
+2685
+-9058
+-930499158
+2295
+3106
+-930499158
+2353
+-930499158
+-5577
+-930499158
+-602
+-930499158
+-930499158
+-930499158
+-930499158
+-4297
+-9104
+9653
+-5283
+-930499158
+-930499158
+-7
+-930499158
+-1001
+-2754
+7198
+-930499158
+-930499158
+9122
+-930499158
+-6629
+-930499158
+-930499158
+-930499158
+-930499158
+-930499158
+-7671
+9483
+-930499158
+-2047
+-930499158
+-930499158
+5033
+-930499158
+-9726
+-930499158
+-930499158
+-5217
+-930499158
+-930499158
+-930499158
+-1612
+-930499158
+-8513
+-930499158
+-3970
+-930499158
+-3111
+1094
+-930499158
+-6980
+-930499158
+-930499158
+-8839
+-930499158
+-930499158
+-930499158
+7815
+-6658
+112
+-930499158
+9919
+-8813
+-930499158
+-9663
+-930499158
+-930499158
+434901951
+-930499158
+-930499158
+-2722
+-6257
+-930499158
+-930499158
+-930499158
+-930499158
+-930499158
+-930499158
+-4219
+-930499158
+-930499158
+6250
+-930499158
+-2193
+2028
+-930499158
+-7358
+-2782
+-6245
+1444
+-930499158
+-930499158
+-930499158
+-930499158
+432935356
+4466
+-9437
+-5668
+-930499158
+3472
+-930499158
+-930499158
+-9665
+-930499158
+-3140
+-930499158
+-930499158
+-930499158
+1091
+-930499158
+-2956
+2315
+-930499158
+4103
+-930499158
+-8872
+93
+-184
+-148049736
+-2328
+-3904
+-930499158
+-930499158
+3793
+-4143
+-930499158
+4418
+-9771
+-930499158
+-930499158
+-930499158
+-930499158
+6214
+7805
+-930499158
+3981
+-930499158
+-930499158
+-4057
+-930499158
+5852
+-964
+-930499158
+-4218
+-930499158
+2911
+2558
+3039
+9676
+5290
+-930499158
+-930499158
+-1058
+-9392
+8842
+-930499158
+2700
+-930499158
+-930499158
+6376
+-930499158
+-9870
+-802
+-930499158
+-930499158
+6629
+6237
+-930499158
+-9757
+-790810506
+1718
+-930499158
+-930499158
+139
+-8562
+7892
+-59969697
+-930499158
+-7542
+-930499158
+-930499158
+-930499158
+-930499158
+4716
+9683
+-930499158
+1670
+-4609
+8174
+-930499158
+3041
+-930499158
+-930499158
+-2141
+5298
+9466
+-930499158
+3601
+-930499158
+7003
+-930499158
+-930499158
+-930499158
+-1868
+3124
+-930499158
+7953
+-930499158
+-930499158
+-930499158
+-930499158
+-930499158
+-8216
+1798
+-5544
+-930499158
+-4822
+-930499158
+-930499158
+-930499158
+-8296
+1180
+-930499158
+-930499158
+-930499158
+889161511
+-1654
+-4763
+-930499158
+8317
+-8001
+-930499158
+2669
+3957
+-1598
+-930499158
+-7549
+-930499158
+-3093
+-9299
+-930499158
+-930499158
+-282939937
+-187
+-930499158
+-3525
+971
+-9585
+-5903
+-930499158
+-930499158
+8977
+-832282521
+-930499158
+-748953869
+-7534
+-930499158
+-7430
+-930499158
+-930499158
+-930499158
+-675861290
+-2653
+-6570
+-930499158
+-930499158
+-5792
+-5028
+241
+3206
+-957
+-3126
+-5129
+-930499158
+-8924
+8937
+-930499158
+-930499158
+9923
+-9005
+-930499158
+2449
+9372
+-7350
+1739
+-2261
+-930499158
+-930499158
+-922
+9689
+-912
+-930499158
+-930499158
+-930499158
+8528
+-9085
+-930499158
+-8049
+-930499158
+-930499158
+1678
+8461
+1090
+-407
+-4296
+-930499158
+-3032
+-930499158
+-5636
+-7998
+-930499158
+-930499158
+-930499158
+-930499158
+8661
+-930499158
+-9891
+-930499158
+-9591
+-3098
+8205
+-8505
+-930499158
+-930499158
+-930499158
+-3083
+-930499158
+-6393
+-930499158
+-930499158
+-930499158
+-8801
+2809
+6850
+-930499158
+1928
+-930499158
+-930499158
+-930499158
+-930499158
+-1533
+-930499158
+-930499158
+-930499158
+-930499158
+-930499158
+-4493
+9361
+-6917
+-203
+-930499158
+-7009
+-930499158
+7016
+-5422
+-930499158
+8158
+9869
+3159
+-930499158
+6545
+-930499158
+1468
+-930499158
+8465
+2772
+-2871
+-554832958
+-930499158
+-930499158
+9785
+-930499158
+7108
+-930499158
+-930499158
+5867
+-930499158
+-930499158
+4986
+-6313
+-930499158
+7276
+5198
+-930499158
+-930499158
+-930499158
+3123
+7064
+-7096
+913
+-2276
+-930499158
+3289
+8505
+1558
+-8172
+-954771074
+-8618
+-954771074
+-954771074
+-7110
+2647
+7841
+-954771074
+-9865
+-954771074
+-1342
+-954771074
+9791
+-430330563
+-954771074
+-9399
+-954771074
+-954771074
+-4823
+1383
+-954771074
+-954771074
+-954771074
+6637
+-954771074
+-954771074
+7650
+3828
+-954771074
+-954771074
+-954771074
+8405
+-2540
+-2170
+-954771074
+-954771074
+-4821
+-2838
+-954771074
+8624
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+612
+-954771074
+-93
+7000
+-954771074
+-1902
+-9910
+-1675
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-6315
+5901
+6769
+-7533
+-9479
+-954771074
+3135
+-954771074
+7399
+1832
+-954771074
+-954771074
+6062
+1581
+-954771074
+-954771074
+-7066
+-954771074
+-954771074
+9280
+-4013
+9404
+-954771074
+-7191
+-8692
+-954771074
+8301
+-954771074
+-954771074
+-954771074
+-954771074
+9025
+-954771074
+297
+-954771074
+208
+-7375
+-954771074
+3501
+-1676
+-6101
+-8996
+-1787
+-954771074
+-954771074
+-954771074
+-2202
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+4759
+2444
+-954771074
+-814
+9814
+-954771074
+-954771074
+7206
+-954771074
+470
+-954771074
+-954771074
+-954771074
+-1475
+-2544
+9198
+-3853
+-954771074
+-1824
+403
+3978
+-954771074
+-954771074
+-5508
+375
+-954771074
+-6381
+-7527
+-954771074
+3336
+-1353
+2294
+-954771074
+-1155
+-954771074
+-954771074
+5010
+-954771074
+-954771074
+-954771074
+8647
+-1263
+-5747
+-4983
+-954771074
+-954771074
+-954771074
+-954771074
+2737
+-954771074
+-4093
+-2498
+1363
+-5666
+-954771074
+-2243
+6561
+-6279
+92
+-954771074
+8712
+-3645
+2361
+-954771074
+-7781
+-2738
+-954771074
+-954771074
+1658
+9883
+-954771074
+-1788
+-4812
+1790
+-954771074
+9612
+-954771074
+-4896
+-954771074
+-111
+-954771074
+-954771074
+3455
+-954771074
+-954771074
+-954771074
+8243
+9752
+4140
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+5756
+-954771074
+-954771074
+-954771074
+-9613
+823
+-954771074
+-3728
+-954771074
+-954771074
+-1375
+-7280
+-954771074
+-954771074
+-954771074
+-954771074
+-9862
+2369
+330
+5189
+128
+7770
+-954771074
+-6967
+2676
+2525
+-462
+-954771074
+-954771074
+-954771074
+-7549
+-954771074
+-3602
+-954771074
+-954771074
+-439
+6429
+9058
+-954771074
+-954771074
+-954771074
+-954771074
+-1706
+-954771074
+8752
+-954771074
+-954771074
+-954771074
+-4215
+-954771074
+-954771074
+-954771074
+-6823
+-954771074
+-5571
+-9821
+3089
+-4829
+928
+6729
+-329
+-1842
+3611
+-458
+24
+-6370
+-4130
+-954771074
+1367
+-4033
+-5297
+7226
+-954771074
+708
+6853
+-954771074
+-954771074
+1883
+-4432
+1614
+-954771074
+-954771074
+-954771074
+-954771074
+2994
+-954771074
+-954771074
+-1307
+-581
+-954771074
+351
+-954771074
+-954771074
+2854
+-8433
+-954771074
+-2247
+-954771074
+-954771074
+2614
+6782
+-954771074
+-954771074
+-954771074
+-5203
+-5781
+-954771074
+-954771074
+-468813183
+555
+-954771074
+-3559
+-954771074
+-954771074
+4770
+-954771074
+7808
+-1713
+-1064
+6365
+9616
+-169
+-954771074
+-954771074
+-954771074
+-954771074
+2396
+-4523
+-6911
+-2257
+-5041
+-954771074
+-2730
+-954771074
+-5968
+-954771074
+-954771074
+-954771074
+-954771074
+5926
+-954771074
+-954771074
+7465
+1503
+-954771074
+-2953
+-4190
+-954771074
+-954771074
+-8114
+-954771074
+-954771074
+-6635
+606
+2866
+-6857
+-954771074
+-4331
+-3789
+-954771074
+8771
+3957
+26
+-954771074
+1022
+9841
+-954771074
+4365
+-954771074
+-8852
+-954771074
+-1676
+-954771074
+3397
+2662
+-954771074
+-954771074
+-171
+-954771074
+-954771074
+-954771074
+-1460
+1042
+-2163
+7167
+3842
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-1663
+-3887
+-954771074
+-954771074
+2268
+-7531
+-954771074
+-1240
+-954771074
+-954771074
+-954771074
+4455
+-5677
+-954771074
+-3795
+-7897
+-954771074
+-954771074
+-9888
+-1340
+-954771074
+-954771074
+5552
+-9745
+-2493
+-888
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+266943199
+6747
+-954771074
+-954771074
+60
+7836
+-9552
+9294
+-954771074
+5164
+-5768
+-954771074
+-954771074
+-954771074
+-7659
+1523
+-954771074
+-954771074
+-4053
+-6182
+5990
+-954771074
+-954771074
+5834
+-954771074
+-954771074
+5561
+-476
+-954771074
+-954771074
+3462
+-6971
+-954771074
+6598
+-954771074
+-954771074
+-2119
+-954771074
+-954771074
+3651
+-954771074
+-2192
+8128
+-954771074
+-4950
+-1690
+-422
+5312
+-954771074
+-954771074
+-954771074
+9790
+-954771074
+-2015
+7552
+-954771074
+-954771074
+9440
+-954771074
+-3440
+-954771074
+-954771074
+152885161
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-2488
+-954771074
+-954771074
+5094
+-954771074
+-954771074
+-7952
+-954771074
+-954771074
+7546
+-8101
+3947
+-954771074
+-954771074
+-954771074
+3956
+-954771074
+-954771074
+-1901
+8899
+-1037
+-954771074
+-3344
+-954771074
+-8201
+-954771074
+-3376
+-954771074
+-4867
+-9403
+9690
+-954771074
+-954771074
+-2
+-954771074
+-1095
+-4091
+-954771074
+-2275
+-954771074
+8557
+4609
+-4509
+-954771074
+-954771074
+-954771074
+-6340
+-954771074
+8580
+-386656537
+-954771074
+2957
+171
+-954771074
+8989
+-954771074
+-3088
+-1472
+5336
+5687
+-954771074
+-954771074
+-954771074
+-7160
+-954771074
+9832
+3070
+-954771074
+-954771074
+-954771074
+-954771074
+3740
+-954771074
+-954771074
+-954771074
+-954771074
+1408
+-954771074
+-954771074
+4385
+4916
+8189
+-954771074
+7874
+4758
+9625
+-954771074
+3587
+-954771074
+-954771074
+-954771074
+-1242
+5391
+-954771074
+-3420
+-954771074
+-9337
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-9063
+2677
+7984
+848
+-3166
+2456
+-954771074
+-954771074
+-1048
+-954771074
+1629
+-954771074
+-954771074
+-6614
+-6184
+-954771074
+-954771074
+-7735
+-4899
+-954771074
+-954771074
+4878
+6554
+8644
+2336
+-2528
+3092
+2419
+-954771074
+-954771074
+-3047
+-1493
+3259
+-954771074
+-954771074
+-954771074
+-1503
+-954771074
+2559
+-954771074
+1580
+-954771074
+-954771074
+-649
+-5981
+-954771074
+-4353
+-954771074
+-954771074
+-6665
+-2906
+4145
+-954771074
+-954771074
+5689
+-954771074
+-2616
+-954771074
+-954771074
+-954771074
+554
+6738
+9289
+-954771074
+-954771074
+-2249
+-4899
+-8591
+-954771074
+-954771074
+-3726
+-954771074
+-954771074
+-954771074
+-954771074
+-5196
+-954771074
+1835
+-954771074
+-8030
+-954771074
+-9592
+-954771074
+-954771074
+-954771074
+-366620806
+-954771074
+-3129
+-954771074
+-2430
+-954771074
+6264
+456
+9538
+-954771074
+5531
+-954771074
+-9930
+-954771074
+9415
+5201
+-954771074
+-2699
+9535
+-954771074
+8805
+-954771074
+9139
+-954771074
+-954771074
+-954771074
+-954771074
+6967
+8748
+-50
+-954771074
+-4103
+-9703
+-7081
+-674
+5459
+-954771074
+-954771074
+-521
+2612
+-954771074
+-954771074
+-521933572
+8333
+-954771074
+7354
+-954771074
+3723
+-954771074
+-954771074
+-4519
+-954771074
+-2972
+-954771074
+9661
+-954771074
+-954771074
+-954771074
+-954771074
+-8971
+-954771074
+-2201
+7666
+-1051
+9215
+-954771074
+5647
+-954771074
+-954771074
+6342
+-954771074
+-2208
+-954771074
+-954771074
+2707
+-954771074
+398
+-954771074
+8886
+-954771074
+-9560
+-954771074
+-4339
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-9595
+-5759
+-954771074
+-954771074
+-525
+-954771074
+-800
+8806
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-8463
+-954771074
+-954771074
+8330
+-954771074
+-5467
+-954771074
+1565
+2817
+797868014
+1989
+7791
+-954771074
+-954771074
+-954771074
+-2743
+-954771074
+-954771074
+5387
+2522
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+2705
+-954771074
+6502
+1579
+-8574
+-954771074
+-954771074
+-954771074
+626
+-954771074
+861
+-954771074
+2505
+-9690
+-954771074
+-6807
+-954771074
+-954771074
+3284
+8802
+-954771074
+-954771074
+572624152
+8749
+-4267
+-954771074
+-954771074
+-6787
+-954771074
+-954771074
+-6764
+8224
+-954771074
+-5331
+8294
+-954771074
+-954771074
+-954771074
+3272
+-954771074
+-5372
+9486
+-3850
+-954771074
+-2546
+-954771074
+-954771074
+9426
+-954771074
+-5796
+-954771074
+8740
+-954771074
+-954771074
+-954771074
+298
+-954771074
+-954771074
+-954771074
+-954771074
+9178
+2365
+3762
+1173
+-954771074
+-954771074
+-1370
+7714
+-552
+-954771074
+9041
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-501
+-954771074
+-954771074
+-1899
+-954771074
+-954771074
+717
+-954771074
+-8718
+-954771074
+-5269
+-954771074
+-4677
+-954771074
+-954771074
+-954771074
+6556
+-954771074
+-954771074
+-954771074
+-7575
+9464
+-7584
+691
+-954771074
+-7915
+-912
+-9088
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-2289
+4972
+-954771074
+3283
+-954771074
+-4531
+-1333
+-954771074
+-5396
+-954771074
+7798
+-9989
+-954771074
+-954771074
+-954771074
+2884
+-664450937
+7319
+-1784
+-954771074
+-954771074
+-8606
+1133
+6126
+-954771074
+-5506
+-954771074
+-954771074
+-954771074
+-1605
+4780
+-954771074
+-954771074
+-954771074
+-9266
+-954771074
+-6854
+874
+-9749
+-954771074
+-1049
+8382
+-5821
+-954771074
+7763
+-954771074
+1885
+-954771074
+-8170
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+508
+4487
+-8545
+-7448
+-6990
+4589
+-5093
+1086
+-954771074
+-954771074
+-4992
+-1452
+-8095
+-954771074
+-308
+5119
+-4144
+3968
+6416
+-954771074
+-36
+-7459
+-954771074
+6576
+-7545
+-954771074
+-8761
+-954771074
+8520
+1708
+-954771074
+8203
+-4947
+-954771074
+-954771074
+2503
+-954771074
+-9805
+5819
+-954771074
+-4313
+-954771074
+-954771074
+1548
+-1262
+9789
+-3039
+-954771074
+9937
+-954771074
+-954771074
+4152
+-5698
+-8630
+-954771074
+3274
+2306
+-954771074
+-954771074
+4394
+-954771074
+-954771074
+-954771074
+2349
+2759
+-954771074
+-2781
+-9
+-4879
+-954771074
+-4020
+-6126
+4428
+-954771074
+-8767
+-2821
+-954771074
+-954771074
+-6529
+-954771074
+-954771074
+-8972
+6080
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+-954771074
+1822
+4335
+57724974
+1
+-954771074
+3984
+1078
+5738
+-296
+-8109
+4901
+1300
+1999
+-5562
+-954771074
+-954771074
+6934
+-1171
+88
+905
+8244
+2432
+-954771074
+-5671
+-954771074
+-954771074
+-8890
+58
+-954771074
+-954771074
+-954771074
+-954771074
+9472
+-954771074
+-954771074
+-507
+8863
+-2710
+-5977
+-7937
+-954771074
+-9902
+-954771074
+-954771074
+-980735346
+-9037
+-980735346
+-980735346
+-980735346
+1464
+6257
+-5761
+-567
+-980735346
+-980735346
+4330
+-980735346
+480
+-2247
+-5176
+-3345
+-1826
+6935
+-980735346
+630
+3232
+-3296
+-980735346
+2264
+-980735346
+2469
+-980735346
+5574
+-7765
+-2547
+8974
+-672
+-980735346
+-1110
+5562
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-309518208
+-6079
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-3739
+6527
+3550
+-980735346
+-8844
+-2532
+-9958
+-980735346
+-980735346
+-8932
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+7629
+7023
+9815
+-980735346
+-9521
+-980735346
+-980735346
+1773
+-3648
+-980735346
+-980735346
+-3890
+-980735346
+4842
+813
+-247746786
+-980735346
+-980735346
+-8278
+-980735346
+9317
+4021
+-980735346
+-980735346
+9111
+-9977
+-980735346
+889
+-980735346
+-980735346
+-980735346
+9963
+-980735346
+9340
+-980735346
+-980735346
+-2086
+-980735346
+6326
+-980735346
+-980735346
+-1355
+6953
+-9631
+-146737761
+-980735346
+-1237
+-980735346
+9252
+-980735346
+4284
+-980735346
+-980735346
+3790
+-980735346
+-1249
+-980735346
+-980735346
+-980735346
+166103521
+-1122
+-980735346
+-8669
+-980735346
+-980735346
+8224
+2880
+-5212
+-980735346
+6370
+-980735346
+1756
+-7688
+-980735346
+-4451
+6419
+5348
+4332
+-980735346
+643
+4140
+-980735346
+-4088
+-9050
+4125
+-980735346
+3923
+-5132
+5142
+-980735346
+-5007
+-528
+6401
+-980735346
+-980735346
+-2298
+-980735346
+-395601761
+-980735346
+-7771
+-980735346
+3188
+-980735346
+-980735346
+9197
+8095
+2372
+8978
+-980735346
+-5416
+-980735346
+-2245
+-980735346
+-980735346
+-8589
+-980735346
+-980735346
+7018
+-980735346
+1165
+5041
+-8735
+-980735346
+-4084
+-980735346
+-9794
+-980735346
+-980735346
+5914
+-980735346
+-980735346
+8762
+-980735346
+-8497
+-6467
+-980735346
+-980735346
+-5052
+-980735346
+1555
+-2714
+-5754
+-980735346
+-3919
+-980735346
+-980735346
+-9816
+-980735346
+-980735346
+-980735346
+8713
+-980735346
+-6202
+-980735346
+-980735346
+-980735346
+-6412
+-2301
+7977
+-980735346
+-980735346
+-980735346
+7857
+-980735346
+-980735346
+2671
+-7581
+5943
+-980735346
+-9663
+-980735346
+5037
+-2851
+-980735346
+-1142
+-5795
+-9544
+-980735346
+4879
+-3817
+9603
+-980735346
+-5765
+1235
+-980735346
+8623
+-980735346
+-3500
+-980735346
+1191
+-980735346
+-4708
+9344
+-8784
+5883
+-980735346
+-980735346
+3422
+-2431
+-980735346
+4306
+-980735346
+-980735346
+-980735346
+-4969
+-980735346
+-3940
+-980735346
+-980735346
+-980735346
+-980735346
+-1828
+-454
+-980735346
+-980735346
+-4140
+-4168
+-980735346
+-980735346
+6157
+7558
+-751
+-6575
+-980735346
+-2737
+-980735346
+-980735346
+6865
+-980735346
+9459
+-7514
+-980735346
+-777404397
+-980735346
+-980735346
+-2610
+-980735346
+-8640
+2135
+-1003
+-95
+-980735346
+-980735346
+-6727
+-980735346
+157
+3088
+-980735346
+-980735346
+-2757
+-980735346
+-980735346
+4021
+-7479
+-980735346
+-279
+-7198
+-980735346
+-980735346
+-2958
+1428
+-1516
+-980735346
+-980735346
+-980735346
+-980735346
+-2312
+-980735346
+8713
+-3569
+7505
+-980735346
+5637
+-980735346
+6160
+-980735346
+-980735346
+-980735346
+-7943
+-980735346
+-980735346
+-980735346
+-526
+7706
+-980735346
+-792
+6873
+-4835
+3052
+-980735346
+-980735346
+-980735346
+-980735346
+-1532
+9906
+4604
+-980735346
+-980735346
+1494
+-980735346
+1327
+2641
+-980735346
+-980735346
+-980735346
+-2106
+-2456
+-980735346
+-980735346
+-980735346
+9790
+-868
+-980735346
+-980735346
+-980735346
+-1360
+-6897
+-980735346
+6650
+-980735346
+8390
+-980735346
+-980735346
+-4637
+8646
+-980735346
+-7066
+-9930
+-980735346
+-980735346
+-8405
+-980735346
+3423
+-3200
+-1104
+-2084
+-1104
+7469
+-1517
+6827
+767
+4248
+-980735346
+5434
+6960
+776388263
+-980735346
+5177
+-980735346
+1971
+-3553
+-980735346
+-980735346
+8185
+-980735346
+-980735346
+-4452
+-980735346
+-980735346
+7923
+-1630
+3235
+9568
+-8275
+-980735346
+-980735346
+8706
+-980735346
+-980735346
+-980735346
+-4512
+-980735346
+-980735346
+-980735346
+3087
+-980735346
+4436
+6921
+-5854
+3414
+-980735346
+-980735346
+-980735346
+6961
+-980735346
+695
+6673
+-980735346
+998
+-980735346
+3750
+-980735346
+-980735346
+1692
+-8510
+-9947
+-980735346
+-980735346
+1530
+1
+8554
+1037
+-980735346
+-2001
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+6949
+-5392
+-980735346
+-2012
+-7607
+-980735346
+-980735346
+9575
+-980735346
+3008
+-980735346
+9731
+-980735346
+-6890
+426
+-7703
+894
+-1408
+-8679
+-9362
+6762
+-980735346
+661
+-980735346
+-980735346
+-980735346
+-6127
+657330717
+-980735346
+-980735346
+-980735346
+-2784
+-980735346
+-4202
+1815
+-9023
+-980735346
+-980735346
+-980735346
+-5240
+7299
+-2382
+-980735346
+-980735346
+-980735346
+5308
+6610
+-980735346
+1294
+5766
+-6497
+5081
+-154
+-980735346
+-980735346
+-7870
+805
+-980735346
+-980735346
+7284
+-980735346
+-7337
+-219
+-980735346
+6795
+-980735346
+-980735346
+-980735346
+-641
+6591
+-9955
+-2520
+2196
+-3767
+8288
+-9968
+-980735346
+6673
+-8390
+7820
+-9740
+8961
+-980735346
+-1619
+-980735346
+-980735346
+-980735346
+4296
+6558
+-980735346
+-980735346
+-7654
+-980735346
+5800
+-980735346
+5086
+7109
+-980735346
+1059
+-980735346
+-6645
+-9174
+-980735346
+5812
+3317
+2957
+4706
+-980735346
+-980735346
+4200
+-980735346
+-980735346
+6839
+-980735346
+-980735346
+-5443
+3022
+-980735346
+-980735346
+-980735346
+-980735346
+1525
+-9450
+-980735346
+-980735346
+-980735346
+-980735346
+9264
+7664
+-980735346
+7909
+1633
+-980735346
+9694
+-980735346
+3078
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+6718
+-980735346
+-980735346
+7367
+-980735346
+1069
+-8895
+4809
+-980735346
+-3532
+-980735346
+-980735346
+-4627
+-980735346
+-7029
+-5197
+-980735346
+-980735346
+-980735346
+-980735346
+3201
+-70
+-980735346
+-11645594
+-980735346
+-2349
+-3511
+-2801
+-980735346
+5424
+-980735346
+9209
+3996
+-980735346
+8851
+-980735346
+2491
+-980735346
+-980735346
+479
+-3212
+2522
+-406222466
+-6720
+6987
+-8462
+9518
+-980735346
+-980735346
+5516
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-8448
+6310
+-980735346
+-6467
+6129
+-2557
+8211
+-8329
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-4008
+609
+7504
+-980735346
+-980735346
+-980735346
+-9517
+-980735346
+6955
+-9650
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+5420
+-980735346
+-980735346
+-980735346
+7620
+-980735346
+7506
+4781
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-523220275
+5309
+6889
+7265
+-980735346
+2606
+-980735346
+-3251
+-4448
+-980735346
+-3153
+8516
+5204
+-980735346
+2095
+6149
+8292
+8787
+-980735346
+-3018
+-980735346
+-980735346
+7768
+-980735346
+-4013
+-7803
+-980735346
+-4140
+-980735346
+-980735346
+-2956
+8174
+3117
+-2258
+-2655
+496
+-980735346
+-608979567
+2995
+5631
+6356
+-7125
+-6673
+-980735346
+-2071
+-980735346
+-9834
+7186
+-980735346
+-980735346
+-3958
+-980735346
+-1669
+-980735346
+-1085
+-4353
+-980735346
+-980735346
+-165
+-980735346
+-3793
+9022
+-8411
+-1511
+217
+-980735346
+-8940
+5195
+-980735346
+-6468
+-980735346
+-980735346
+7807
+-7597
+-980735346
+-1012
+-980735346
+-8763
+-980735346
+-980735346
+-133
+-980735346
+-980735346
+-980735346
+3229
+-980735346
+592
+482268091
+-980735346
+-980735346
+5217
+-980735346
+-3764
+-980735346
+-980735346
+-980735346
+-980735346
+-4150
+-9270
+903
+-980735346
+-980735346
+-6308
+-980735346
+-980735346
+-882
+5731
+-4211
+-840
+659
+-980735346
+-980735346
+-8635
+-980735346
+-2758
+-980735346
+-363
+-980735346
+-9607
+8222
+-5032
+-980735346
+3321
+-1259
+-980735346
+-980735346
+-9434
+3951
+-980735346
+3383
+8737
+-980735346
+-980735346
+6511
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+7309
+4865
+-980735346
+1602
+-1359
+8799
+-2572
+-980735346
+-980735346
+5232
+-980735346
+-980735346
+-980735346
+-980735346
+-4914
+-980735346
+311
+-8452
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-4861
+6088
+-980735346
+-980735346
+-980735346
+6828
+-980735346
+-980735346
+-980735346
+-988
+9273
+7552
+-980735346
+-980735346
+-980735346
+-980735346
+-5391
+-7411
+-8049
+-400
+-7540
+-980735346
+-980735346
+-9405
+-980735346
+-5312
+-980735346
+-980735346
+-980735346
+5828
+3043
+1335
+-980735346
+9866
+4033
+-980735346
+3723
+-2529
+-6120
+-980735346
+-980735346
+-980735346
+3995
+-202
+-6503
+-3756
+-980735346
+9290
+5114
+-980735346
+4255
+-980735346
+-9336
+8357
+-980735346
+6227
+-980735346
+3387
+-3355
+-980735346
+-980735346
+4482
+-8920
+-980735346
+9550
+-520
+9012
+744
+-7977
+3720
+-5
+-980735346
+-980735346
+-2036
+-7597
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+9864
+-980735346
+-980735346
+-980735346
+-8655
+5822
+-980735346
+-980735346
+-9160
+-1106
+-980735346
+-4261
+-980735346
+3433
+-8135
+7906
+-5416
+-980735346
+-6003
+-980735346
+2068
+8902
+9250
+-980735346
+7855
+794
+-5102
+-980735346
+-980735346
+-980735346
+-243
+-980735346
+-980735346
+-980735346
+2443
+-3677
+-980735346
+-980735346
+-5235
+-2043
+7223
+-1575
+-7854
+-980735346
+-2269
+8477
+-980735346
+-980735346
+-6394
+-6089
+-6043
+1466
+4255
+2553
+-980735346
+-9855
+6686
+-7212
+-980735346
+9998
+-980735346
+-143
+-980735346
+-2628
+-980735346
+5358
+7662
+9175
+-980735346
+-980735346
+-980735346
+-3896
+-7584
+-980735346
+-980735346
+-980735346
+-980735346
+-6691
+-980735346
+-1781
+-980735346
+-3184
+-980735346
+-9956
+6485
+887
+-8339
+1691
+-980735346
+-980735346
+-980735346
+-980735346
+6803
+-2538
+-980735346
+-3490
+-980735346
+-980735346
+1284
+-8614
+-980735346
+2121
+-3343
+-980735346
+-980735346
+-2141
+5479
+-980735346
+4387
+9723
+-980735346
+7628
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+3168
+274
+-980735346
+7341
+5982
+-980735346
+-980735346
+344750624
+-980735346
+9641
+-3954
+-980735346
+6371
+-980735346
+-980735346
+7569
+-5581
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+5426
+8359
+6884
+-980735346
+-980735346
+-4401
+-980735346
+-980735346
+7661
+2238
+-980735346
+-980735346
+-930499158
+-9476
+-980735346
+-4876
+-980735346
+-980735346
+-980735346
+156
+-980735346
+-980735346
+-413
+-980735346
+-8287
+-8824
+-980735346
+-980735346
+-980735346
+1881
+-980735346
+-980735346
+-980735346
+-980735346
+5740
+-980735346
+850
+-980735346
+-980735346
+-980735346
+6003
+669139939
+-980735346
+9356
+-980735346
+-980735346
+-5156
+-9222
+-8895
+-980735346
+-980735346
+-980735346
+-980735346
+6552
+-980735346
+-980735346
+-3582
+-980735346
+-6089
+7525
+-980735346
+-980735346
+-738
+556
+-980735346
+5782
+-411
+-980735346
+-980735346
+-980735346
+-6412
+-980735346
+-9850
+-2347
+-980735346
+-980735346
+1758
+838
+-9433
+4462
+-980735346
+-980735346
+-980735346
+-8336
+507
+-7247
+-980735346
+-6259
+-980735346
+8422
+-7564
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+-7097
+5624
+-980735346
+-980735346
+-684366108
+-7029
+-980735346
+-980735346
+-980735346
+-980735346
+9935
+-980735346
+-980735346
+-980735346
+545370092
+-217738010
+4530
+-980735346
+-1705
+-980735346
+-980735346
+-980735346
+-980735346
+6245
+-5243
+1654
+-4429
+-980735346
+2367
+4482
+-2698
+-980735346
+-980735346
+-4896
+-817703013
+7557
+7161
+-980735346
+-5343
+4542
+-980735346
+-4347
+-980735346
+-980735346
+4850
+3591
+4697
+-980735346
+-917
+4600
+2511
+-980735346
+-980735346
+9249
+-980735346
+-980735346
+-980735346
+-870294992
+-6663
+-980735346
+-980735346
+-980735346
+-8203
+-980735346
+-9882
+-980735346
+-54
+-980735346
+-980735346
+-4658
+-8560
+-980735346
+9219
+-980735346
+-980735346
+-3332
+-980735346
+-980735346
+-3327
+-5616
+-6639
+-980735346
+997
+-895
+-980735346
+-980735346
+-1778
+-980735346
+-980735346
+3464
+-980735346
+-980735346
+-980735346
+-980735346
+-980735346
+8067
+-980735346
+903
+-712327033
+2390
+6207
+-980735346
+-931
+-980735346
+3163
+1470
+-4268
+5482
+5613
+-7103
+-4295
+-980735346
+-980735346
+8316
+7787
+7677
+-980735346
+-980735346
 ```
 
 
