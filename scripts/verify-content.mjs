@@ -22,6 +22,7 @@ const filters = args.filter((a) => !a.startsWith('--')).map((f) => f.replace(/^\
 const CXX = process.env.CXX || 'g++';
 const FLAGS = ['-std=c++20', '-Wall', '-Wextra', '-O1', '-pthread'];
 const RUSTC = process.env.RUSTC || 'rustc';
+const MAX_OUTPUT_BYTES = 30000;
 // Keep in sync with RUST_FLAGS in src/lib/runner.js.
 const RUST_FLAGS = ['--edition', '2024', '-C', 'opt-level=1', '-C', 'overflow-checks=on'];
 const work = join(tmpdir(), 'skill-issue-verify');
@@ -116,6 +117,12 @@ for (const lesson of course.lessons) {
       if (!c.ok) return problems.push(`${where}: solution does not compile\n${indent(c.stderr)}`);
       if (c.stderr.trim()) warnings.push(`${where}: solution has warnings\n${indent(c.stderr)}`);
       ex.tests.forEach((t, ti) => {
+        // Compiler Explorer cuts program output at 32 KiB (Wandbox at 128 KiB); a longer expected output can never pass on the site.
+        const outBytes = Buffer.byteLength(normalizeOutput(t.expected) + '\n');
+        if (outBytes > MAX_OUTPUT_BYTES)
+          problems.push(
+            `${where} test #${ti + 1}: expected output is ${outBytes} bytes; the site's compile service truncates output at 32 KiB, so keep it under ${MAX_OUTPUT_BYTES}`,
+          );
         const r = run(c.bin, t.stdin);
         const got = normalizeOutput(r.stdout);
         const want = normalizeOutput(t.expected);

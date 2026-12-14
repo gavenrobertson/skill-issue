@@ -153,6 +153,8 @@ Rust is a first-class language. Everywhere a `cpp` fence works, a `rust` fence w
 
 Rust code is compiled with rustc 1.97 using `--edition 2024 -C opt-level=1 -C overflow-checks=on`, the same flags in the browser (Compiler Explorer) and in `npm run verify`. Only the standard library is available: no crates.
 
+Output size: Compiler Explorer truncates a program's output at 32 KiB, so a test whose expected output is longer can never pass on the site. `npm run verify` fails any test that expects more than **30,000 bytes** of output. Large stress tests should have a big input and a compact output (a count, a checksum the problem defines, or answers to a sample of queries).
+
 Threads (C++ and Rust): Compiler Explorer's sandbox limits how many threads may be alive at once, and the limit varies. Keep every test at **8 or fewer threads running at the same time**, or thread creation can fail on the site even though it passes locally. A program must read all input from stdin. `HashMap`/`HashSet` iteration order is randomized on every run, so never print it; sort first or use `BTreeMap`.
 
 To show C++ and Rust side by side, wrap the two in a `:::compare` container. Everything before the first ` ```rust ` fence is the left (C++) column; everything from it on is the right (Rust) column. Runnable fences inside are verified like any other example. Columns stack on narrow screens.

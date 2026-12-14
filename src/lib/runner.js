@@ -139,6 +139,12 @@ export async function runCode(source, stdin, settings, signal, lang = 'cpp') {
   }
 }
 
+/** Hex SHA-256 of a string (UTF-8), for tests that ship only a hash of their expected output. */
+export async function sha256Hex(text) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, '0')).join('');
+}
+
 /**
  * Run every test for an exercise. Calls onProgress(partialResults) as tests finish.
  * Returns { compileError?, error?, checkFailures, tests: [{pass, stdout, stderr, expected, stdin, exitCode}] , passed }
@@ -151,14 +157,15 @@ export async function checkExercise(exercise, source, settings, onProgress, sign
     const r = await runCode(source, t.stdin, settings, signal, exercise.lang || 'cpp');
     if (r.error || r.aborted || !r.compiled) return r;
     const got = normalizeOutput(r.stdout);
-    const want = normalizeOutput(t.expected);
+    // Large hidden tests carry only expectedHash (see vite-plugin-course.js).
+    const matches = t.expectedHash ? (await sha256Hex(got)) === t.expectedHash : got === normalizeOutput(t.expected);
     results[i] = {
       ...r,
       stdin: t.stdin,
-      expected: t.expected,
+      expected: t.expectedHash ? (matches ? r.stdout : '') : t.expected,
       hidden: t.hidden,
-      pass: got === want && !r.timedOut && (r.exitCode === 0 || r.exitCode == null),
-      outputMatches: got === want,
+      pass: matches && !r.timedOut && (r.exitCode === 0 || r.exitCode == null),
+      outputMatches: matches,
     };
     onProgress?.({ checkFailures, tests: [...results] });
     return r;
@@ -175,7 +182,7 @@ export async function checkExercise(exercise, source, settings, onProgress, sign
     while (next < exercise.tests.length) {
       const i = next++;
       const r = await runOne(i);
-      if (r.error) results[i] = { error: r.error, pass: false, stdin: exercise.tests[i].stdin, expected: exercise.tests[i].expected, hidden: exercise.tests[i].hidden };
+      if (r.error) results[i] = { error: r.error, pass: false, stdin: exercise.tests[i].stdin, expected: exercise.tests[i].expected ?? '', hidden: exercise.tests[i].hidden };
     }
   };
   await Promise.all([worker(), worker()]);

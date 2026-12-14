@@ -4,10 +4,16 @@
 //   virtual:course-search  full-text search index, loaded when search is first used
 import fs from 'node:fs';
 import path from 'node:path';
-import { buildCourse, parseLesson, stripOrder } from './src/lib/parse.js';
+import { createHash } from 'node:crypto';
+import { buildCourse, parseLesson, stripOrder, normalizeOutput } from './src/lib/parse.js';
 
 const INDEX = 'virtual:course';
 const isLarge = (t) => t.stdin.length + t.expected.length > 2000;
+// Large hidden tests ship a SHA-256 of their normalized expected output instead of the text: the browser
+// hashes the program's output the same way (src/lib/runner.js). Learners never see a hidden test's
+// expected text before it passes, and after it passes it equals their output.
+const compact = (t) =>
+  isLarge(t) && t.hidden ? { stdin: t.stdin, hidden: true, expectedHash: createHash('sha256').update(normalizeOutput(t.expected), 'utf8').digest('hex') } : t;
 const SEARCH = 'virtual:course-search';
 
 function readContent(root) {
@@ -104,7 +110,7 @@ export default function coursePlugin() {
         const { lesson } = parseLesson(src, moduleSlug, path.basename(file));
         // Large test inputs (algorithm max-size tests) live in their own chunk, fetched on first Check.
         if (isTests) {
-          const all = Object.fromEntries(lesson.exercises.filter((e) => e.tests.some(isLarge)).map((e) => [e.id, e.tests]));
+          const all = Object.fromEntries(lesson.exercises.filter((e) => e.tests.some(isLarge)).map((e) => [e.id, e.tests.map(compact)]));
           return `export default ${JSON.stringify(all)};`;
         }
         delete lesson.searchText;

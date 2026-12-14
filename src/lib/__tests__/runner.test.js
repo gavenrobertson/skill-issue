@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { runCode, checkExercise } from '../runner.js';
+import { createHash } from 'node:crypto';
+import { runCode, checkExercise, sha256Hex } from '../runner.js';
 
 const settings = { backend: 'godbolt', compiler: 'g142', std: 'c++20', sanitizers: false };
 const text = (s) => s.split('\n').map((t) => ({ text: t }));
@@ -72,5 +73,35 @@ describe('checkExercise', () => {
     expect(r.tests.every((t) => t.pass)).toBe(true);
     expect(r.passed).toBe(false);
     expect(r.checkFailures).toEqual(['Need main']);
+  });
+});
+
+describe('hashed hidden tests', () => {
+  const hash = (s) => createHash('sha256').update(s, 'utf8').digest('hex');
+
+  it('hashes like the build does', async () => {
+    expect(await sha256Hex('42\nnaïve')).toBe(hash('42\nnaïve'));
+  });
+
+  it('passes when the output hash matches, and then shows the output as the expected text', async () => {
+    vi.stubGlobal('fetch', fakeGodbolt());
+    const ex = {
+      checks: [],
+      tests: [
+        { stdin: '1', expected: '2' },
+        { stdin: '21', hidden: true, expectedHash: hash('42') },
+      ],
+    };
+    const r = await checkExercise(ex, 'int main(){}', settings);
+    expect(r.passed).toBe(true);
+    expect(r.tests[1]).toMatchObject({ pass: true, expected: '42' });
+  });
+
+  it('fails when the output hash differs, without revealing anything', async () => {
+    vi.stubGlobal('fetch', fakeGodbolt());
+    const ex = { checks: [], tests: [{ stdin: '21', hidden: true, expectedHash: hash('43') }] };
+    const r = await checkExercise(ex, 'int main(){}', settings);
+    expect(r.passed).toBe(false);
+    expect(r.tests[0]).toMatchObject({ pass: false, expected: '' });
   });
 });

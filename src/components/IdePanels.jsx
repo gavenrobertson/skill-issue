@@ -273,6 +273,12 @@ export function TestsPanel({ ex, result, onJump, onDebug, next }) {
                       </p>
                     );
                   })()}
+                {!t.pass && t.truncated && (
+                  <p className="exit-hint">
+                    <Bug size={15} aria-hidden="true" /> Your program printed more than the compile service keeps (32 KB), so its output was cut off. No test expects that much:
+                    look for a loop that prints too often, or debug output left in.
+                  </p>
+                )}
                 {!t.pass && (t.exitCode ?? 0) !== 0 && explainExit(t.exitCode, t.stderr) && (
                   <p className="exit-hint">
                     <Bug size={15} aria-hidden="true" /> <InlineCode text={explainExit(t.exitCode, t.stderr)} />
