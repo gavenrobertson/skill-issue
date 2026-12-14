@@ -60,6 +60,7 @@ export default function coursePlugin() {
           tagline: t.tagline || '',
           description: t.description,
           level: t.level || '',
+          language: t.language || 'cpp',
           index: t.index,
           prerequisites: t.prerequisites || [],
           modules: t.modules.map((m) => m.slug),
