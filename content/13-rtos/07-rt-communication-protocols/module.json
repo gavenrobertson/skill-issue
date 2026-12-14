@@ -1,0 +1,4 @@
+{
+  "title": "Communication Protocols",
+  "description": "The wire protocols of embedded systems, built and decoded in software: UART framing, SPI modes and I2C transactions, CAN frames, arbitration and bit stuffing, table-driven CRC-8, CRC-16 and CRC-32 with their standard check values, checksums versus CRCs, COBS and SLIP framing, endian-safe serialization, a resynchronizing frame parser with timeouts, and Modbus RTU."
+}

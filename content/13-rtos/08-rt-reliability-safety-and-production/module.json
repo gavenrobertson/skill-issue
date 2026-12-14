@@ -1,0 +1,4 @@
+{
+  "title": "Reliability, Safety and Production",
+  "description": "What it takes to ship firmware: table-driven and hierarchical state machines, fixed-point PID control with anti-windup, fault handling and safe states, bootloaders with A/B slots, image headers and rollback, binary logging and tracing, coding standards (MISRA C++, AUTOSAR C++14, JSF AV C++), functional safety (IEC 61508, ISO 26262, DO-178C), testing on the host and in the loop, and how to choose an RTOS. Ends with the track capstone."
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Real-Time Fundamentals",
+  "description": "What real-time really means: hard, firm and soft deadlines, latency, jitter and worst-case execution time, periodic, sporadic and aperiodic tasks, superloops and cyclic executives with major and minor frames, why an RTOS uses preemptive priority scheduling, the tick and tickless idle, task states, context switches on Cortex-M with SysTick and PendSV, and the ready lists and priority bitmaps that make scheduling O(1)."
+}

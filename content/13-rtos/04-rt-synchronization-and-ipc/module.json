@@ -1,0 +1,4 @@
+{
+  "title": "Synchronization and IPC",
+  "description": "Coordinating tasks under real-time constraints: critical sections by masking interrupts, locking the scheduler or using mutexes, binary and counting semaphores, mutex ownership and recursion, priority inversion and the Mars Pathfinder incident, priority inheritance and priority ceiling protocols, deadlock and lock ordering, message queues and mailboxes with copy and pointer semantics, event groups and task notifications, and how all of it maps onto FreeRTOS and Zephyr."
+}

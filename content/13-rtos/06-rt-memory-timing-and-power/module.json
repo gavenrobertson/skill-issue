@@ -1,0 +1,4 @@
+{
+  "title": "Memory, Timing and Power",
+  "description": "Static versus dynamic allocation in an RTOS and the FreeRTOS heap schemes, fixed-block memory pools with O(1) allocation, stack sizing and overflow detection with painted stacks, software timers with sorted lists and hashed timing wheels, wraparound-safe tick arithmetic, measuring time with cycle counters and logic analyzers, watchdogs with task check-ins, and low-power modes with tickless idle."
+}

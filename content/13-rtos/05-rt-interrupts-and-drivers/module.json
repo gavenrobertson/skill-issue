@@ -1,0 +1,4 @@
+{
+  "title": "Interrupts and Drivers",
+  "description": "How interrupts really work on a Cortex-M: the NVIC, priorities, nesting, preemption and tail-chaining, ISR rules and FromISR APIs, deferring work to tasks, sharing data between ISRs and tasks with critical sections, atomics and a lock-free SPSC ring buffer, debouncing inputs, DMA and double buffering, polling vs interrupt vs DMA, and writing and host-testing a UART driver against simulated registers."
+}

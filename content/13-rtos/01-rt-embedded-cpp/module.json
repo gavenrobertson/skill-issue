@@ -1,0 +1,4 @@
+{
+  "title": "Embedded C++",
+  "description": "What changes when C++ runs on a microcontroller: flash and RAM, startup code, the vector table and linker sections, freestanding C++ and which features to keep or avoid, volatile, fixed-width integers and promotion pitfalls, bit manipulation and memory-mapped registers, type-safe register abstractions, fixed-point arithmetic, and static allocation with placement new."
+}

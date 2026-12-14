@@ -1,0 +1,4 @@
+{
+  "title": "Scheduling Theory",
+  "description": "Proving deadlines are met before the system runs: rate-monotonic scheduling and the Liu and Layland bound, the hyperbolic bound, exact response-time analysis, Audsley's optimal priority assignment, deadline-monotonic scheduling, EDF and the processor demand test, blocking terms, release jitter and offsets, and a discrete-event scheduler simulator that draws the schedule and reports deadline misses."
+}

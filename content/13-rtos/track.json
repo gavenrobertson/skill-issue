@@ -1,0 +1,7 @@
+{
+  "title": "Embedded & RTOS",
+  "tagline": "Hard deadlines, no excuses",
+  "description": "C++ for microcontrollers and real-time systems: freestanding C++, registers and fixed-point math, real-time scheduling theory, RTOS kernels, synchronization and IPC. There is no hardware in the sandbox, so you build the machinery yourself (register models, schedulers, kernels and protocol simulators) and drive it with simulated time and scripted events on stdin, while every lesson shows the real code for FreeRTOS, Zephyr, CMSIS and ARM Cortex-M next to it.",
+  "level": "Intermediate → Advanced",
+  "prerequisites": ["foundations"]
+}
