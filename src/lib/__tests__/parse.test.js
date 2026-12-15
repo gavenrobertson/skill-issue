@@ -167,3 +167,11 @@ describe('output comparison and static checks', () => {
     expect(headingId('The `switch` statement')).toBe('the-switch-statement');
   });
 });
+
+import { parseQuiz as parseQuizWrapped } from '../parse.js';
+it('quiz options may wrap onto indented continuation lines', () => {
+  const md = 'Q?\n\n- [ ] first option that is long\n  and wraps\n- [x] second\n- [ ] third\n\nBecause.';
+  const q = parseQuizWrapped({ md, title: '' }, 'l', 0, []);
+  expect(q.options.map((o) => o.text)).toEqual(['first option that is long and wraps', 'second', 'third']);
+  expect(q.explanation).toBe('Because.');
+});

@@ -199,14 +199,22 @@ export function parseQuiz(seg, lessonId, index, errors) {
   const explanation = [];
   let inFence = false;
   let phase = 'q';
+  let lastWasOption = false;
   for (const line of lines) {
     if (/^```/.test(line)) inFence = !inFence;
     const opt = !inFence && line.match(/^- \[( |x|X)\]\s+(.*)$/);
     if (opt && phase !== 'e') {
       phase = 'o';
       options.push({ text: opt[2], correct: opt[1].toLowerCase() === 'x' });
+      lastWasOption = true;
       continue;
     }
+    // An indented line right after an option continues that option's text (a wrapped Markdown list item).
+    if (lastWasOption && /^\s+\S/.test(line)) {
+      options[options.length - 1].text += ' ' + line.trim();
+      continue;
+    }
+    lastWasOption = false;
     if (phase === 'q') question.push(line);
     else if (line.trim() || explanation.length) {
       phase = 'e';
