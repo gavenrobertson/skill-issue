@@ -1,0 +1,925 @@
+---
+title: C++ for Embedded
+summary: Day 6. Which C++ features embedded teams use and avoid and why (exceptions, RTTI, the heap, virtual functions, templates and code bloat), constexpr and consteval lookup tables, RAII for critical sections and locks, std::array, std::span and std::optional, CRTP versus virtual, placement new, and static_assert.
+---
+
+Embedded interviews for C++ roles always include some version of "which parts of C++ do you use on a
+microcontroller, and why?" A weak answer is a list of banned features. A strong answer explains the
+**cost model** of each feature (flash, RAM, timing determinism) and shows the C++ features that make
+firmware *safer* at zero cost: `constexpr` tables, RAII guards, `std::array`, `std::span`, strong types
+and `static_assert`. That's today.
+
+## The usual rules, and the reasons behind them
+
+| Feature | Typical policy | Why |
+| --- | --- | --- |
+| Exceptions | off (`-fno-exceptions`) | unwind tables and the runtime cost flash (often 10s of KB); throw paths have unbounded, hard-to-analyze timing; safety standards (MISRA C++, AUTOSAR) restrict them |
+| RTTI | off (`-fno-rtti`) | `type_info` objects and names in flash for every polymorphic class; `dynamic_cast` and `typeid` are rarely needed |
+| Heap (`new`, `malloc`, containers that allocate) | none, or only during initialization | fragmentation over months of uptime, non-deterministic timing, out-of-memory with no good recovery |
+| `<iostream>` | avoided | pulls in locales and static constructors: tens of KB |
+| Virtual functions | used where they buy flexibility | cost is small and predictable: one vptr per object, one vtable per class in flash, an indirect call that can't be inlined |
+| Templates | used, watched for bloat | zero run-time cost, but every distinct instantiation is a separate copy of the code |
+| `std::function` | avoided in hot or allocation-free code | may allocate for large captures; a function pointer, a template parameter or a non-owning `function_ref` doesn't |
+
+What you **keep** is most of the language: classes, RAII, references, namespaces, `constexpr`, templates,
+lambdas, `enum class`, `std::array`, `std::span`, `std::optional`, `std::variant`, `<algorithm>` (which
+doesn't allocate), `<cstdint>`, `<bit>`, `<type_traits>`.
+
+> **Note:** With `-fno-exceptions`, a failed `new` can't throw `std::bad_alloc`; in practice the program
+> ends up in `std::terminate`/`abort`, or (with `new (std::nothrow)`) gets `nullptr`. Many projects simply
+> provide an `operator new` that halts with a diagnostic, to catch any accidental use.
+
+:::quiz
+Why do many embedded projects compile with `-fno-exceptions`? (Pick all that apply.)
+
+- [x] Unwind tables and exception-handling runtime code take significant flash
+- [x] The time taken by a throw and unwind is hard to bound, which hurts real-time analysis
+- [x] Safety coding standards restrict or forbid them
+- [ ] Exceptions cannot be used on ARM processors
+- [ ] Exceptions make every function call slower even when nothing is thrown
+
+GCC uses "zero-cost" table-based exceptions: the non-throwing path is not slowed down, but the tables cost
+flash and the throwing path is slow and hard to analyze. Exceptions do work on ARM.
+:::
+
+:::quiz
+An interviewer asks: "What does a virtual function cost on a Cortex-M?" Which answer is accurate?
+
+- [ ] Each call allocates memory on the heap
+- [ ] Each object stores a copy of the vtable
+- [x] Each object stores one vptr (4 bytes on a 32-bit MCU), each class has one vtable in flash, and each call is an indirect call through it that usually can't be inlined
+- [ ] Virtual functions require RTTI to be enabled
+
+The cost is small and fixed. `-fno-rtti` doesn't disable virtual functions, only `dynamic_cast` and
+`typeid`. The real argument against virtual in hot paths is the lost inlining, not the indirection itself.
+:::
+
+:::quiz
+On a 64-bit host, what is `sizeof(Sensor)`?
+
+```cpp
+struct Sensor {
+    virtual int read();
+    std::int32_t last;
+};
+```
+
+- [ ] 4
+- [ ] 8
+- [x] 16
+- [ ] 12
+
+The object holds a vptr (8 bytes on a 64-bit host, at offset 0) and the 4-byte `last`, rounded up to the
+struct's alignment of 8. On a 32-bit MCU it would be 8.
+:::
+
+:::quiz
+What is the preferred memory policy in most safety-critical or long-running firmware?
+
+- [ ] Use `new` freely, since modern allocators don't fragment
+- [x] Allocate everything statically, or only during initialization, and never free
+- [ ] Use `malloc` instead of `new`, because it is faster
+- [ ] Use `std::vector` with `reserve` everywhere
+
+Static allocation makes worst-case memory use visible at link time and removes fragmentation and
+allocation timing from the picture. Pools of fixed-size blocks are the usual exception when dynamic
+lifetimes are unavoidable.
+:::
+
+## constexpr and consteval: tables in flash, computed by the compiler
+
+A `constexpr` function can run at compile time, so lookup tables (CRC tables, sine tables, baud-rate
+divisors, gamma curves) can be **generated by the compiler** from the formula, instead of pasted from a
+script, and a `constexpr` global lands in `.rodata`, which is flash. `consteval` (C++20) *forces*
+compile-time evaluation: calling it with a run-time value is an error. `constinit` (C++20) guarantees a
+global is constant-initialized, which rules out the static initialization order fiasco for it.
+
+```cpp run
+#include <array>
+#include <cstdint>
+#include <cstdio>
+
+constexpr std::array<std::uint8_t, 256> make_crc8_table(std::uint8_t poly) {
+    std::array<std::uint8_t, 256> t{};
+    for (int i = 0; i < 256; ++i) {
+        std::uint8_t c = static_cast<std::uint8_t>(i);
+        for (int b = 0; b < 8; ++b) c = static_cast<std::uint8_t>((c & 0x80) ? (c << 1) ^ poly : c << 1);
+        t[i] = c;
+    }
+    return t;
+}
+
+constexpr auto kCrc8 = make_crc8_table(0x07);       // computed at compile time, stored in .rodata
+static_assert(kCrc8[1] == 0x07 && kCrc8[255] == 0xF3, "CRC table self-check");
+
+constexpr std::uint8_t crc8(const std::uint8_t* p, std::size_t n) {
+    std::uint8_t c = 0;
+    while (n--) c = kCrc8[c ^ *p++];
+    return c;
+}
+
+consteval std::uint32_t baud_div(std::uint32_t clock, std::uint32_t baud) {
+    return (clock + baud / 2) / baud;               // must be evaluable at compile time
+}
+
+int main() {
+    const std::uint8_t msg[] = {'1', '2', '3', '4', '5', '6', '7', '8', '9'};
+    std::printf("crc8 = 0x%02X\n", crc8(msg, sizeof msg));
+    constexpr auto brr = baud_div(16'000'000, 115'200);
+    std::printf("BRR = %u\n", static_cast<unsigned>(brr));
+}
+```
+
+```output
+crc8 = 0xF4
+BRR = 139
+```
+
+:::quiz
+What is the difference between `constexpr` and `consteval` functions?
+
+- [ ] There is none; `consteval` is an alias
+- [x] A `constexpr` function may run at compile time or at run time; a `consteval` function must produce a compile-time constant at every call
+- [ ] `consteval` functions run at startup, before `main`
+- [ ] `constexpr` functions are always evaluated at compile time
+
+Use `consteval` for things like computing a baud divisor or a register value from constants, where a
+run-time call would be a mistake (it would pull division code into the hot path). A non-constant argument
+becomes a compile error instead of silent run-time work.
+:::
+
+## RAII: critical sections, locks, chip selects
+
+RAII ties a resource to an object's lifetime: the constructor acquires, the destructor releases, and the
+release happens on **every** path out of the scope, including early returns. In firmware, the classic
+resources are "interrupts disabled", "mutex held", "chip select asserted", and "peripheral clock on".
+
+The critical-section guard is an interview favorite, and the detail they look for is that it **restores
+the previous state** instead of unconditionally re-enabling interrupts, so it nests correctly:
+
+```cpp
+class CriticalSection {
+public:
+    CriticalSection() : saved_(__get_PRIMASK()) { __disable_irq(); }
+    ~CriticalSection() { __set_PRIMASK(saved_); }   // not __enable_irq(): we may be nested
+    CriticalSection(const CriticalSection&) = delete;
+    CriticalSection& operator=(const CriticalSection&) = delete;
+private:
+    std::uint32_t saved_;
+};
+
+void push(Fifo& f, std::uint8_t b) {
+    CriticalSection cs;          // interrupts off until the end of the scope, whatever path we take
+    if (f.full()) return;        // early return: still restored
+    f.put(b);
+}
+```
+
+The same pattern gives `std::lock_guard`/`std::scoped_lock` over an RTOS mutex (wrap the RTOS calls in a
+class with `lock()`/`unlock()`), and a `ChipSelect` guard that drives the pin low in the constructor and
+high in the destructor.
+
+:::quiz
+A critical-section guard's destructor calls `__enable_irq()` unconditionally. What goes wrong?
+
+- [ ] Nothing, interrupts must be enabled after a critical section
+- [x] When guards nest (or the caller already had interrupts disabled), the inner guard re-enables interrupts too early, inside the outer critical section
+- [ ] It deadlocks
+- [ ] Interrupts that arrived during the critical section are lost
+
+The guard must restore the state it found: save PRIMASK in the constructor and write it back in the
+destructor. Pending interrupts are not lost either way; they run as soon as interrupts are enabled.
+:::
+
+:::quiz
+Why should an RAII guard class delete its copy constructor and copy assignment?
+
+- [ ] To make it faster
+- [x] A copy would run the release action a second time when it is destroyed
+- [ ] Because RAII classes cannot have destructors otherwise
+- [ ] So that it can be stored in `std::vector`
+
+If a `CriticalSection` were copied, both copies would restore PRIMASK (or both would unlock the mutex). The
+"rule of three/five" in practice: a class that owns a resource either deletes copying or defines it
+carefully.
+:::
+
+## The standard library that doesn't allocate
+
+- **`std::array<T, N>`**: a C array with value semantics, `size()`, iterators and no decay. Same layout and
+  cost as `T[N]`.
+- **`std::span<T>`** (C++20): a non-owning pointer plus length. The right parameter type for "a buffer of
+  bytes", replacing `(uint8_t* buf, size_t len)` pairs. `std::span<const std::uint8_t>` for read-only data.
+- **`std::string_view`**: a non-owning view of characters, for parsing commands without copying.
+- **`std::optional<T>`**: "a `T` or nothing", stored inline (no heap): `sizeof` is about `sizeof(T)` plus a
+  flag, padded. Good for "read sensor, may fail" without sentinel values.
+- **`std::variant<A, B, C>`**: a type-safe tagged union, stored inline.
+- C++23 adds **`std::expected<T, E>`**: a value or an error code, the natural replacement for exceptions in
+  firmware (many teams use a hand-rolled or library version today).
+
+```cpp run
+#include <array>
+#include <cstdint>
+#include <cstdio>
+#include <optional>
+#include <span>
+
+std::uint16_t checksum(std::span<const std::uint8_t> data) {   // works for arrays, std::array, vectors, sub-ranges
+    std::uint16_t sum = 0;
+    for (std::uint8_t b : data) sum = static_cast<std::uint16_t>(sum + b);
+    return sum;
+}
+
+std::optional<std::int16_t> read_temp(bool sensor_ok) {
+    if (!sensor_ok) return std::nullopt;
+    return 235;                                                // tenths of a degree
+}
+
+int main() {
+    std::array<std::uint8_t, 6> frame{0x10, 0x20, 0x30, 0x40, 0x50, 0x60};
+    std::printf("all: %u, middle four: %u\n", static_cast<unsigned>(checksum(frame)),
+                static_cast<unsigned>(checksum(std::span(frame).subspan(1, 4))));
+    for (bool ok : {true, false}) {
+        if (auto t = read_temp(ok)) std::printf("temp %d\n", *t);
+        else std::printf("sensor error\n");
+    }
+    std::printf("sizeof(std::optional<std::int16_t>) = %zu\n", sizeof(std::optional<std::int16_t>));
+}
+```
+
+```output
+all: 336, middle four: 224
+temp 235
+sensor error
+sizeof(std::optional<std::int16_t>) = 4
+```
+
+:::quiz
+Which statement about `std::span<const std::uint8_t>` is correct?
+
+- [ ] It copies the bytes into an internal buffer
+- [ ] It allocates on the heap when the size is not known at compile time
+- [x] It is a non-owning pointer-and-length view; the caller must keep the underlying buffer alive
+- [ ] It can only refer to a `std::vector`
+
+A span is two words (pointer and size) and never allocates. Like any view, it can dangle if it outlives the
+buffer, so it's ideal as a function parameter and risky as a stored member.
+:::
+
+:::quiz
+Does `std::optional<SensorReading>` use the heap?
+
+- [ ] Yes, it allocates the `SensorReading` when it holds a value
+- [x] No, the value is stored inside the optional object; it's slightly larger than `SensorReading` itself
+- [ ] Only when compiled with exceptions enabled
+- [ ] Only if `SensorReading` has a constructor
+
+`std::optional<T>` reserves space for a `T` plus an "engaged" flag in the object itself and constructs the
+`T` in that space with placement new. That makes it safe for allocation-free firmware.
+:::
+
+## CRTP versus virtual
+
+Two ways to write a driver interface that application code can use with real hardware or a test double:
+
+```cpp
+struct IUart {                                   // dynamic polymorphism
+    virtual void write(std::uint8_t b) = 0;
+    virtual ~IUart() = default;
+};
+
+template <typename Derived>
+struct UartBase {                                // static polymorphism (CRTP)
+    void write_str(const char* s) {
+        while (*s) static_cast<Derived*>(this)->write(static_cast<std::uint8_t>(*s++));
+    }
+};
+struct Stm32Uart : UartBase<Stm32Uart> {
+    void write(std::uint8_t b);                  // called directly, can be inlined
+};
+```
+
+| | virtual | CRTP / templates |
+| --- | --- | --- |
+| Call cost | indirect call, rarely inlined | direct call, inlinable |
+| Memory | vptr per object, vtable per class | none |
+| Code size | one copy of the generic code | one copy per derived type |
+| Choose implementation | at run time; heterogeneous arrays of `IUart*` work | at compile time only |
+| Testing | pass a mock through the interface | instantiate with a mock type |
+
+The interview answer: use virtual when you need run-time choice or a stable interface between modules (the
+cost is tiny); use templates/CRTP for hot paths and when the type is fixed per build. Either is a fine
+answer if you can explain the trade-off.
+
+:::quiz
+Which is a genuine **disadvantage** of CRTP compared with virtual functions?
+
+- [ ] Every call goes through a vtable
+- [ ] Objects need a vptr
+- [x] You cannot hold different derived types in one array of base pointers and choose at run time; each type gets its own copy of the template code
+- [ ] It requires RTTI
+
+CRTP resolves calls at compile time, so there is no common runtime base type (`UartBase<A>` and
+`UartBase<B>` are unrelated) and the shared code is instantiated per type. That's the price of no vtable
+and inlinable calls.
+:::
+
+## Placement new and static storage
+
+Placement new constructs an object **in memory you provide**, without allocating:
+`new (buffer) Motor(args)`. It is how you get constructors to run for objects whose storage is static but
+whose construction must wait (for example, until clocks are configured), and how pools and
+`std::optional` work. The rules:
+
+- The storage must be big enough and **suitably aligned**: `alignas(Motor) std::byte buf[sizeof(Motor)];`
+  (`std::aligned_storage` is deprecated in C++23).
+- You must call the destructor yourself (`m->~Motor();`), never `delete`.
+- Use the pointer returned by placement new (or `std::launder`) to access the object.
+
+```cpp run
+#include <cstddef>
+#include <cstdio>
+#include <new>
+
+struct Motor {
+    int id;
+    explicit Motor(int i) : id(i) { std::printf("Motor %d constructed\n", id); }
+    ~Motor() { std::printf("Motor %d destroyed\n", id); }
+};
+
+alignas(Motor) static std::byte motor_storage[sizeof(Motor)];   // static: in .bss, no heap
+
+int main() {
+    std::printf("clocks configured\n");
+    Motor* m = new (motor_storage) Motor(7);   // construct now, in the static buffer
+    std::printf("using motor %d\n", m->id);
+    m->~Motor();                                // explicit destructor call, no delete
+}
+```
+
+```output
+clocks configured
+Motor 7 constructed
+using motor 7
+Motor 7 destroyed
+```
+
+:::quiz
+After `Motor* m = new (buf) Motor(3);` with a static buffer `buf`, how should the object be cleaned up?
+
+- [ ] `delete m;`
+- [ ] `free(m);`
+- [x] `m->~Motor();`
+- [ ] Nothing; static storage cleans itself up
+
+Placement new didn't allocate, so there is nothing to `delete` (calling `delete` on static storage is
+undefined behavior). The object's lifetime still has to be ended by calling its destructor explicitly, if
+it has one that matters.
+:::
+
+## static_assert: let the compiler check your assumptions
+
+Anything you would otherwise write in a comment as "must be" can be a `static_assert`, checked at compile
+time at zero run-time cost:
+
+```cpp
+static_assert(sizeof(PacketHeader) == 8, "wire format changed");
+static_assert(offsetof(GPIO_TypeDef, BSRR) == 0x18);
+static_assert((kRingSize & (kRingSize - 1)) == 0, "ring buffer size must be a power of two");
+static_assert(std::is_trivially_copyable_v<Config>, "Config is memcpy'd to flash");
+static_assert(alignof(DmaDescriptor) >= 16);
+```
+
+:::quiz
+Which `static_assert`s compile on a typical 64-bit host (C++20)? (Pick all that apply.)
+
+- [x] `static_assert(sizeof(std::uint32_t) == 4);`
+- [x] `static_assert((64 & (64 - 1)) == 0, "power of two");`
+- [ ] `static_assert(sizeof(int*) == 4);`
+- [x] `static_assert(std::is_trivially_copyable_v<std::array<int, 4>>);`
+
+A pointer is 8 bytes on a 64-bit host, so the third assertion fails there; it would pass on a 32-bit MCU.
+That is exactly the kind of target assumption worth writing down as a `static_assert`.
+:::
+
+:::quiz
+A team instantiates `template <int Pin> void toggle() { ... }` for 12 different pins. Flash usage grows
+noticeably. What is the standard mitigation?
+
+- [ ] Make the function `virtual`
+- [ ] Mark it `inline`
+- [x] Move the pin-independent work into one non-template function and keep only a thin template wrapper that passes the pin as an argument (or just use a run-time parameter)
+- [ ] Use `consteval`
+
+Each distinct template argument is a separate function. When most of the body doesn't depend on the
+parameter, factoring it out into a shared non-template function (the "thin template" idiom) removes the
+duplication. If the body is a single register write, the instantiations are tiny and inlined anyway, so
+measure before optimizing.
+:::
+
+## Interview answers
+
+- **"What C++ features do you avoid in embedded and why?"** "Mostly the ones with hidden or unbounded
+  costs: exceptions for flash and timing, RTTI for flash, dynamic allocation after init because of
+  fragmentation and determinism, and iostreams for size. I keep classes, RAII, templates, `constexpr`,
+  `std::array`, `std::span` and `<algorithm>`, which cost nothing at run time."
+- **"Are virtual functions OK on a microcontroller?"** "Yes, the cost is one pointer per object, a vtable
+  in flash per class and an indirect call. I avoid them in the tightest loops because they block inlining,
+  and use templates there instead."
+- **"How would you protect data shared with an ISR in C++?"** "With an RAII guard that saves PRIMASK and
+  disables interrupts in the constructor and restores the saved value in the destructor, so it's
+  exception- and early-return-safe and nests correctly. Or `std::atomic` for single variables."
+- **"What's placement new for?"** "Constructing an object in storage I already have, like a static,
+  aligned buffer, so I get constructors without a heap. It's how pools and `std::optional` work. I have
+  to call the destructor myself."
+
+## Exercises
+
+:::exercise Compile-time CRC-8 table {easy}
+Generate the CRC-8 lookup table with a `constexpr` function (so it would live in flash), check it with a
+`static_assert`, and use it to compute checksums.
+
+**CRC-8 definition:** polynomial `0x07`, initial value `0`, no reflection, no final XOR. The table entry for
+byte `i` is computed by starting with `c = i` and repeating 8 times: if bit 7 of `c` is set,
+`c = (c << 1) ^ 0x07`, otherwise `c = c << 1`, keeping 8 bits. Then for each data byte,
+`crc = table[crc ^ byte]`.
+
+**Input:** lines of hex bytes (2 digits per byte, no spaces), or `-` for an empty message.
+
+**Output:** for each line, the CRC as `0x` and 2 uppercase hex digits.
+
+```cpp starter
+#include <cstdint>
+#include <cstdio>
+#include <iostream>
+#include <string>
+
+int main() {
+    std::string hex;
+    while (std::cin >> hex) {
+        std::uint8_t crc = 0;
+        // TODO: build a constexpr table and use it
+        std::printf("0x%02X\n", static_cast<unsigned>(crc));
+    }
+}
+```
+
+```cpp solution
+#include <array>
+#include <cstdint>
+#include <cstdio>
+#include <iostream>
+#include <string>
+
+constexpr std::array<std::uint8_t, 256> make_table() {
+    std::array<std::uint8_t, 256> t{};
+    for (int i = 0; i < 256; ++i) {
+        std::uint8_t c = static_cast<std::uint8_t>(i);
+        for (int b = 0; b < 8; ++b) c = static_cast<std::uint8_t>((c & 0x80) ? (c << 1) ^ 0x07 : c << 1);
+        t[i] = c;
+    }
+    return t;
+}
+
+constexpr auto kTable = make_table();
+static_assert(kTable[0] == 0x00 && kTable[1] == 0x07 && kTable[128] == 0x89, "CRC-8 table");
+
+int main() {
+    std::string hex;
+    while (std::cin >> hex) {
+        std::uint8_t crc = 0;
+        if (hex != "-")
+            for (std::size_t i = 0; i + 1 < hex.size(); i += 2)
+                crc = kTable[crc ^ static_cast<std::uint8_t>(std::stoul(hex.substr(i, 2), nullptr, 16))];
+        std::printf("0x%02X\n", static_cast<unsigned>(crc));
+    }
+}
+```
+
+```hint
+Write `constexpr std::array<std::uint8_t, 256> make_table()` that fills and returns a local
+`std::array`, then `constexpr auto kTable = make_table();`.
+```
+
+```stdin
+313233343536373839
+-
+00
+```
+
+```expected
+0xF4
+0x00
+0x00
+```
+
+```stdin
+01
+FF
+DEADBEEF
+0102030405
+```
+
+```expected hidden
+0x07
+0xF3
+0xCA
+0xBC
+```
+
+```checks
+must \bconstexpr\b :: Build the table with constexpr.
+must \bstatic_assert\b :: Check the table with static_assert.
+```
+:::
+
+:::exercise Static message pool {medium}
+Implement a fixed-capacity pool of `Message` objects in static storage, using placement new to construct
+and an explicit destructor call to destroy, with no heap.
+
+**`Message`** has an `id` and a text, and counts how many times its constructor and destructor run.
+
+**Input:** the first line is `capacity N` (1 to 16). Then commands:
+
+- `alloc ID TEXT`: construct a message in the **lowest-numbered free slot**; print `alloc ID -> slot K`, or
+  `alloc ID failed: pool full`. IDs are unique among live messages.
+- `free ID`: destroy that message; print `free ID -> slot K`, or `free ID failed: not allocated`.
+- `show`: print the live messages in slot order as `K:ID:TEXT`, separated by spaces, or `empty`.
+- `stats`: print `used U/N high H constructed C destroyed D`, where `H` is the largest `U` ever reached.
+
+```cpp starter
+#include <iostream>
+#include <string>
+
+int main() {
+    std::string w;
+    int capacity;
+    std::cin >> w >> capacity;
+    std::string cmd;
+    while (std::cin >> cmd) {
+        std::string rest;
+        std::getline(std::cin, rest);
+    }
+}
+```
+
+```cpp solution
+#include <cstddef>
+#include <iostream>
+#include <new>
+#include <string>
+#include <utility>
+
+int g_constructed = 0, g_destroyed = 0;
+
+struct Message {
+    int id;
+    std::string text;
+    Message(int i, std::string t) : id(i), text(std::move(t)) { ++g_constructed; }
+    ~Message() { ++g_destroyed; }
+};
+
+constexpr int kMax = 16;
+alignas(Message) static std::byte storage[kMax][sizeof(Message)];
+static Message* slots[kMax] = {};
+
+int main() {
+    std::string w;
+    int capacity;
+    std::cin >> w >> capacity;
+    int used = 0, high = 0;
+    std::string cmd;
+    while (std::cin >> cmd) {
+        if (cmd == "alloc") {
+            int id;
+            std::string text;
+            std::cin >> id >> text;
+            int k = 0;
+            while (k < capacity && slots[k]) ++k;
+            if (k == capacity) { std::cout << "alloc " << id << " failed: pool full\n"; continue; }
+            slots[k] = new (storage[k]) Message(id, text);   // construct in place, no heap for the Message
+            ++used;
+            if (used > high) high = used;
+            std::cout << "alloc " << id << " -> slot " << k << '\n';
+        } else if (cmd == "free") {
+            int id;
+            std::cin >> id;
+            int k = 0;
+            while (k < capacity && !(slots[k] && slots[k]->id == id)) ++k;
+            if (k == capacity) { std::cout << "free " << id << " failed: not allocated\n"; continue; }
+            slots[k]->~Message();                            // end its lifetime explicitly
+            slots[k] = nullptr;
+            --used;
+            std::cout << "free " << id << " -> slot " << k << '\n';
+        } else if (cmd == "show") {
+            bool any = false;
+            for (int k = 0; k < capacity; ++k)
+                if (slots[k]) {
+                    std::cout << (any ? " " : "") << k << ':' << slots[k]->id << ':' << slots[k]->text;
+                    any = true;
+                }
+            std::cout << (any ? "" : "empty") << '\n';
+        } else if (cmd == "stats") {
+            std::cout << "used " << used << '/' << capacity << " high " << high << " constructed " << g_constructed
+                      << " destroyed " << g_destroyed << '\n';
+        }
+    }
+}
+```
+
+```hint
+Declare the storage as `alignas(Message) static std::byte storage[16][sizeof(Message)];` and keep an array
+of `Message*` (null for a free slot). Allocation is `slots[k] = new (storage[k]) Message(id, text);`.
+```
+
+```hint
+Freeing is `slots[k]->~Message(); slots[k] = nullptr;`, never `delete`.
+```
+
+```stdin
+capacity 2
+alloc 1 hello
+alloc 2 world
+alloc 3 overflow
+show
+free 1
+alloc 3 again
+show
+stats
+```
+
+```expected
+alloc 1 -> slot 0
+alloc 2 -> slot 1
+alloc 3 failed: pool full
+0:1:hello 1:2:world
+free 1 -> slot 0
+alloc 3 -> slot 0
+0:3:again 1:2:world
+used 2/2 high 2 constructed 3 destroyed 1
+```
+
+```stdin
+capacity 3
+show
+free 9
+alloc 5 a
+alloc 6 b
+alloc 7 c
+free 6
+free 6
+free 5
+alloc 8 d
+show
+stats
+free 7
+free 8
+show
+stats
+```
+
+```expected hidden
+empty
+free 9 failed: not allocated
+alloc 5 -> slot 0
+alloc 6 -> slot 1
+alloc 7 -> slot 2
+free 6 -> slot 1
+free 6 failed: not allocated
+free 5 -> slot 0
+alloc 8 -> slot 0
+0:8:d 2:7:c
+used 2/3 high 3 constructed 4 destroyed 2
+free 7 -> slot 2
+free 8 -> slot 0
+empty
+used 0/3 high 3 constructed 4 destroyed 4
+```
+
+```checks
+must new\s*\( :: Construct the messages with placement new.
+must ->\s*~|\.\s*~ :: Destroy them with an explicit destructor call.
+mustnot \bdelete\b :: Placement-new objects are never deleted.
+```
+:::
+
+:::exercise Nested critical sections {hard}
+Simulate interrupt masking on a Cortex-M to show why a critical-section guard must **restore** the saved
+state. Implement the guard as an RAII class whose destructor does the restoring.
+
+**Model.** `PRIMASK` is `0` (interrupts enabled) or `1` (disabled), initially `0`. Interrupts raised while
+`PRIMASK` is `1` become **pending**: each name is pending at most once, and pending interrupts run in the
+order they were first raised as soon as `PRIMASK` becomes `0`.
+
+**Input:** one command per line:
+
+- `{` opens a scope; `}` closes the innermost scope, destroying the guards created in it, newest first.
+- `guard`: creates guard number `k` (numbered 1, 2, 3, ... in creation order) in the current scope. It
+  saves the current `PRIMASK` and sets `PRIMASK = 1`. Prints nothing.
+- When guard `k` is destroyed it prints `~guard k restores PRIMASK=V` and sets `PRIMASK = V`, the value it
+  saved.
+- `cpsie` (enable interrupts, `PRIMASK = 0`) and `cpsid` (disable, `PRIMASK = 1`): the raw instructions.
+  Print nothing.
+- `irq NAME`: if `PRIMASK` is `0`, print `run NAME`. Otherwise, if `NAME` is not pending, make it pending and
+  print `pend NAME`; if it already is, print `pend NAME (already pending)`.
+- Whenever `PRIMASK` changes from `1` to `0` (by `cpsie` or a guard), print `run NAME` for each pending
+  interrupt in order, and clear the pending list.
+- `end`: closes all open scopes (innermost first), then prints `PRIMASK=V pending=[A,B]` (the names in
+  pending order, comma-separated, `[]` if none). The input always ends with `end`.
+
+Guards live only in scopes: a `guard` at the outermost level (outside any `{`) belongs to an implicit
+top-level scope that `end` closes last.
+
+```cpp starter
+#include <iostream>
+#include <string>
+
+int main() {
+    std::string cmd;
+    while (std::cin >> cmd) {
+        if (cmd == "end") std::cout << "PRIMASK=0 pending=[]\n";
+    }
+}
+```
+
+```cpp solution
+#include <iostream>
+#include <memory>
+#include <string>
+#include <vector>
+
+struct Cpu {
+    int primask = 0;
+    std::vector<std::string> pending;
+
+    void set(int v) {
+        const int old = primask;
+        primask = v;
+        if (old == 1 && v == 0) {
+            for (const std::string& n : pending) std::cout << "run " << n << '\n';
+            pending.clear();
+        }
+    }
+    void irq(const std::string& n) {
+        if (primask == 0) { std::cout << "run " << n << '\n'; return; }
+        for (const std::string& p : pending)
+            if (p == n) { std::cout << "pend " << n << " (already pending)\n"; return; }
+        pending.push_back(n);
+        std::cout << "pend " << n << '\n';
+    }
+};
+
+class CriticalSection {
+public:
+    CriticalSection(Cpu& cpu, int number) : cpu_(cpu), number_(number), saved_(cpu.primask) { cpu_.set(1); }
+    ~CriticalSection() {
+        std::cout << "~guard " << number_ << " restores PRIMASK=" << saved_ << '\n';
+        cpu_.set(saved_);
+    }
+    CriticalSection(const CriticalSection&) = delete;
+    CriticalSection& operator=(const CriticalSection&) = delete;
+
+private:
+    Cpu& cpu_;
+    int number_;
+    int saved_;
+};
+
+using Scope = std::vector<std::unique_ptr<CriticalSection>>;
+
+void close(Scope& s) {
+    while (!s.empty()) s.pop_back();   // newest guard destroyed first
+}
+
+int main() {
+    Cpu cpu;
+    std::vector<Scope> scopes(1);       // the implicit top-level scope
+    int nextGuard = 1;
+    std::string cmd;
+    while (std::cin >> cmd) {
+        if (cmd == "{") scopes.emplace_back();
+        else if (cmd == "}") {
+            close(scopes.back());
+            scopes.pop_back();
+        } else if (cmd == "guard") scopes.back().push_back(std::make_unique<CriticalSection>(cpu, nextGuard++));
+        else if (cmd == "cpsie") cpu.set(0);
+        else if (cmd == "cpsid") cpu.set(1);
+        else if (cmd == "irq") {
+            std::string name;
+            std::cin >> name;
+            cpu.irq(name);
+        } else if (cmd == "end") {
+            while (!scopes.empty()) {
+                close(scopes.back());
+                scopes.pop_back();
+            }
+            std::cout << "PRIMASK=" << cpu.primask << " pending=[";
+            for (std::size_t i = 0; i < cpu.pending.size(); ++i) std::cout << (i ? "," : "") << cpu.pending[i];
+            std::cout << "]\n";
+        }
+    }
+}
+```
+
+```hint
+Make the guard a real class: the constructor saves `PRIMASK` and disables, the destructor prints and
+restores. Then each scope is a container of guards, and closing a scope is destroying its guards in
+reverse order, exactly what C++ does with locals.
+```
+
+```hint
+Put the "run pending interrupts" logic in one place, a `set_primask` function that notices the 1-to-0
+transition; both `cpsie` and the guard's destructor go through it.
+```
+
+```stdin
+irq timer
+{
+guard
+irq uart
+{
+guard
+irq dma
+irq uart
+}
+irq adc
+}
+end
+```
+
+```expected
+run timer
+pend uart
+pend dma
+pend uart (already pending)
+~guard 2 restores PRIMASK=1
+pend adc
+~guard 1 restores PRIMASK=0
+run uart
+run dma
+run adc
+PRIMASK=0 pending=[]
+```
+
+```stdin
+{
+guard
+{
+cpsid
+irq uart
+cpsie
+irq dma
+}
+irq spi
+}
+end
+```
+
+```expected
+pend uart
+run uart
+run dma
+run spi
+~guard 1 restores PRIMASK=0
+PRIMASK=0 pending=[]
+```
+
+```stdin
+cpsid
+irq a
+guard
+{
+guard
+irq b
+}
+irq c
+{
+guard
+{
+guard
+irq a
+}
+}
+end
+```
+
+```expected hidden
+pend a
+pend b
+~guard 2 restores PRIMASK=1
+pend c
+pend a (already pending)
+~guard 4 restores PRIMASK=1
+~guard 3 restores PRIMASK=1
+~guard 1 restores PRIMASK=1
+PRIMASK=1 pending=[a,b,c]
+```
+
+```checks
+must ~\s*\w+\s*\(\s*\) :: Restore PRIMASK in a guard class's destructor (RAII).
+```
+:::
+
+Go deeper: [Freestanding C++](#/learn/rt-embedded-cpp/freestanding-cpp),
+[Static allocation](#/learn/rt-embedded-cpp/static-allocation) and
+[Objects, polymorphism and initialization](#/learn/iv-cpp-language-questions/objects-polymorphism-and-initialization).

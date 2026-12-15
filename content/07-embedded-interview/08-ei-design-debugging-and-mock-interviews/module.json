@@ -1,0 +1,4 @@
+{
+  "title": "Design, Debugging and Mock Interviews",
+  "description": "Week 4, days 26-30: the rounds that are not pure coding. Debugging scenarios (random resets, release-only bugs, stack overflow, priority inversion, a stuck I2C bus, memory corruption) and the tools to chase them; how to run an embedded system design round, with worked designs for a sensor logger, a motor controller and fleet OTA updates; behavioral questions for a 3-4 year engineer; two full 60-minute mock interviews; and a 50-question final exam over the whole track."
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Bits, Integers and Types",
+  "description": "Days 1-4. The warm-up questions of every embedded interview, drilled until they are automatic: bit masks and register fields, popcount, power-of-two and rotate tricks, integer promotion and the usual arithmetic conversions, signed overflow and shift undefined behavior, endianness and byte swapping, and fixed-point Q formats with rounding and saturation. Dozens of quizzes plus coding problems in the style of real phone screens."
+}

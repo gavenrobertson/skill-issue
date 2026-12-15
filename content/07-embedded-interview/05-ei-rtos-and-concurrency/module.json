@@ -1,0 +1,4 @@
+{
+  "title": "RTOS and Concurrency",
+  "description": "Week 3, days 1-4: the RTOS and concurrency questions of an embedded C++ interview. Task states and preemptive priority scheduling, the tick and context switches, superloop versus RTOS, rate-monotonic analysis; semaphores versus mutexes, priority inversion and its fixes, deadlock, queues and ISR-safe APIs; std::atomic and memory ordering, interrupts versus atomics on a single core, lock-free SPSC queues. Lots of quizzes and timed coding problems."
+}

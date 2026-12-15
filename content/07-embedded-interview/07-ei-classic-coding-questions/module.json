@@ -1,0 +1,4 @@
+{
+  "title": "Classic Embedded Coding Questions",
+  "description": "Week 4, days 22-25: the whiteboard and live-coding problems embedded interviewers actually give. memcpy, memmove, strlen, strcmp, atoi and itoa with every edge case; bit puzzles from popcount to endian swaps; ring buffers, pools, static vectors and LRU caches with no heap; state machines, AT-command and NMEA parsers, debouncers and run-length encoding. Each problem comes with how to talk through it out loud and a bank of quizzes on the pitfalls, then a rapid-fire round and timed challenges."
+}

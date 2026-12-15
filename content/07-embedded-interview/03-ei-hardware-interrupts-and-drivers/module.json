@@ -1,0 +1,4 @@
+{
+  "title": "Hardware, Interrupts and Drivers",
+  "description": "Week 2, first half: memory-mapped registers and the read-modify-write, set/reset and write-1-to-clear patterns, GPIO modes, interrupts and ISR rules, sharing data with ISRs, timers, PWM, ADC math and debouncing, and how to design and host-test a driver. Every topic comes with a large quiz bank and interview-style coding problems against simulated hardware."
+}

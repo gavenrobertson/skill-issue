@@ -1,0 +1,4 @@
+{
+  "title": "Memory, Reliability and Power",
+  "description": "Week 3, days 5-8: the memory, robustness and power questions of an embedded C++ interview. Living without a heap (static allocation, pools, arenas, stack sizing and overflow detection, flash versus RAM), hard faults and how to debug them, watchdog design, brown-out, bootloaders and A/B updates, MISRA and AUTOSAR in brief, sleep modes and battery-life arithmetic, size versus speed optimization, profiling, caches and fixed-point math. Lots of quizzes and timed coding problems."
+}

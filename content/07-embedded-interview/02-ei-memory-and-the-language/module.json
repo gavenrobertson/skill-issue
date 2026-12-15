@@ -1,0 +1,4 @@
+{
+  "title": "Memory and the Language",
+  "description": "Days 5-8. The language questions embedded interviewers use to separate C-with-classes from real firmware experience: what volatile does and does not do, static and linkage, where every object lives in memory and what runs before main, struct padding and packing, bit-fields and type punning, pointers, const correctness and function-pointer tables, and the subset of C++ embedded teams actually ship. Large quiz banks and interview-style coding problems."
+}

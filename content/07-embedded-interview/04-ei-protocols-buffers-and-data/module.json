@@ -1,0 +1,4 @@
+{
+  "title": "Protocols, Buffers and Data",
+  "description": "Week 2, second half: the UART, SPI, I2C and CAN comparison questions with baud-rate and timing math, ring buffers and the lock-free SPSC queue between an ISR and a task, DMA and ping-pong buffering, packet framing with COBS and SLIP, byte-at-a-time parsers with timeouts, CRCs bitwise and table-driven, and endianness-safe serialization. Quizzes on everything, plus the coding problems interviewers actually give."
+}
