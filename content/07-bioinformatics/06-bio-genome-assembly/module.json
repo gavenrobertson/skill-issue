@@ -1,4 +1,0 @@
-{
-  "title": "Genome Assembly",
-  "description": "Rebuilding a genome from millions of overlapping fragments: coverage and repeats, k-mer composition, overlap graphs, de Bruijn graphs and Eulerian paths, read pairs, contigs, error correction and N50."
-}

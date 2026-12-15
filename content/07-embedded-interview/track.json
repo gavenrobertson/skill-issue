@@ -1,0 +1,7 @@
+{
+  "title": "Embedded C++ Interview Prep",
+  "tagline": "30 days to interview-ready",
+  "description": "A four-week plan for mid-level (3-4 years) embedded C++ software interviews. Each day is one lesson: a tight review of what interviewers actually ask, a large bank of quiz questions, and timed coding problems in the style of the real rounds. Bits and integers, volatile and memory layout, interrupts and drivers, protocols and buffers, RTOS and concurrency, reliability and power, the classic whiteboard problems, then debugging scenarios, system design, behavioral questions and full mock interviews.",
+  "level": "Intermediate → Interview-ready",
+  "prerequisites": ["foundations"]
+}

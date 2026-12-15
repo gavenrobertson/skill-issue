@@ -20,7 +20,7 @@ content/
 - The number prefixes control order only. IDs come from the names **without** the
   prefix (`getting-started/what-is-cpp`), so you can reorder files without losing progress.
 - Lesson IDs are `<module>/<lesson>`, so **module folder names must be unique across all tracks**.
-  Prefix modules in new tracks with the track's topic (e.g. `01-sys-memory-and-the-machine`, `03-bio-sequence-alignment`).
+  Prefix modules in new tracks with the track's topic (e.g. `01-sys-memory-and-the-machine`, `03-rt-scheduling-theory`).
 - Exercise IDs come from the exercise title, so **don't rename exercise titles** after
   you've used the site (you'd lose that exercise's saved code and its ✓).
 
