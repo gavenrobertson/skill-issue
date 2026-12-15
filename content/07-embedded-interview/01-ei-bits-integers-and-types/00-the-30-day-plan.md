@@ -87,6 +87,25 @@ clearing that list.
 | 29 | [Mock interview 2](#/learn/ei-design-debugging-and-mock-interviews/mock-interview-2), timed, then the [final challenges](#/learn/ei-design-debugging-and-mock-interviews/challenges) | Review every mistake |
 | 30 | [Final exam](#/learn/ei-design-debugging-and-mock-interviews/final-exam) | Redo every quiz in your notes file, then rest |
 
+### Mock interviews: one every few days
+
+The [Mock Interview Gauntlet](#/learn/ei-mock-interview-gauntlet/phone-screen) module adds ten more full mock
+interviews, each in the style of a different kind of employer. Doing them only in the last week is too late:
+treat each one like the real thing (timer on, notes closed, talk out loud), and space them out.
+
+| When | Mock |
+|---|---|
+| Day 7 | [The 30-minute phone screen](#/learn/ei-mock-interview-gauntlet/phone-screen) (redo it on day 21 and compare) |
+| Day 14 | The domain mock closest to the job you're applying for: [automotive](#/learn/ei-mock-interview-gauntlet/automotive), [consumer IoT](#/learn/ei-mock-interview-gauntlet/consumer-iot-and-wearables), [medical](#/learn/ei-mock-interview-gauntlet/medical-devices), [aerospace](#/learn/ei-mock-interview-gauntlet/aerospace-and-defense), [robotics](#/learn/ei-mock-interview-gauntlet/robotics-and-motor-control), [silicon vendor](#/learn/ei-mock-interview-gauntlet/silicon-vendor-drivers-and-bsp) or [embedded Linux](#/learn/ei-mock-interview-gauntlet/embedded-linux) |
+| Day 21 | A second domain mock, then the phone screen again |
+| Day 25 | [The code review round](#/learn/ei-mock-interview-gauntlet/code-review-round) |
+| Day 26 | [The live debugging round](#/learn/ei-mock-interview-gauntlet/debugging-round) |
+| Days 28-29 | Mock interviews 1 and 2 as scheduled, plus one more domain mock if you have the energy |
+| After day 30 | Every remaining mock, then the [gauntlet challenges](#/learn/ei-mock-interview-gauntlet/challenges), until the interview |
+
+If you know the company's industry, do its domain mock twice: once early to find the gaps, once in the final
+week to confirm they're closed.
+
 If you have less than a month, keep days 1, 2, 4, 5, 9, 12, 16, 17, 18, 22-24 and 26-30. If you have the
 weekends free, use them to retake the rapid-fire lessons: repetition is what makes answers come out fast under
 pressure.
